@@ -1,0 +1,1976 @@
+{
+  "version": 1,
+  "entries": {
+    "h:钱大昕:placement": {
+      "hash": "c82efb23261f",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:陈寅恪:placement": {
+      "hash": "046e79acee24",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:劳雷尔·撒切尔·乌尔里克:placement": {
+      "hash": "56d4600394fb",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:修昔底德:placement": {
+      "hash": "72ebe170c85e",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则确认原判"
+    },
+    "h:塔西佗:placement": {
+      "hash": "bc73c282e07c",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:詹姆斯·C·斯科特:placement": {
+      "hash": "051bf051c26c",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:C.L.R. 詹姆斯:placement": {
+      "hash": "4de77be0a03b",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:爱德华·吉本:placement": {
+      "hash": "cf119889c97d",
+      "kind": "placement",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮作者决定改判"
+    },
+    "h:利奥波德·冯·兰克:placement": {
+      "hash": "01e2ddb6b23d",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:查尔斯·蒂利:placement": {
+      "hash": "7bce8048491d",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:弗雷德里克·库珀:placement": {
+      "hash": "f4a9362b5cff",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:司马迁:placement": {
+      "hash": "57243e0a4ab0",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:司马光:placement": {
+      "hash": "226518d465fa",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:托马斯·麦考莱:placement": {
+      "hash": "03c48d2fb96b",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:霍华德·津恩:placement": {
+      "hash": "919c54c3bc32",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:伊本·赫勒敦:placement": {
+      "hash": "2bb43eebd7af",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:保罗·肯尼迪:placement": {
+      "hash": "06b3be692436",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:西达·斯考切波:placement": {
+      "hash": "fe707feaf3c6",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:费尔南·布罗代尔:placement": {
+      "hash": "50d8631d8e27",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:阿尔弗雷德·克罗斯比:placement": {
+      "hash": "4b823f59f5fe",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:佩里·安德森:placement": {
+      "hash": "ae8d08dbee96",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:马哈茂德·马姆达尼:placement": {
+      "hash": "ff6c8a854b3b",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:卡尔·马克思:placement": {
+      "hash": "59df118875a5",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:伊曼纽尔·沃勒斯坦:placement": {
+      "hash": "2517856ed74f",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:埃里克·沃尔夫:placement": {
+      "hash": "77797d061ef0",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:瞿同祖:placement": {
+      "hash": "eebbf9049e30",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:傅衣凌:placement": {
+      "hash": "13eb3f8a3e7a",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:费孝通:placement": {
+      "hash": "fe4f471f1cf8",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:黄宗智:placement": {
+      "hash": "51d8f75f227b",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:查尔斯·比尔德:placement": {
+      "hash": "23209e0a6721",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:乔治·鲁德:placement": {
+      "hash": "ddaced281bab",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:诺贝特·埃利亚斯:placement": {
+      "hash": "79f4f1a07d3a",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:莱因哈特·科泽勒克:placement": {
+      "hash": "e1cad700e6a3",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:托马斯·库恩:placement": {
+      "hash": "ad4f906fcb78",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则确认原判"
+    },
+    "h:顾颉刚:placement": {
+      "hash": "acfe9ce27972",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:菲利普·阿里耶斯:placement": {
+      "hash": "84088ff8ace7",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:爱德华·萨义德:placement": {
+      "hash": "f4723eaeadcb",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:迪佩什·查克拉巴蒂:placement": {
+      "hash": "5817682b1091",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:帕沙·查特吉:placement": {
+      "hash": "843022456623",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:杜赞奇:placement": {
+      "hash": "4c033374bc81",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:西尔维娅·费德里奇:placement": {
+      "hash": "8fc033d7b8fc",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:琼·斯科特:placement": {
+      "hash": "bdeb41f2a42b",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:阿尼瓦尔·基哈诺:placement": {
+      "hash": "5a16a43de7d7",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:克利福德·格尔茨:placement": {
+      "hash": "7439fde4f785",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:勒华拉杜里:placement": {
+      "hash": "06885a96f178",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:斯蒂芬·格林布拉特:placement": {
+      "hash": "6e9ad9d74463",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:安·劳拉·斯托勒:placement": {
+      "hash": "54b919a545e5",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:米歇尔·福柯:placement": {
+      "hash": "017f42246ced",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则确认原判"
+    },
+    "h:米歇尔-罗尔夫·特鲁约:placement": {
+      "hash": "260106aeb8f4",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:斯皮瓦克:placement": {
+      "hash": "675bcaa149e7",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:萨迪亚·哈特曼:placement": {
+      "hash": "ee39b2565fa0",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:昆廷·斯金纳:placement": {
+      "hash": "d0d3141f3979",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则确认原判"
+    },
+    "h:柯林武德:placement": {
+      "hash": "3a2e68f408e4",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:林恩·亨特:placement": {
+      "hash": "3862b74afa3d",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则确认原判"
+    },
+    "h:卡洛·金茨堡:placement": {
+      "hash": "122daacf1c1a",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:史景迁:placement": {
+      "hash": "2fc9d8e899d6",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:托马斯·卡莱尔:placement": {
+      "hash": "97e6f9fd3b76",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则确认原判"
+    },
+    "h:海登·怀特:placement": {
+      "hash": "6fffa7ecddf3",
+      "kind": "placement",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则改判"
+    },
+    "h:卡罗琳·斯蒂德曼:placement": {
+      "hash": "ad74fefd384e",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:沙希德·阿明:placement": {
+      "hash": "5cbbe3171ac4",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:雅各布·布克哈特:placement": {
+      "hash": "3f47c18047d2",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:彼得·伯克:placement": {
+      "hash": "27ef887f3d7c",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:贝奈戴托·克罗齐:placement": {
+      "hash": "92b6658e9e01",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:特赖奇克:placement": {
+      "hash": "d336ae904d14",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:E.P. 汤普森:placement": {
+      "hash": "9fbe7b579a28",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:W.E.B. 杜波依斯:placement": {
+      "hash": "b620c02f4ebd",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:塞德里克·罗宾逊:placement": {
+      "hash": "61fb19ebd28c",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:安东·德·科姆:placement": {
+      "hash": "eebfc025b2de",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:古哈:placement": {
+      "hash": "020614fb8f43",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:儒勒·米什莱:placement": {
+      "hash": "91da45228cf2",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:钱穆:placement": {
+      "hash": "3dbbdf50a9b7",
+      "kind": "placement",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮作者决定改判"
+    },
+    "h:托克维尔:placement": {
+      "hash": "e740e6db52df",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:伊波利特·泰纳:placement": {
+      "hash": "0bb01a7e6c8f",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:埃德蒙·伯克:placement": {
+      "hash": "1591e2cd1977",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:理查德·派普斯:placement": {
+      "hash": "974dfd64d258",
+      "kind": "placement",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则改判"
+    },
+    "h:格特鲁德·希梅尔法布:placement": {
+      "hash": "e2c426fad63c",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:尼尔·弗格森:placement": {
+      "hash": "072a6c521845",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:杰弗里·埃尔顿:placement": {
+      "hash": "d7bb949fbd40",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:迈克尔·奥克肖特:placement": {
+      "hash": "bd086f55b83f",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "维持原判并写明依据"
+    },
+    "h:弗朗索瓦·孚雷:placement": {
+      "hash": "443731343a8a",
+      "kind": "placement",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则改判"
+    },
+    "h:约瑟夫·德·迈斯特:placement": {
+      "hash": "60b3826b5d54",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:奥斯瓦尔德·斯宾格勒:placement": {
+      "hash": "fc32dfa0e617",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:瓦尔特·弗兰克:placement": {
+      "hash": "e8bcdfb3d6f7",
+      "kind": "placement",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮作者决定改判"
+    },
+    "h:焦阿基诺·沃尔佩:placement": {
+      "hash": "c974d0eda696",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:平泉澄:placement": {
+      "hash": "9d11d3f6a094",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:特奥多尔·席德尔:placement": {
+      "hash": "750ed102be10",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "维持原判并写明依据"
+    },
+    "h:奥托·布伦纳:placement": {
+      "hash": "0da1e18d4790",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:维尔纳·孔策:placement": {
+      "hash": "6c75ea5bdb44",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "维持原判并写明依据"
+    },
+    "h:U.B. 菲利普斯:placement": {
+      "hash": "c5e691243f6b",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:威廉·邓宁:placement": {
+      "hash": "aa7828eb9d55",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按修订后的尺度规则确认原判"
+    },
+    "h:马克·布洛赫:placement": {
+      "hash": "3aac1109c6d5",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:吕西安·费弗尔:placement": {
+      "hash": "20882d402b92",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:欧内斯特·拉布鲁斯:placement": {
+      "hash": "e2f4ab9209a9",
+      "kind": "placement",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "按立场维新规则 4：他是法国大革命“社会解释”的奠基者，与伏维尔同理应考虑判 P"
+    },
+    "h:皮埃尔·古贝尔:placement": {
+      "hash": "188788ef1ea2",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:皮埃尔·肖努:placement": {
+      "hash": "a108d7f234e2",
+      "kind": "placement",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮作者决定改判"
+    },
+    "h:雅克·勒高夫:placement": {
+      "hash": "0ceee132d244",
+      "kind": "placement",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮作者决定改判"
+    },
+    "h:乔治·杜比:placement": {
+      "hash": "17cf96c9db31",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:罗贝尔·芒德鲁:placement": {
+      "hash": "d19c58ddcd28",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "h:米歇尔·伏维尔:placement": {
+      "hash": "20a68a545d47",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "维持原判并写明依据"
+    },
+    "h:罗杰·夏蒂埃:placement": {
+      "hash": "916e1133faf1",
+      "kind": "placement",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:EAmO-T:text": {
+      "hash": "eaa2d796d14c",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:EAmO-B:text": {
+      "hash": "1339b20e445d",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:EAmP-T:text": {
+      "hash": "bdad5a473747",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:EAmP-B:text": {
+      "hash": "6c8fc28049fd",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:EAMO-T:text": {
+      "hash": "d5b290ba5233",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:EAMO-B:text": {
+      "hash": "eae84e0c70ce",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:EAMP-T:text": {
+      "hash": "df279ef7c370",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:EAMP-B:text": {
+      "hash": "146b8a1984a6",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ESMO-T:text": {
+      "hash": "585dfe8c31fb",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ESMO-B:text": {
+      "hash": "011306a50752",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ESMP-T:text": {
+      "hash": "58ba9ed37e0d",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ESMP-B:text": {
+      "hash": "bb056e292f9d",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ESmO-T:text": {
+      "hash": "7ffe0da2e1e0",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ESmO-B:text": {
+      "hash": "976661152732",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ESmP-T:text": {
+      "hash": "9d20f254320a",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ESmP-B:text": {
+      "hash": "d6529956c08b",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ISMO-T:text": {
+      "hash": "f56722782f9b",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ISMO-B:text": {
+      "hash": "3343e6c48997",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ISMP-T:text": {
+      "hash": "c7f3b0cbb25e",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ISMP-B:text": {
+      "hash": "faa26b2e279b",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ISmO-T:text": {
+      "hash": "6a9bec569661",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ISmO-B:text": {
+      "hash": "397064a75fe0",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:ISmP-T:text": {
+      "hash": "7bc3f4d0258b",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随改判调整解读"
+    },
+    "p:ISmP-B:text": {
+      "hash": "6835ed29c86c",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:IAmO-T:text": {
+      "hash": "5747ff76087b",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:IAmO-B:text": {
+      "hash": "6c3dea5d8d15",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:IAmP-T:text": {
+      "hash": "28204ef49e71",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:IAmP-B:text": {
+      "hash": "2545d307ee81",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:IAMO-T:text": {
+      "hash": "c9fc3c84e73d",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:IAMO-B:text": {
+      "hash": "5950292c1691",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "p:IAMP-T:text": {
+      "hash": "9ec022af130d",
+      "kind": "consistency",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:IAMP-B:text": {
+      "hash": "afda20b2b49f",
+      "kind": "consistency",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:epist:0": {
+      "hash": "501addd609cf",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:epist:1": {
+      "hash": "3709865e51b2",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:epist:2": {
+      "hash": "6462b217131b",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:epist:3": {
+      "hash": "c9d73686ba56",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:epist:4": {
+      "hash": "ba78258ad2d8",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:epist:5": {
+      "hash": "d6c5b073c440",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:epist:6": {
+      "hash": "71893992a9d8",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:epist:7": {
+      "hash": "de9fe7ba3783",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:epist:8": {
+      "hash": "6bdfd7390a40",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:epist:9": {
+      "hash": "67d2364c3420",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:driver:10": {
+      "hash": "b4780dfb73f4",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:driver:11": {
+      "hash": "b04ef74f1347",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:driver:12": {
+      "hash": "4c8e8b9fdc30",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:driver:13": {
+      "hash": "76338461f5a1",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:driver:14": {
+      "hash": "5de6d6a71e36",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:driver:15": {
+      "hash": "d852a07c14e6",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:driver:16": {
+      "hash": "d480c2cb76ba",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:driver:17": {
+      "hash": "4e0562179fab",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:driver:18": {
+      "hash": "b10a0ee65a37",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:driver:19": {
+      "hash": "c2be32b45a9d",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:scale:20": {
+      "hash": "626058f77c46",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:scale:21": {
+      "hash": "859ff8fd185b",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:scale:22": {
+      "hash": "e5b3172cc094",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:scale:23": {
+      "hash": "9ccf62f86d96",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:scale:24": {
+      "hash": "7fc9fc5e77df",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:scale:25": {
+      "hash": "826025c00581",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:scale:26": {
+      "hash": "545c1a0bfe63",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:scale:27": {
+      "hash": "3da57e449e1c",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:scale:28": {
+      "hash": "67e47a1331d1",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:scale:29": {
+      "hash": "7da888e7abb1",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:stance:30": {
+      "hash": "3cab0bff43c5",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:stance:31": {
+      "hash": "d61586146ceb",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:stance:32": {
+      "hash": "d063cc2587fd",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:stance:33": {
+      "hash": "6ab0630c6bd3",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:stance:34": {
+      "hash": "49d01e9bc034",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:stance:35": {
+      "hash": "61e1fcd3151b",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:stance:36": {
+      "hash": "ce27da1625ad",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:stance:37": {
+      "hash": "8984d76eae1b",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:stance:38": {
+      "hash": "05da03df4af0",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:stance:39": {
+      "hash": "b41455846ea3",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:view:40": {
+      "hash": "659c020c4866",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:view:41": {
+      "hash": "0df4ea2d56d9",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:view:42": {
+      "hash": "5942990f4675",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:view:43": {
+      "hash": "856ae10de850",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+    },
+    "q:view:44": {
+      "hash": "67597e7e3897",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:view:45": {
+      "hash": "f58bc65bfad6",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:view:46": {
+      "hash": "cad25b810205",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:view:47": {
+      "hash": "a90de668582f",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "q:view:48": {
+      "hash": "d7a6bdf70866",
+      "kind": "wording",
+      "status": "disputed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+    },
+    "q:view:49": {
+      "hash": "2a6d63a6f076",
+      "kind": "wording",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "d:0. 总则": {
+      "hash": "8206fe587266",
+      "kind": "definition",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮定义修订：事件规则、比较规则、收录标准、独立性证据"
+    },
+    "d:1. 认识论（E / I）": {
+      "hash": "33f734790cef",
+      "kind": "definition",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "d:2. 动力观（S / A）": {
+      "hash": "519cd0bad0b7",
+      "kind": "definition",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "d:3. 尺度观（M / m）": {
+      "hash": "7d1ba24bafb7",
+      "kind": "definition",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "第 01 轮定义修订：事件规则、比较规则、收录标准、独立性证据"
+    },
+    "d:4. 史家立场（O / P）": {
+      "hash": "6248a0f782f9",
+      "kind": "definition",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "新增立场维规则 4（按时代语境判断）并记录改判"
+    },
+    "d:5. 视角（T / B）": {
+      "hash": "ea62224fb877",
+      "kind": "definition",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "d:6. 维度之间的常见混淆": {
+      "hash": "994c45c24f6b",
+      "kind": "definition",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": ""
+    },
+    "d:7. 按本定义修正的归类": {
+      "hash": "96910ca74ae1",
+      "kind": "definition",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "新增立场维规则 4（按时代语境判断）并记录改判"
+    },
+    "h:瓦尔特·弗兰克:note": {
+      "hash": "a94f9f5a6d97",
+      "kind": "fact",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": ""
+    },
+    "h:奥托·布伦纳:note": {
+      "hash": "4abc98e7ee04",
+      "kind": "fact",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": ""
+    },
+    "h:特奥多尔·席德尔:note": {
+      "hash": "c9d61fc71e4f",
+      "kind": "fact",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": ""
+    },
+    "h:理查德·派普斯:note": {
+      "hash": "36a08081d634",
+      "kind": "fact",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": ""
+    },
+    "h:U.B. 菲利普斯:note": {
+      "hash": "f3c6ce46bdb2",
+      "kind": "fact",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": ""
+    },
+    "h:特赖奇克:note": {
+      "hash": "9227fefd64ab",
+      "kind": "fact",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": ""
+    },
+    "h:皮埃尔·肖努:note": {
+      "hash": "d3013251ef52",
+      "kind": "fact",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": ""
+    },
+    "h:奥斯瓦尔德·斯宾格勒:note": {
+      "hash": "6dad0d2aca8d",
+      "kind": "fact",
+      "status": "ok",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": ""
+    },
+    "h:维尔纳·孔策:note": {
+      "hash": "e1275842abf9",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": "1940 年文章改为 1939 年文稿"
+    },
+    "h:焦阿基诺·沃尔佩:note": {
+      "hash": "f5dc029c0765",
+      "kind": "fact",
+      "status": "unverifiable",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": "宣言签署已核实；1924 年任议员、执掌研究机构待查 DBI"
+    },
+    "h:平泉澄:note": {
+      "hash": "71c9f30532bb",
+      "kind": "fact",
+      "status": "unverifiable",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "见 audit/rounds/round-01.md 来源",
+      "comment": "战败后辞职仅有维基百科来源"
+    },
+    "p:EAmO-T:works": {
+      "hash": "06eb25d8c9d6",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "代表作改为《元白诗笺证稿》"
+    },
+    "p:EAMP-T:works": {
+      "hash": "962ce07305e3",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ISMP-T:works": {
+      "hash": "73eeff3be748",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ISmP-T:works": {
+      "hash": "ec3049609a71",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随改判调整代表人物"
+    },
+    "p:IAmP-T:works": {
+      "hash": "0efc9f837c5c",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:IAMP-T:works": {
+      "hash": "f9b92520503e",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:EAmP-T:works": {
+      "hash": "93948352672f",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "补入派普斯"
+    },
+    "h:维尔纳·孔策:desc": {
+      "hash": "f795bc7c65df",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "补写坐标依据"
+    },
+    "h:特奥多尔·席德尔:desc": {
+      "hash": "1292bf2a38b4",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "补写坐标依据"
+    },
+    "h:迈克尔·奥克肖特:desc": {
+      "hash": "e657ad3d695c",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "补写坐标依据"
+    },
+    "h:米歇尔·伏维尔:desc": {
+      "hash": "ff217fb5ae82",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "补写坐标依据"
+    },
+    "p:ESMO-T:works": {
+      "hash": "bc49d5b1e2b4",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ESMO-B:works": {
+      "hash": "ba4942dae037",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ESmP-B:works": {
+      "hash": "4f69c722903e",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:IAmO-T:works": {
+      "hash": "a3590b22ac66",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ISMO-B:works": {
+      "hash": "ae3ebcab8b2c",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:ISMO-T:works": {
+      "hash": "e53ab0248cad",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    },
+    "p:EAMO-T:works": {
+      "hash": "00eb50a8c135",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "随第 01 轮改判调整"
+    }
+  }
+}

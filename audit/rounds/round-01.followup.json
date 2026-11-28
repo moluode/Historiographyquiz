@@ -1,0 +1,122 @@
+[
+ {
+  "id": "d:0. 总则",
+  "status": "fixed",
+  "comment": "第 01 轮定义修订：事件规则、比较规则、收录标准、独立性证据"
+ },
+ {
+  "id": "d:3. 尺度观（M / m）",
+  "status": "fixed",
+  "comment": "第 01 轮定义修订：事件规则、比较规则、收录标准、独立性证据"
+ },
+ {
+  "id": "d:7. 按本定义修正的归类",
+  "status": "fixed",
+  "comment": "第 01 轮定义修订：事件规则、比较规则、收录标准、独立性证据"
+ },
+ {
+  "id": "h:修昔底德:placement",
+  "status": "ok",
+  "comment": "按修订后的尺度规则确认原判"
+ },
+ {
+  "id": "h:威廉·邓宁:placement",
+  "status": "ok",
+  "comment": "按修订后的尺度规则确认原判"
+ },
+ {
+  "id": "h:林恩·亨特:placement",
+  "status": "ok",
+  "comment": "按修订后的尺度规则确认原判"
+ },
+ {
+  "id": "h:米歇尔·福柯:placement",
+  "status": "ok",
+  "comment": "按修订后的尺度规则确认原判"
+ },
+ {
+  "id": "h:托马斯·库恩:placement",
+  "status": "ok",
+  "comment": "按修订后的尺度规则确认原判"
+ },
+ {
+  "id": "h:昆廷·斯金纳:placement",
+  "status": "ok",
+  "comment": "按修订后的尺度规则确认原判"
+ },
+ {
+  "id": "h:托马斯·卡莱尔:placement",
+  "status": "ok",
+  "comment": "按修订后的尺度规则确认原判"
+ },
+ {
+  "id": "h:理查德·派普斯:placement",
+  "status": "fixed",
+  "comment": "按修订后的尺度规则改判"
+ },
+ {
+  "id": "h:弗朗索瓦·孚雷:placement",
+  "status": "fixed",
+  "comment": "按修订后的尺度规则改判"
+ },
+ {
+  "id": "h:海登·怀特:placement",
+  "status": "fixed",
+  "comment": "按修订后的尺度规则改判"
+ },
+ {
+  "id": "p:EAMP-T:text",
+  "status": "fixed",
+  "comment": "随改判调整解读"
+ },
+ {
+  "id": "p:EAMP-T:works",
+  "status": "fixed",
+  "comment": "随改判调整代表人物"
+ },
+ {
+  "id": "p:ISMP-T:text",
+  "status": "fixed",
+  "comment": "随改判调整解读"
+ },
+ {
+  "id": "p:ISMP-T:works",
+  "status": "fixed",
+  "comment": "随改判调整代表人物"
+ },
+ {
+  "id": "p:ISmP-T:text",
+  "status": "fixed",
+  "comment": "随改判调整解读"
+ },
+ {
+  "id": "p:ISmP-T:works",
+  "status": "fixed",
+  "comment": "随改判调整代表人物"
+ },
+ {
+  "id": "p:IAmP-T:text",
+  "status": "fixed",
+  "comment": "随改判调整解读"
+ },
+ {
+  "id": "p:IAmP-T:works",
+  "status": "fixed",
+  "comment": "随改判调整代表人物"
+ },
+ {
+  "id": "p:IAMP-T:text",
+  "status": "fixed",
+  "comment": "随改判调整解读"
+ },
+ {
+  "id": "p:IAMP-T:works",
+  "status": "fixed",
+  "comment": "随改判调整代表人物"
+ },
+ {
+  "id": "p:EAmP-T:works",
+  "status": "fixed",
+  "comment": "补入派普斯"
+ }
+]

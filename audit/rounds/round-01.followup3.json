@@ -1,0 +1,147 @@
+[
+ {
+  "id": "q:epist:0",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:epist:1",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:epist:3",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:epist:5",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:epist:7",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:driver:12",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:driver:15",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:driver:16",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:scale:25",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:stance:30",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:stance:31",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:stance:32",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:stance:34",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:stance:39",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:view:44",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:view:45",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:view:46",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:view:48",
+  "status": "disputed",
+  "comment": "第 01 轮已改写；单评分者复评未显示明确改善，待三位评分者确认"
+ },
+ {
+  "id": "q:view:40",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:view:41",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:view:42",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:view:43",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:epist:8",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:epist:9",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:scale:21",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:scale:24",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:scale:27",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:driver:11",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ },
+ {
+  "id": "q:stance:37",
+  "status": "disputed",
+  "comment": "第二位评分者标出导向，与第一位不一致，待多评分者确认"
+ }
+]

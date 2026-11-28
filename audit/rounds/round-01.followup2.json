@@ -1,0 +1,192 @@
+[
+ {
+  "id": "d:4. 史家立场（O / P）",
+  "status": "fixed",
+  "comment": "新增立场维规则 4（按时代语境判断）并记录改判"
+ },
+ {
+  "id": "d:7. 按本定义修正的归类",
+  "status": "fixed",
+  "comment": "新增立场维规则 4（按时代语境判断）并记录改判"
+ },
+ {
+  "id": "h:爱德华·吉本:placement",
+  "status": "fixed",
+  "comment": "第 01 轮作者决定改判"
+ },
+ {
+  "id": "h:钱穆:placement",
+  "status": "fixed",
+  "comment": "第 01 轮作者决定改判"
+ },
+ {
+  "id": "h:雅克·勒高夫:placement",
+  "status": "fixed",
+  "comment": "第 01 轮作者决定改判"
+ },
+ {
+  "id": "h:瓦尔特·弗兰克:placement",
+  "status": "fixed",
+  "comment": "第 01 轮作者决定改判"
+ },
+ {
+  "id": "h:皮埃尔·肖努:placement",
+  "status": "fixed",
+  "comment": "第 01 轮作者决定改判"
+ },
+ {
+  "id": "h:米歇尔·伏维尔:placement",
+  "status": "ok",
+  "comment": "维持原判并写明依据"
+ },
+ {
+  "id": "h:维尔纳·孔策:placement",
+  "status": "ok",
+  "comment": "维持原判并写明依据"
+ },
+ {
+  "id": "h:特奥多尔·席德尔:placement",
+  "status": "ok",
+  "comment": "维持原判并写明依据"
+ },
+ {
+  "id": "h:迈克尔·奥克肖特:placement",
+  "status": "ok",
+  "comment": "维持原判并写明依据"
+ },
+ {
+  "id": "h:维尔纳·孔策:desc",
+  "status": "fixed",
+  "comment": "补写坐标依据"
+ },
+ {
+  "id": "h:特奥多尔·席德尔:desc",
+  "status": "fixed",
+  "comment": "补写坐标依据"
+ },
+ {
+  "id": "h:迈克尔·奥克肖特:desc",
+  "status": "fixed",
+  "comment": "补写坐标依据"
+ },
+ {
+  "id": "h:米歇尔·伏维尔:desc",
+  "status": "fixed",
+  "comment": "补写坐标依据"
+ },
+ {
+  "id": "h:欧内斯特·拉布鲁斯:placement",
+  "status": "disputed",
+  "comment": "按立场维新规则 4：他是法国大革命“社会解释”的奠基者，与伏维尔同理应考虑判 P"
+ },
+ {
+  "id": "p:ESMO-T:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ESMO-T:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ESMO-B:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ESMO-B:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ESmP-B:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ESmP-B:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:IAmO-T:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:IAmO-T:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ISMP-T:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ISMP-T:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:IAMP-T:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:IAMP-T:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ISMO-B:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ISMO-B:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ISMO-T:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:ISMO-T:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:EAMO-T:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:EAMO-T:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:EAMP-T:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:EAMP-T:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:IAmP-T:text",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ },
+ {
+  "id": "p:IAmP-T:works",
+  "status": "fixed",
+  "comment": "随第 01 轮改判调整"
+ }
+]
