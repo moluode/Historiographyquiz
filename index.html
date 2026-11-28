@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="28道沉浸式史学情境题，按四维正交史学哲学坐标定位你的16型史学范式、18位史学家立场亲近度与深度解读。" />
+  <meta property="og:title" content="史学范式十六型测试 · Historiography 16" />
+  <meta property="og:description" content="严格区分阐释范式与研究方法，28题测出你的四维史学坐标（E/I · S/A · M/m · O/P）、最亲近的史学家排行与深度解析。" />
+  <title>史学范式十六型测试 · Historiography 16（28题）</title>
+  <style>
+    :root {
+      --bg: #f6f2ea;
+      --surface: #fffdf8;
+      --surface-2: #efe8dc;
+      --ink: #221d17;
+      --muted: #6c6154;
+      --border: #dfd6c7;
+      --accent: #8b3a2b;
+      --accent-soft: rgba(139, 58, 43, 0.1);
+      --accent-fg: #fffaf3;
+      --good: #2d6a4f;
+      --warn: #b45309;
+      --shadow: 0 10px 30px rgba(34, 29, 23, 0.07);
+    }
+    [data-theme="dark"] {
+      --bg: #171412;
+      --surface: #211d1a;
+      --surface-2: #2c2622;
+      --ink: #f1ebe2;
+      --muted: #a69a8d;
+      --border: #3a322c;
+      --accent: #d97757;
+      --accent-soft: rgba(217, 119, 87, 0.14);
+      --accent-fg: #1b1512;
+      --good: #52b788;
+      --warn: #f59e0b;
+      --shadow: 0 12px 34px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink);
+      font-family: "Noto Serif SC", "Songti SC", "PingFang SC", "Microsoft YaHei", serif;
+      line-height: 1.7; display: flex; flex-direction: column; align-items: center;
+      padding: 28px 16px 64px; transition: background 0.25s ease, color 0.25s ease;
+    }
+    .shell { width: 100%; max-width: 800px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 14px; font-family: system-ui, -apple-system, sans-serif;
+      font-size: 13px; color: var(--muted);
+    }
+    .theme-btn {
+      background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+      border-radius: 999px; padding: 5px 12px; font-size: 12px; cursor: pointer;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 32px 28px; box-shadow: var(--shadow);
+    }
+    @media (max-width: 560px) { .card { padding: 22px 18px; } }
+    .eyebrow {
+      font-family: system-ui, -apple-system, sans-serif; font-size: 12px;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); font-weight: 700;
+    }
+    h1 { margin: 8px 0 10px; font-size: 28px; line-height: 1.3; }
+    h3 { margin: 0 0 8px; font-size: 16px; }
+    .lead { margin: 0 0 22px; color: var(--muted); font-size: 15px; }
+    .dim-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+      margin-bottom: 24px; font-family: system-ui, sans-serif; font-size: 13px;
+    }
+    @media (max-width: 560px) { .dim-grid { grid-template-columns: 1fr; } }
+    .dim-box {
+      padding: 12px 14px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border);
+    }
+    .dim-code { font-family: ui-monospace, monospace; font-weight: 700; color: var(--accent); margin-right: 6px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .btn {
+      font-family: system-ui, sans-serif; font-size: 14px; font-weight: 600;
+      border-radius: 10px; padding: 10px 18px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--ink); cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+    .btn-primary:hover { opacity: 0.92; }
+    .progress-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      margin-bottom: 18px; font-family: system-ui, sans-serif; font-size: 13px; flex-wrap: wrap;
+    }
+    .axis-pill {
+      font-size: 12px; padding: 2px 9px; border-radius: 999px;
+      background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+    }
+    .progress-track { flex: 1; min-width: 120px; max-width: 220px; height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--accent); border-radius: 999px; transition: width 0.3s ease; }
+    .q-title { font-size: 20px; font-weight: 700; margin: 0 0 18px; line-height: 1.45; }
+    .opt-list { display: flex; flex-direction: column; gap: 10px; }
+    .opt {
+      text-align: left; width: 100%; padding: 14px 16px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+      display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5;
+      cursor: pointer; font-family: inherit; transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+    }
+    .opt:hover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-1px); }
+    .opt-key {
+      flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px;
+      background: var(--surface-2); color: var(--accent); font-family: system-ui, sans-serif;
+      font-size: 12px; font-weight: 700; display: grid; place-items: center; margin-top: 1px;
+    }
+    .kbd-hint { margin-top: 14px; font-family: system-ui, sans-serif; font-size: 12px; color: var(--muted); }
+    .code-badge {
+      display: inline-block; font-family: ui-monospace, monospace; font-size: 14px; font-weight: 800;
+      padding: 4px 11px; border-radius: 8px; background: var(--accent); color: var(--accent-fg); letter-spacing: 0.06em;
+    }
+    .tag-pill {
+      display: inline-block; font-family: system-ui, sans-serif; font-size: 12px;
+      padding: 3px 10px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); color: var(--muted);
+    }
+    .motto {
+      margin: 12px 0 16px; padding: 12px 16px; border-left: 3px solid var(--accent);
+      background: var(--accent-soft); border-radius: 0 10px 10px 0; font-style: italic; font-size: 15px;
+    }
+    .axes-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px;
+      margin: 20px 0; padding: 18px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      font-family: system-ui, sans-serif;
+    }
+    @media (max-width: 560px) { .axes-grid { grid-template-columns: 1fr; } }
+    .axis-labels { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 5px; }
+    .axis-bar { position: relative; height: 7px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+    .axis-mid { position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--border); }
+    .axis-val { position: absolute; top: 0; bottom: 0; border-radius: 999px; background: var(--accent); }
+    .meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-family: system-ui, sans-serif; font-size: 13px; }
+    @media (max-width: 560px) { .meta-grid { grid-template-columns: 1fr; } }
+    .meta-box { padding: 13px 15px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); }
+    .meta-label { font-size: 12px; color: var(--muted); margin-bottom: 5px; }
+    .tool-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .tool-tag { font-size: 12px; padding: 2px 9px; border-radius: 6px; background: var(--surface); border: 1px solid var(--border); }
+    .section-divider {
+      margin: 26px 0 16px; padding-top: 22px; border-top: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 18px; font-weight: 700; margin: 0 0 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+    }
+    .essay-block {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; font-size: 14.5px;
+    }
+    .essay-part-title {
+      font-family: system-ui, sans-serif; font-size: 12px; font-weight: 700;
+      letter-spacing: 0.06em; color: var(--accent); text-transform: uppercase; margin-bottom: 4px;
+    }
+    .essay-part p { margin: 0; }
+    .prox-list { display: flex; flex-direction: column; gap: 10px; }
+    .prox-card {
+      padding: 13px 15px; border-radius: 11px; border: 1px solid var(--border); background: var(--surface-2);
+    }
+    .prox-card.top1 { border-color: var(--accent); background: var(--accent-soft); }
+    .prox-card.far { border-style: dashed; opacity: 0.92; }
+    .prox-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      font-family: system-ui, sans-serif; margin-bottom: 6px;
+    }
+    .prox-name { font-weight: 700; font-size: 14px; color: var(--ink); }
+    .prox-role { font-size: 12px; color: var(--muted); }
+    .prox-score { font-family: ui-monospace, monospace; font-weight: 800; font-size: 13px; color: var(--accent); }
+    .prox-track { height: 5px; border-radius: 999px; background: var(--surface); overflow: hidden; margin-bottom: 8px; }
+    .prox-fill { height: 100%; border-radius: 999px; background: var(--accent); }
+    .prox-desc { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+    .group-title { font-family: system-ui, sans-serif; font-size: 13px; font-weight: 700; color: var(--accent); margin: 18px 0 8px; }
+    .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 600px) { .gallery-grid { grid-template-columns: 1fr; } }
+    .gallery-card { padding: 13px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); }
+    .gallery-card.mine { border-color: var(--accent); background: var(--accent-soft); }
+    .link-btn { background: none; border: none; color: var(--muted); text-decoration: underline; cursor: pointer; font-size: 13px; padding: 0; font-family: system-ui, sans-serif; }
+    .link-btn:hover { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <span>史学范式十六型测试 · Historiography 16</span>
+      <button id="theme-toggle" class="theme-btn">切换深色 / 浅色</button>
+    </div>
+    <main id="app" class="card"></main>
+  </div>
+
+  <script>
+    const PARADIGMS = {
+      EAmO: {
+        code: 'EAmO', group: '一、实证 × 能动组（E-A）', name: '纯考据与档案实证派', tag: '档案守护者',
+        motto: '「无征不信，如实直书；让原始文献自己开口。」',
+        desc: '你尊重史实的硬度，聚焦一手档案、版本校勘与具体人物事件，坚决悬置当下情绪，只求逼近过去的本来面貌。',
+        scholars: '兰克、钱大昕、陈寅恪', works: '《廿二史考异》《拉丁与条顿民族史》',
+        essay: {
+          intuition: '你的史学直觉建立在“证据优先”的铁律之上。在你的认知里，历史不是任由理论裁剪的橡皮泥，而是一座由原始档案、善本异文、官职纪年与具体事件构筑的精密建筑。相比动辄跨越多世纪的宏大理论，你更信任贴近现场的局部实证——只有把每一块砖瓦的真伪、年代与出处考辨清楚，历史叙述才拥有站得住脚的尊严。同时，你对“以今律古”保持高度警觉，认为史家最可贵的品质正是克制个人好恶，让过去的当事人与文献自己发声。',
+          tension: '这种严谨求真的底色赋予了你极强的抗忽悠能力，但也暗藏两重张力：其一，过度执着于“无征不信”与具体细节，有时会让人陷入“见木不见林”的碎片化困境，难以回答跨时代的大结构变迁；其二，一手档案本身往往由掌权者或识字精英留存，若不审视“档案为何被保存、又删去了谁”，纯实证有时会在无意中复述胜者的视角。',
+          dialogue: '试着偶尔与你的镜像范式（ISMP 批判结构与霸权史学）对话：当你把一份档案的真伪校勘到滴水不漏后，不妨再多问一句——这份文件背后的制度权力是什么？谁没有资格出现在这份档案里？实证的硬度加上批判的锐度，会让你的史识更具穿透力。'
+        }
+      },
+      EAmP: {
+        code: 'EAmP', group: '一、实证 × 能动组（E-A）', name: '资治鉴戒与政治实录派', tag: '经世史官',
+        motto: '「鉴前世之兴衰，考当今之得失。」',
+        desc: '你同样看重具体史实与关键决策者的实证还原，但写史不止为求真，更希望为现实政治与人生处境提供清醒镜鉴。',
+        scholars: '司马光、修昔底德', works: '《资治通鉴》《伯罗奔尼撒战争史》',
+        essay: {
+          intuition: '你身上流淌着古典史官“求真”与“致用”并重的血液。你绝不轻信空洞的口号或未经考证的野史，做判断前一定要把时间线、决策细节与关键人物的博弈过程查个水落石出；但与纯象牙塔考据不同，你读史始终带着强烈的现实问题意识——关心政权为何稳固、改革为何受阻、决策者在两难处境中如何取舍。在你眼里，历史是最昂贵也最诚实的政治与人性实验室。',
+          tension: '这种取向的锋芒在于极强的现实洞察力，但潜在盲区也同样明显：当你习惯把镜头对准庙堂决策者、外交博弈与成败得失时，容易高估精英人物的主观意志，而低估气候、人口、深层经济结构或普通民众日常实践的慢变量；此外，“以史为鉴”若拿捏不好尺度，也容易滑向事后诸葛亮式的道德说教。',
+          dialogue: '不妨多读一些长时段结构史（ESMO）或微观社会史（ISmO）的作品，看看在帝王将相的棋盘之外，那些无名之辈的日常与深层物质潮流是如何悄悄改写棋局边界的。'
+        }
+      },
+      EAMO: {
+        code: 'EAMO', group: '一、实证 × 能动组（E-A）', name: '古典通史与兴衰实录派', tag: '文明编年官',
+        motto: '「以冷峻实证之笔，勾勒帝国与文明的起落。」',
+        desc: '你偏爱站在高处以扎实史实串联宏大兴衰，既看重关键人物与制度抉择，又保持史家超然克制的旁观距离。',
+        scholars: '爱德华·吉本、钱穆', works: '《罗马帝国衰亡史》《国史大纲》',
+        essay: {
+          intuition: '你具备罕见的“通史格局”。你既不像极端理论派那样把历史抽空成概念公式，也不满足于埋首琐碎考据而忘记抬头看路；你最欣赏的是以扎实的实证线索为骨架，纵览数百年间帝国、制度与文明的兴衰起伏。面对历史上的荣辱成败，你习惯保持一种冷峻而宽厚的旁观距离——既能体察关键人物与制度选择的分量，又不急于用当下的价值尺子去粗暴审判古人。',
+          tension: '宏大通史叙事的魅力在于气势与连贯性，但它的风险在于“叙事平滑化”：为了把数百年历史讲成一个有起承转合的完整故事，研究者很容易在不知不觉中放大主流政权与精英文化的主线，而把边缘群体、断裂时刻以及无法被收编进“兴衰曲线”的杂音过滤掉。',
+          dialogue: '当你勾勒完一幅宏大的文明兴衰图景后，可以试着切进一个极端具体的微观现场（如 IAmO 或 ISmP 的个案研究），看看大历史在普通人的屋檐下究竟呈现为怎样的碎片与阵痛。'
+        }
+      },
+      EAMP: {
+        code: 'EAMP', group: '一、实证 × 能动组（E-A）', name: '辉格史学与现代化演进派', tag: '进步追光者',
+        motto: '「在浩繁史实中，追踪理性与自由演进的主线。」',
+        desc: '你习惯从宏大史实里提炼文明演进与制度现代化的方向感，相信历史能为当下确立清晰的价值坐标与前进脉络。',
+        scholars: '麦考莱、阿克顿、罗斯托', works: '《英国史》《现代化的动力》',
+        essay: {
+          intuition: '你是一个有清晰历史方向感的实证主义者。你重视史料与真实历史进程，但从不把历史看作一堆毫无关联的随机事件——你擅长在跨世纪的制度演进、科学突破、法治建设与思想启蒙中，梳理出人类如何一步步走出蒙昧、走向现代文明的主线。你的历史观自带建设性与公共关怀，相信看清“我们从何而来、因何进步”，才能为当下守住正确的制度与价值航向。',
+          tension: '史学界著名的“辉格史学陷阱”正是你最需要警惕的盲区：如果带着“当下是过去演进的必然终点”的预设去回看历史，就容易把历史上的胜利者美化为“顺应潮流”，把失败者或异质传统简单贴上“保守落后”的标签，从而遮蔽了历史原本充满偶然、倒退与多元可能性的复杂真相。',
+          dialogue: '建议经常翻阅语境思想史（IAmO）与后殖民批判（IAMP）的著作，体会一下：在“现代化主线”之外，那些被贴上失败者标签的古人，当年究竟在面对什么真实困境？'
+        }
+      },
+      ESMO: {
+        code: 'ESMO', group: '二、实证 × 结构组（E-S）', name: '长时段与总体结构派', tag: '深海测绘师',
+        motto: '「事件只是海面浪花，真正决定命运的是深海洋流。」',
+        desc: '你冷静测绘气候、地理、人口与跨区贸易等硬核长时段结构，不急于做道德审判，只求揭示支配历史的深层客观规律。',
+        scholars: '布罗代尔、彭慕兰', works: '《地中海与菲利普二世时代》《大分流》',
+        essay: {
+          intuition: '你的历史视野像一台高空卫星雷达。当大多数人还在津津乐道宫廷秘闻或某场战役的胜负时，你已经把镜头拉到了三百年甚至一千年的尺度：小冰期的气温曲线、美洲白银的跨洋流向、人口与耕地的马尔萨斯极限、煤炭与生态资源的地理分布。你深信只有先摸清这些冰冷而坚硬的物质与结构边界，才能真正理解人类历史的起落；同时你保持着科学家般的冷静克制，重在解释机制而非情绪宣泄。',
+          tension: '长时段结构史最大的力量是穿透力，最大的代价则是“人的消失”。当历史被写成气候、物价与生态结构的宏大力学模型时，具体个体在历史转折中的挣扎、观念选择、文化创造与偶然勇气往往被压缩成了微不足道的噪声，甚至容易滑向隐性的地理或经济决定论。',
+          dialogue: '在测绘完深海洋流之后，不妨偶尔潜入海面去读一本微观史（IAmO）或新文化史：看看在同样的气候与经济重压下，为什么不同的人群会发展出截然不同的文化回应与精神世界。'
+        }
+      },
+      ESMP: {
+        code: 'ESMP', group: '二、实证 × 结构组（E-S）', name: '经典唯物与世界体系派', tag: '结构解剖者',
+        motto: '「掀开表层叙事，看清生产力、阶级与全球剥削结构。」',
+        desc: '你以扎实的经济与社会结构数据为武器，剖析宏大不平等与危机周期的必然逻辑，指向对现实结构的深刻反思。',
+        scholars: '伊曼纽尔·沃勒斯坦、佩里·安德森', works: '《现代世界体系》《绝对主义国家的系谱》',
+        essay: {
+          intuition: '你兼具硬核实证头脑与犀利的现实批判锋芒。你从不被华丽的意识形态辞藻或温和的改良叙事迷惑，总能一针见血地切入最底层的物质逻辑：谁占有生产资料？剩余价值如何从边缘流向中心？全球分工与阶级结构如何周期性地制造繁荣与危机？你相信历史学不是书斋里的风花雪月，而是用扎实的数据与结构分析，为看清并改造当下的不平等秩序提供硬核诊断书。',
+          tension: '这一范式最容易遭遇的挑战是“经济还原论”与“目的论惯性”：当所有文化、宗教、性别或政治冲突都被直接归结为经济基础的派生物时，历史就会失去它原本的丰富质感与不可预测性；同时，强烈的宏大规律信念有时也会让人低估制度韧性与具体行动者的复杂动机。',
+          dialogue: '可以多与同属批判阵营的“文化唯物派（ISMP）”或“语境思想史（IAmO）”交流——看看观念、法律与日常文化是如何反过来塑造甚至改写经济结构的。'
+        }
+      },
+      ESmO: {
+        code: 'ESmO', group: '二、实证 × 结构组（E-S）', name: '区域社会经济与计量派', tag: '田野档案家',
+        motto: '「进村找庙、爬梳契约，实证还原基层社会的运转。」',
+        desc: '你扎进族谱、地契、碑刻与地方账簿，用冷峻的实证与计量方法解剖基层社会结构，不空谈宏大理论。',
+        scholars: '傅衣凌、科大卫、拉杜里（早期）', works: '《明清社会经济史论文集》《皇帝和祖宗》',
+        essay: {
+          intuition: '你是最脚踏实地的“结构实证派”。你对浮在半空的宏大理论天然保持距离，同时也不满足于只盯着京城帝王的官方正史。你最着迷的工作方式，是带着实证与计量工具走进具体的区域与基层现场——翻阅泛黄的土地契约、宗族谱牒、庙宇碑刻、赋役黄册与物价账簿，像拆解精密钟表一样，冷静复原一个地方社会的产权、水利、宗族与国家税收究竟是如何真实运转的。',
+          tension: '这种深耕细作的方法产出的结论极其扎实，但也常面临“代表性焦虑”与“解释闭环”：在一个流域或县域里成立的精妙结构，多大程度上能推广到更广阔的天下？而过于专注客观制度与数据测算，有时也会忽略当地人内心的情感张力、口头传说与话语修辞。',
+          dialogue: '试着把你扎实的区域实证放进更大的跨区比较视野（ESMO），或者引入历史人类学的象征解读（ISmO），你会发现手中的地契与碑刻能讲出更震撼的故事。'
+        }
+      },
+      ESmP: {
+        code: 'ESmP', group: '二、实证 × 结构组（E-S）', name: '底层社会与劳工抗争派', tag: '基层见证者',
+        motto: '「从账簿、工资表与诉状里，还原普通人的压迫与抗争。」',
+        desc: '你坚持用扎实的基层实证档案“自下而上”地书写历史，让被正史忽略的劳工、佃农与日常反抗获得确凿的证据锚点。',
+        scholars: '乔治·鲁德、早期新社会史学者', works: '《历史中的群众》《英国农村劳工史》',
+        essay: {
+          intuition: '你是典型的“自下而上（History from Below）”实证践行者。你深切同情被正史抹去的普通人——工厂里的童工、交不起地租的佃农、街头骚动里的无名市民——但你表达关怀的方式不是廉价煽情，而是用最硬核的基层档案、工资账册、法庭诉状与人口统计，铁证如山地还原他们承受的日常结构性压迫，以及他们绝非被动羔羊的真实抗争。',
+          tension: '这一立场的挑战在于“史料不对等”与“浪漫化风险”：底层群体留下的直接文字本就稀少，很多时候只能透过官府审讯录或雇主账本间接打捞；同时，带着强烈的现实同情进入现场，需要时刻克制把底层群体简化为“天然纯洁的反抗者”的冲动，敢于直面基层社会内部的分化、妥协与矛盾。',
+          dialogue: '结合新文化史的话语分析（ISMP / IAmP），去细读那些官府审讯录里的修辞与沉默，能帮你从有限的基层材料里发掘出更立体的底层主体性。'
+        }
+      },
+      ISMO: {
+        code: 'ISMO', group: '三、阐释 × 结构组（I-S）', name: '历史社会学与心态结构派', tag: '机制透视者',
+        motto: '「在长时段里，解码礼仪、心态与制度文化的深层演化。」',
+        desc: '你既看见跨世纪的深层结构，又深谙文化与集体心态的建构力量，擅长以冷静理解的姿态拆解文明运转的隐秘机制。',
+        scholars: '诺贝特·埃利亚斯、马克·布洛赫', works: '《文明的进程》《封建社会》',
+        essay: {
+          intuition: '你拥有极高的跨学科理论直觉，擅长在宏大结构与文化心态之间架起桥梁。你不认为结构只是冰冷的钢铁与粮食——礼仪规范、羞耻感阈值、神圣王权观念、官僚理性化这些看似柔软的“心态结构”，同样在数百年间深刻塑造着人类社会。你像一位冷静的文明解剖师，热衷追问“现代人的行为习惯与制度心理究竟是如何一步步演化成形的”，重在洞察机制本身，而非急于挥舞道德大棒。',
+          tension: '历史社会学的宏大机制模型往往极其优雅，但也容易在“理想类型”的构建中磨平具体历史现场的粗糙感与反例。当你用一套精巧的心态演化框架去概括数百年文明进程时，那些不合群的地方文化、突然的制度断裂与非主流群体，很容易被边缘化处理。',
+          dialogue: '偶尔把视线从宏大机制拉回到一份具体的微观个案（IAmO）或锋利的权力批判（ISmP），用具体现场的“摩擦力”来校准你的理论模型，会让你的洞察更加无懈可击。'
+        }
+      },
+      ISMP: {
+        code: 'ISMP', group: '三、阐释 × 结构组（I-S）', name: '批判结构与霸权史学派', tag: '霸权批判者',
+        motto: '「阶级、种族与性别不仅是标签，更是被制度与文化再生产的深层结构。」',
+        desc: '你把宏大结构分析与意识形态批判合二为一，敏锐洞察法律、资本与文化霸权如何系统性地制造不平等，涵盖新左派唯物史学、CRT（批判种族理论）与交叉性结构史。',
+        scholars: 'E.P. 汤普森、霍布斯鲍姆、金伯莉·克伦肖', works: '《英国工人阶级的形成》《批判种族理论》',
+        essay: {
+          intuition: '你是当代最具批判锐度的结构阐释者。你既不像机械经济决定论那样忽视文化与话语，也不像纯文本解构那样脱离现实制度——你敏锐地看见，阶级、种族、性别与法律制度从来不是孤立存在的，它们通过教育、媒体、司法与日常常识交织成一张庞大的“文化霸权”网络，不断将不平等自然化为“理所当然”。无论是新左派文化唯物史学、CRT 批判种族理论还是交叉性结构批判，都与你的核心直觉高度同频。',
+          tension: '这一范式极富现实穿透力与道德勇气，但内含两重需要警惕的张力：一是“泛权力化/泛结构化”倾向，如果一切历史现象都被先验地套进“压迫—霸权”框架，就可能错失历史当事人在压迫之外的真实喜怒、合作与复杂动机；二是强烈现实介入有时会挤压对历史异质性的耐心倾听。',
+          dialogue: '与你的镜像范式（EAmO 纯考据实证派）保持对话极其有益：最有力量的结构批判，永远建立在经得起最挑剔考据家检验的一手档案与克制论证之上。'
+        }
+      },
+      ISmO: {
+        code: 'ISmO', group: '三、阐释 × 结构组（I-S）', name: '历史人类学与仪式深描派', tag: '象征解码师',
+        motto: '「潜入一座村落与一场仪式，读懂地方世界的象征秩序。」',
+        desc: '你像人类学家一样进入具体的微观场域，悬置现代成见，从看似奇异的习俗与仪式结构中“深描”出当地人的意义宇宙。',
+        scholars: '勒华拉杜里、克利福德·格尔茨', works: '《蒙塔尤》《文化的解释》',
+        essay: {
+          intuition: '你对“异文化”与微观生活世界有着天生的好奇与共情。面对古人一场看似荒诞的狂欢节、一场神秘的祭祀或一座中世纪山村的日常八卦，你不会居高临下地嘲笑其“愚昧”，而是像田野里的人类学家一样，把自己的现代偏见先放到一边，通过层层“深描（Thick Description）”去解码这套仪式背后的亲属结构、宇宙观与地方秩序。在你看来，理解他者何以成为他者，本身就是史学最迷人的奇迹。',
+          tension: '历史人类学的深描往往美得像文学作品，但它的潜在短板在于“静态化倾向”：过度沉浸于解码一个地方社会的内部象征闭环，有时会让人忽略外部国家机器的暴力介入、长程经济波动以及随时间推移发生的剧烈冲突与变迁。',
+          dialogue: '在把一座村落的象征秩序讲透之后，不妨抬头看看它在更大时空网络里的位置（ESMO / ISMP），观察外部风暴是如何撕裂并重组这套地方意义的。'
+        }
+      },
+      ISmP: {
+        code: 'ISmP', group: '三、阐释 × 结构组（I-S）', name: '知识考古与权力谱系派', tag: '规训拆解师',
+        motto: '「在监狱、医院与档案室的缝隙里，拆穿权力的微物理。」',
+        desc: '你从具体微观制度切入，锋利追问“常识”“正常”与“真理”是如何被权力机制制造出来的，极具当下批判力。',
+        scholars: '米歇尔·福柯、斯蒂芬·格林布拉特', works: '《规训与惩罚》《疯癫与文明》',
+        essay: {
+          intuition: '你拥有手术刀般的怀疑精神。当别人把“理性”“健康”“犯罪”“档案分类”当成天经地义的客观标准时，你却一头扎进疯人院、监狱、诊所、学校与审查档案的微观现场，追问这些概念究竟是在哪一瞬间被发明出来的？它们如何通过空间布局、时间表与话语分类，悄无声息地规训着每个人的身体与自我认知？你写历史不是为了怀旧，而是为了给当下写一部“现代性的诊断书”。',
+          tension: '福柯式谱系学的颠覆力无与伦比，但它也有一个经典难题：如果权力无处不在、连主体本身都是被规训出来的产物，那么“反抗”与“真实”究竟还能立足于何处？同时，高度概念化的微观谱系写作，有时也会因为剪裁史料服务于哲学命题而引发实证史学家的强烈反弹。',
+          dialogue: '把你的锋利问题意识与更扎实的实证档案功底（EAmO / ESmO）结合起来——当颠覆性的谱系洞察由无可辩驳的硬核档案支撑时，它将具有摧枯拉朽的说服力。'
+        }
+      },
+      IAmO: {
+        code: 'IAmO', group: '四、阐释 × 能动组（I-A）', name: '语境思想史与经典微观派', tag: '语境倾听者',
+        motto: '「拒绝时代错置，回到古人语境听懂他们当年在说什么。」',
+        desc: '你迷恋具体文本与小人物的符号世界，竭力摆脱今人偏见，像侦探一样从细微线索与特定语境中复原古人的真实意图。',
+        scholars: '昆廷·斯金纳、金茨堡、达恩顿', works: '《奶酪与蛆虫》《屠猫狂欢》',
+        essay: {
+          intuition: '你是一位极具耐心的“历史侦探”与“语境倾听者”。你深知古人不是穿着古装的现代人——他们使用的同一个词、开的一个玩笑、写下的一封辩护词，都嵌套在当时独特的语言习惯与文化密码之中。因此你最痛恨“时代错置”与贴标签，宁愿花极大功夫重返某场具体的辩论、某桩离奇的审讯或某场街头闹剧，从细枝末节的“线索”里，真正听懂历史当事人在当时当地究竟想做什么、为何如此思考。',
+          tension: '这种极其细腻的语境还原能够产出最具文学质感与思想深度的史学名篇，但也面临“碎片化”与“过度阐释”的双重考验：一方面，把某个小人物或文本读得无比透彻，却未必能直接拼出整个时代的大图景；另一方面，依赖线索推理与符号解码，需要极高的分寸感，稍不留神就可能把史家自己的聪明投影到古人头上。',
+          dialogue: '偶尔跳出显微镜，去读读长时段结构史（ESMO）或大观念史（IAMO），能帮你看清你手中那枚精巧的微观切片，究竟镶嵌在怎样一块时代大板块之上。'
+        }
+      },
+      IAmP: {
+        code: 'IAmP', group: '四、阐释 × 能动组（I-A）', name: '叙事解构与边缘发声派', tag: '沉默打捞者',
+        motto: '「逆着历史的毛发去刷理，追问谁被叙事悄然抹去。」',
+        desc: '你对文本的修辞裂缝与沉默之处异常敏感，擅长拆解正统叙事的伪装，为长期被遮蔽的女性、边缘人与创伤记忆重写历史。',
+        scholars: '海登·怀特、琼·斯科特', works: '《元史学》《性别与历史政治》',
+        essay: {
+          intuition: '你对语言的权力与叙事的政治有着超乎寻常的敏锐度。读任何一份史料或史书时，你不仅看“它写了什么”，更本能地追问“它用了什么修辞？它刻意省略了什么？谁的声音被消音了？”你深信历史写作从来不是中性的镜子，而是一场关于记忆与承认的政治实践。正因如此，你天然站在被主流叙事遮蔽的女性、少数群体、失败者与创伤记忆一边，致力于通过拆解旧叙事，为沉默者打开重述自身历史的空间。',
+          tension: '这一范式的思想锐度令人惊叹，但它最常面对的拷问是“相对主义边界”：如果所有历史叙事都只是修辞建构，我们凭什么区分严谨的历史研究与蓄意伪造的谣言？在拆解宏大叙事与正统话语之后，如何依然守住历史事实的底线，是你绕不开的核心功课。',
+          dialogue: '与底层实证派（ESmP）和考据实证派（EAmO）结盟：解构旧叙事的虚伪之后，用确凿的口述、书信与档案证据为边缘人立传，才能让新叙事真正立得住。'
+        }
+      },
+      IAMO: {
+        code: 'IAMO', group: '四、阐释 × 能动组（I-A）', name: '大观念史与概念演进派', tag: '观念漫游者',
+        motto: '「一切历史都是思想史——在长时段里重演人类精神。」',
+        desc: '你在跨世纪的大尺度上追踪“自由”“现代”“时间”等核心概念的流变，着迷于人类如何不断重新定义自我与世界。',
+        scholars: '柯林武德、莱因哈特·科泽勒克', works: '《历史的观念》《未来的过去》',
+        essay: {
+          intuition: '你是站在思想云端漫游的哲学型史家。在你眼里，朝代更替与器物变迁固然重要，但真正让人类历史产生质变的，是人类核心观念与概念地平线的迁移——比如人们何时开始把“未来”想象成进步的？“自由”“自然”“国家”“个人”这些词的含义如何在数百年间悄然翻转？你偏好以沉静、超然的哲学目光，在长时段里重演并理解人类精神的自我探索。',
+          tension: '大观念史的优雅与深邃毋庸置疑，但它最大的隐忧是“脱离地面的观念漫游”：如果把观念写成脱离具体印刷作坊、政治争吵与物质利益的“幽灵对话”，就很容易误以为思想是靠自身逻辑凭空演化的，从而忽视了观念落地时的血肉代价与社会土壤。',
+          dialogue: '试着把你钟爱的宏大概念放进具体历史语境（IAmO）和社会结构（ISMO）里落地检验：看一看同一个高贵概念，在权贵书房与街头酒馆里究竟经历了怎样的变形。'
+        }
+      },
+      IAMP: {
+        code: 'IAMP', group: '四、阐释 × 能动组（I-A）', name: '后殖民批判与去中心派', tag: '中心解构者',
+        motto: '「把单一中心地方化，在跨文明视野下重构多元现代性。」',
+        desc: '你站在跨文明与大历史的维度上，锋利审视西方中心主义与殖民知识体系，致力于打开更平等、多元的全球历史想象。',
+        scholars: '爱德华·萨义德、查克拉巴蒂', works: '《东方学》《把欧洲地方化》',
+        essay: {
+          intuition: '你拥有兼具全球广度与批判锋芒的“去中心”视野。你敏锐地意识到，我们习以为常的许多世界史分期、现代性标准乃至“文明/落后”的二元框架，本身就是近代殖民扩张与特定中心主义知识生产的产物。你拒绝把任何单一文明的经验当成全人类的唯一剧本，热衷于在跨文明的宏大尺度上拆解中心—他者的想象结构，让被遮蔽的非西方经验与多元现代性重新获得平等的理论尊严。',
+          tension: '这一范式在打破思想垄断上极具解放力量，但也需要警惕两种反噬：其一，过度强调对外部中心主义的批判，有时容易滑向对“本土传统”的浪漫化或本质主义美化，反而遮蔽了非西方社会内部的阶层、性别与权力压迫；其二，宏大话语批判若缺乏扎实的跨语种一手史料支撑，容易沦为立场先行的理论套话。',
+          dialogue: '把你的去中心宏大视野与区域社会实证（ESmO）或全球经济实证（ESMO）结合起来——既有拆解霸权话语的锋芒，又有硬核跨区域档案的重量。'
+        }
+      }
+    };
+
+    // 18 iconic historians/thinkers with 4D coordinates in [-1, 1]^4
+    // [epist (-1=E, +1=I), driver (-1=S, +1=A), scale (-1=M, +1=m), stance (-1=O, +1=P)]
+    const HISTORIANS = [
+      { name: '利奥波德·冯·兰克', en: 'Leopold von Ranke', code: 'EAmO', role: '现代实证史学之父', vec: [-0.95, 0.55, 0.55, -0.90], desc: '把一手官方档案与严格史料批判奉为史学生命线，主张“如实直书”，坚信每个时代都自有其独立价值。' },
+      { name: '钱大昕（乾嘉考据脉）', en: 'Qian Daxin', code: 'EAmO', role: '清代考据实学巨擘', vec: [-0.95, 0.35, 0.90, -0.80], desc: '以音韵、金石、历算与版本互勘立身，宁可十年考一字、绝不凭空发议论，是文本实证的极致代表。' },
+      { name: '司马光', en: 'Sima Guang', code: 'EAmP', role: '经世实录史官典范', vec: [-0.75, 0.70, 0.45, 0.85], desc: '一手握《考异》的严密实证，一手握“鉴前世之兴衰，考当今之得失”的经世关怀，在具体史实中提炼治道。' },
+      { name: '爱德华·吉本', en: 'Edward Gibbon', code: 'EAMO', role: '古典通史大师', vec: [-0.65, 0.60, -0.85, -0.55], desc: '以宏大实证叙事俯瞰千年帝国兴衰，字里行间带着启蒙时代的冷峻反讽与克制旁观的距离感。' },
+      { name: '托马斯·麦考莱', en: 'Thomas Macaulay', code: 'EAMP', role: '辉格史学代表', vec: [-0.60, 0.75, -0.80, 0.85], desc: '善于在浩繁史实中梳理出自由、理性与现代制度步步演进的清晰主线，充满历史方向感与公共雄心。' },
+      { name: '费尔南·布罗代尔', en: 'Fernand Braudel', code: 'ESMO', role: '年鉴学派长时段大师', vec: [-0.70, -0.95, -0.95, -0.75], desc: '将政治事件视作海面浪花，冷静测绘地理、气候、人口与地中海世界的深层客观长时段结构。' },
+      { name: '彭慕兰', en: 'Kenneth Pomeranz', code: 'ESMO', role: '全球比较经济史家', vec: [-0.75, -0.85, -0.85, -0.45], desc: '跳出单一国别与欧洲中心，以煤炭、白银与生态约束的硬核比较数据重写近代世界“大分流”。' },
+      { name: '伊曼纽尔·沃勒斯坦', en: 'Immanuel Wallerstein', code: 'ESMP', role: '世界体系论奠基人', vec: [-0.55, -0.95, -0.95, 0.80], desc: '以“中心—半边缘—边缘”的宏大经济结构，剖析现代资本主义世界体系如何周期性再生产不平等。' },
+      { name: '傅衣凌（华南社会史脉）', en: 'Fu Yiling', code: 'ESmO', role: '区域社会经济史先驱', vec: [-0.80, -0.75, 0.80, -0.65], desc: '把民间地契、族谱、碑刻与田野调查结合，冷静实证地解剖基层地方社会的真实结构与运转逻辑。' },
+      { name: '诺贝特·埃利亚斯', en: 'Norbert Elias', code: 'ISMO', role: '历史社会学大师', vec: [0.55, -0.80, -0.75, -0.65], desc: '在数百年长时段里追踪餐桌礼仪、羞耻感与国家垄断暴力如何同步塑造现代人的心态结构。' },
+      { name: 'E.P. 汤普森', en: 'E.P. Thompson', code: 'ISMP', role: '新左派文化唯物史家', vec: [0.65, -0.70, -0.55, 0.90], desc: '拒绝把阶级当成冰冷公式，从工人文化、习俗与抗争经验中看见宏大结构与人的双向塑造。' },
+      { name: '金伯莉·克伦肖（CRT 脉）', en: 'Kimberlé Crenshaw', code: 'ISMP', role: '批判种族理论与交叉性先驱', vec: [0.75, -0.85, -0.60, 0.95], desc: '敏锐解剖法律、种族与性别如何交织成系统性结构，直指“色盲中立”叙事背后被掩盖的制度不公。' },
+      { name: '勒华拉杜里', en: 'Emmanuel Le Roy Ladurie', code: 'ISmO', role: '历史人类学代表', vec: [0.65, -0.55, 0.85, -0.70], desc: '借宗教裁判所卷宗潜入中世纪山村《蒙塔尤》，像人类学家一样深描地方世界的象征与生活秩序。' },
+      { name: '米歇尔·福柯', en: 'Michel Foucault', code: 'ISmP', role: '知识考古与谱系学家', vec: [0.90, -0.80, 0.70, 0.90], desc: '切入监狱、疯人院与档案制度的微观现场，锋利拆解“知识—权力”如何规训具体身体与所谓常识。' },
+      { name: '昆廷·斯金纳', en: 'Quentin Skinner', code: 'IAmO', role: '剑桥语境思想史领袖', vec: [0.80, 0.85, 0.85, -0.85], desc: '坚决反对时代错置，主张重返古人具体的语言语境与论辩现场，先真正听懂他们当年在做什么。' },
+      { name: '卡洛·金茨堡', en: 'Carlo Ginzburg', code: 'IAmO', role: '微观史学旗手', vec: [0.75, 0.70, 0.95, -0.50], desc: '从一个 16 世纪磨坊主的异端脑洞出发，凭细微征兆撬开主流文化之下的隐秘大众精神世界。' },
+      { name: '海登·怀特', en: 'Hayden White', code: 'IAmP', role: '元史学与叙事解构大师', vec: [0.95, 0.75, 0.65, 0.75], desc: '揭示史书绝非透明玻璃，而是由隐喻、情节模式与意识形态修辞共同编织的语言艺术。' },
+      { name: '爱德华·萨义德', en: 'Edward Said', code: 'IAMP', role: '后殖民批判奠基人', vec: [0.85, 0.75, -0.85, 0.95], desc: '在东西方宏大跨文明视野下，锋利拆解“东方学”如何通过知识与叙事生产服务于殖民权力。' }
+    ];
+
+    const RAW_QUESTIONS = [
+      { axis: 'epist', q: '档案馆里两份同时代记录对同一场兵变说法截然相反，你最认同的做法是？', opts: [
+        { v: -2, t: '比对纸张、笔迹与第三份旁证反复互勘，直到钉死哪份是真' },
+        { v: -1, t: '交叉比对后先剔除明显失实之处，再谨慎保留存疑细节' },
+        { v: 1, t: '还原事件的同时，更要分析双方各自为何这样叙述' },
+        { v: 2, t: '“唯一真相”本是幻觉，两份文本的分歧与话语博弈才是核心史料' }
+      ]},
+      { axis: 'driver', q: '如果让你解释一个庞大帝国为何轰然倒塌，你最先排查？', opts: [
+        { v: -2, t: '气候恶化、人口过载、白银短缺与财政税收的彻底崩溃' },
+        { v: -1, t: '土地兼并、阶层固化与官僚体制的结构性失灵' },
+        { v: 1, t: '统治集团的政治误判、关键改革受挫与精英共识破裂' },
+        { v: 2, t: '正统观念动摇、新思想浪潮与人心认同的悄然转向' }
+      ]},
+      { axis: 'scale', q: '周末想看一部历史纪录片，哪一个片名最先吸引你点开？', opts: [
+        { v: -2, t: '《跨越千年的大洋：白银、瘟疫与欧亚帝国的共振》' },
+        { v: -1, t: '《三百年兴衰录：一个世界体系的崛起与黄昏》' },
+        { v: 1, t: '《1644年春天的江南一县：灾荒、税吏与乡绅》' },
+        { v: 2, t: '《磨坊主之死：16世纪意大利小镇的一桩异端审讯》' }
+      ]},
+      { axis: 'stance', q: '有人问你“读历史到底有什么用？”，你内心最接近哪种回答？', opts: [
+        { v: -2, t: '不必处处讲“有用”——纯粹出于好奇，想忠实理解人类曾如何活过' },
+        { v: -1, t: '拓宽见识与同理心，让人学会跳出当下、平静看待世事起落' },
+        { v: 1, t: '以史为鉴，看清当下社会问题的来龙去脉，少走弯路' },
+        { v: 2, t: '为了照亮和改变当下——拆解习以为常的不公，开辟新的可能' }
+      ]},
+      { axis: 'epist', q: '面对一篇流传甚广、但明显带有夸大甚至虚构成分的古代笔记，你怎么看？', opts: [
+        { v: -2, t: '无正史或出土文献互证就不能当史实，最多拿来做伪书辨析' },
+        { v: -1, t: '谨慎筛选其中无意流露的纪年、职官或物价细节，其余不可轻信' },
+        { v: 1, t: '即使情节不真，它也折射出当时士人或民间的真实焦虑与想象' },
+        { v: 2, t: '虚构与谣言本身就是历史现实，揭示了文化如何编织意义' }
+      ]},
+      { axis: 'driver', q: '你如何评价“伟大人物（或关键决策者）”在历史转折中的作用？', opts: [
+        { v: -2, t: '他们只是结构浪潮上的浪花，换一个人大趋势依然会相似发生' },
+        { v: -1, t: '人物只能在时代给定的结构牢笼里做有限选择，结构决定上限' },
+        { v: 1, t: '在关键岔路口，具体人物的胆识与偶然抉择确实能改写几十年走向' },
+        { v: 2, t: '结构不会自己行动，历史归根结底是由人的意图与行动创造的' }
+      ]},
+      { axis: 'scale', q: '如果给你三年时间写一本历史专著，你最想挑哪种尺度？', opts: [
+        { v: -2, t: '跨越大洲与数个世纪的比较研究，勾勒人类文明的大脉络' },
+        { v: -1, t: '一个国家或整个时代（如“19世纪欧洲”）的总体演变史' },
+        { v: 1, t: '一座城市、一个宗族或一场关键战役的深度剖析' },
+        { v: 2, t: '追踪一个普通人、一桩离奇案件或一份日记，以显微镜看大时代' }
+      ]},
+      { axis: 'stance', q: '读到古人某些在今天看来极其残酷的习俗（如猎巫、酷刑），你的本能反应是？', opts: [
+        { v: -2, t: '先把现代道德放一边，冷静弄清它在当时世界观里为何“合情合理”' },
+        { v: -1, t: '内心虽不认同，但研究者必须克制义愤，避免居高临下审判古人' },
+        { v: 1, t: '理解语境的同时绝不能替压迫洗白，必须点明其中的暴力与受害者' },
+        { v: 2, t: '追踪这种暴力如何换了马甲延续到今天，让沉默者重新被听见' }
+      ]},
+      { axis: 'epist', q: '读一本历史专著时，哪一点最能赢得你的信任？', opts: [
+        { v: -2, t: '注释密密麻麻，每句判断都能追到一手档案、碑刻或善本原件' },
+        { v: -1, t: '史料扎实、时间线严密，不随意做超出证据范围的推论' },
+        { v: 1, t: '能把平淡的旧史料读出新意，揭示隐藏在字面背后的深层逻辑' },
+        { v: 2, t: '自觉反思史料本身的局限与偏见，追问“史料为何能留存下来”' }
+      ]},
+      { axis: 'driver', q: '探讨一场改变时代的大革命为何爆发，你最看重哪条线索？', opts: [
+        { v: -2, t: '生产方式转型、阶级利益不可调和与底层长期的物质匮乏' },
+        { v: -1, t: '旧制度无法吸纳新兴社会阶层，导致国家机器陷入结构危机' },
+        { v: 1, t: '小册子、酒馆里的思想传播如何让人们突然觉得“旧世界不可忍受”' },
+        { v: 2, t: '革命者如何发明全新的政治语言、仪式与乌托邦想象重塑人心' }
+      ]},
+      { axis: 'scale', q: '下面哪种历史书最容易让你读不下去？', opts: [
+        { v: -2, t: '满篇琐碎考证和冷僻个案，读完不知道对理解大历史有什么用' },
+        { v: -1, t: '只盯着一城一地一人物，缺乏横向比较与长时段视野' },
+        { v: 1, t: '动辄横跨五百年、三大洲，却看不到一个有血有肉的具体现场' },
+        { v: 2, t: '宏大抽象概念满天飞，把活生生的人压缩成了冰冷的统计数字' }
+      ]},
+      { axis: 'stance', q: '对于克罗齐的名言“一切历史都是当代史”，你的态度是？', opts: [
+        { v: -2, t: '这是最危险的借口——迎合当下热点只会把历史变成任人打扮的工具' },
+        { v: -1, t: '问题意识可以来自当下，但进入研究后必须严格守护过去的独立性' },
+        { v: 1, t: '很现实，每一代人本来就是带着当下的困惑去重读过去的' },
+        { v: 2, t: '完全赞同！不回应现实痛点的历史学，只是象牙塔里的古董收藏' }
+      ]},
+      { axis: 'epist', q: '兰克说史家的任务是“如实直书（展示过去实际上如何发生）”，你怎么看？', opts: [
+        { v: -2, t: '这是史学安身立命的最高准则，偏离它历史学就沦为了文学或宣传' },
+        { v: -1, t: '完全客观虽难，但把它当作努力逼近的标尺依然不可或缺' },
+        { v: 1, t: '挑选史料、组织情节本身就已经是阐释了，“纯客观”并不存在' },
+        { v: 2, t: '这句话本身就是修辞伪装——所有史书都是被建构出来的叙事' }
+      ]},
+      { axis: 'driver', q: '一项沿袭数百年的古老制度突然瓦解，你直觉背后的头号推手是？', opts: [
+        { v: -2, t: '技术进步、贸易改道或经济基础变迁让它彻底失去物质支撑' },
+        { v: -1, t: '人口流动与社会分层变化，使旧制度的维持成本高到无法运转' },
+        { v: 1, t: '一代知识分子或改革家的持续思想批判，瓦解了其合法性' },
+        { v: 2, t: '日常实践中的人们不再相信它背后的意义与神圣性，它便从内部空心化' }
+      ]},
+      { axis: 'scale', q: '在你的直觉里，最能看清历史真相的“时间单位”是？', opts: [
+        { v: -2, t: '数百年甚至上千年的长时段——拉得够远，才能看见真正的曲线' },
+        { v: -1, t: '几十年到一两百年的中时段——足以看清一整代制度的兴衰' },
+        { v: 1, t: '某几个关键年份或特定历史节点——转折往往浓缩在风暴眼之中' },
+        { v: 2, t: '某一天、一场审判或一次节庆——浓缩切片里藏着整个世界的纹理' }
+      ]},
+      { axis: 'stance', q: '两位著名学者就同一历史事件激烈争论，你更倾向于欣赏哪一位？', opts: [
+        { v: -2, t: '更冷静克制、不带现实政治情绪、只就史料论史料的那一位' },
+        { v: -1, t: '尽量悬置个人立场、把各方历史处境都讲透的学者' },
+        { v: 1, t: '敢于亮明立场，论证扎实且带有现实关怀的学者' },
+        { v: 2, t: '敢于打破“伪中立”、直指历史背后权力与不平等的批判型学者' }
+      ]},
+      { axis: 'epist', q: '研究史料极度匮乏的时期，手上只有几份零碎诉讼残卷，你会？', opts: [
+        { v: -2, t: '有一分材料说一分话，缺环处坚决留白，绝不靠理论填补空白' },
+        { v: -1, t: '先做严谨文献补正与年代排比，尽量扩大实证边界再谨慎立论' },
+        { v: 1, t: '借助人类学或社会学视角，对这几份残卷做细致的语境深描' },
+        { v: 2, t: '追问“为何留下的偏偏是诉讼卷宗”，从档案的沉默里读出权力机制' }
+      ]},
+      { axis: 'driver', q: '面对“如果某位统帅当时没生病，历史就会完全不同”的说法，你怎么看？', opts: [
+        { v: -2, t: '典型的短视幻觉，一场病改不了人口、工业与地缘结构的长期胜负' },
+        { v: -1, t: '偶然事件或许会改变时间点，但很难扭转大结构的必然方向' },
+        { v: 1, t: '历史充满路径依赖，一次偶然胜负完全可能把人类推向另一条轨道' },
+        { v: 2, t: '正因为历史不是机械决定论，具体人的临场抉择才如此迷人' }
+      ]},
+      { axis: 'scale', q: '如果能获得一种历史观察者的超能力，你更想要？', opts: [
+        { v: -2, t: '上帝视角的“延时摄影”，俯瞰数百年间贸易、迁徙与疆域动态' },
+        { v: -1, t: '同一天瞬间切换欧亚美多个港口与都城，做跨区域同步观察' },
+        { v: 1, t: '深入一个具体村落或衙门住上一年，摸清当地每一条人际利益网' },
+        { v: 2, t: '贴身跟随一位历史当事人三天，听清他说的每句话、读的每页书' }
+      ]},
+      { axis: 'stance', q: '看到有人用“内卷”“资本”等现代概念去分析一千年前的古人，你会？', opts: [
+        { v: -2, t: '非常警惕！这是时代错置，应尽量回到古人自己的概念体系里说话' },
+        { v: -1, t: '除非严格界定边界，否则容易扭曲古人真实想法，能不用就少用' },
+        { v: 1, t: '只要能帮当代读者抓住本质问题，适度借用现代概念很有启发' },
+        { v: 2, t: '历史本就是写给今人看的，用当代批判理论激活古老材料正是魅力所在' }
+      ]},
+      { axis: 'epist', q: '有人说“优秀的历史书与优秀的小说在叙事结构上没有本质区别”，你倾向于？', opts: [
+        { v: -2, t: '完全反对！历史受制于铁一般的证据与证伪规则，和虚构有天壤之别' },
+        { v: -1, t: '历史写作可以讲究文采，但核心竞争力永远是史实准确而非叙事技巧' },
+        { v: 1, t: '有道理，史家同样在用悲剧、讽刺或史诗的叙事套路来组织过去' },
+        { v: 2, t: '深以为然，历史本质上就是以档案为素材的语言建构，修辞决定意义' }
+      ]},
+      { axis: 'driver', q: '想理解某个时代的普通人为何突然改变了生活方式，你会先查？', opts: [
+        { v: -2, t: '同期物价、工资、税率、住房面积与交通基础设施的变化' },
+        { v: -1, t: '家庭经济结构、劳作制度与社区组织形式的调整' },
+        { v: 1, t: '当时畅销的通俗读物、家训、布道词与流行审美风尚' },
+        { v: 2, t: '人们脑中关于“体面、幸福、羞耻与自我”的核心观念如何转变' }
+      ]},
+      { axis: 'scale', q: '面对一个极不寻常的边缘个案（比如脑洞惊人的古代农民），你的态度是？', opts: [
+        { v: -2, t: '统计学上属于极端离群值，不具代表性，不能拿来推论整个时代' },
+        { v: -1, t: '很有趣，但必须放回宏观大数据的坐标系里校准它的位置' },
+        { v: 1, t: '正是这种“反常”个案，最能暴露常态社会平时藏起来的边界' },
+        { v: 2, t: '所谓“反常的常态”正是历史最宝贵的入口，小人物的裂缝能照亮时代' }
+      ]},
+      { axis: 'stance', q: '城市重修一座充满争议的历史纪念馆，史学家最该扮演的角色是？', opts: [
+        { v: -2, t: '退居幕后做好史实核查与文物保护，不卷入公共舆论的价值站队' },
+        { v: -1, t: '尽量客观完整地呈现各方史料原貌，把评价权留给观众自己' },
+        { v: 1, t: '积极参与公共讨论，提醒大众警惕被简化美化的单一叙事' },
+        { v: 2, t: '主动推动把长期被忽略的普通人、女性或边缘群体记忆写进核心' }
+      ]},
+      { axis: 'epist', q: '参观一场古代帝国文物特展，你最想听策展人讲什么？', opts: [
+        { v: -2, t: '每件文物的出土层位、断代依据、铭文释读与精确历史背景' },
+        { v: -1, t: '文物如何印证或修正传世文献里的具体历史记载' },
+        { v: 1, t: '这些器物在当时人的仪式、审美与日常生活中究竟意味着什么' },
+        { v: 2, t: '博物馆为何选择这样摆放它们？这套展陈叙事塑造了怎样的历史记忆' }
+      ]},
+      { axis: 'driver', q: '如果必须给历史学找一个最亲密的“邻居学科”，你首推？', opts: [
+        { v: -2, t: '经济学与地理学——它们揭示最硬核的物质边界与资源流向' },
+        { v: -1, t: '社会学与政治学——它们擅长剖析制度、阶层与组织机制' },
+        { v: 1, t: '文化人类学与文学批评——它们最懂象征、仪式与人的微妙表达' },
+        { v: 2, t: '哲学与思想史——它们直击人类观念与精神世界的核心演变' }
+      ]},
+      { axis: 'scale', q: '当你研究某个国家的历史时，你最自然的视野边界是？', opts: [
+        { v: -2, t: '必须跳出民族国家框架，放到全球贸易、物种与跨文明网络里看' },
+        { v: -1, t: '至少要放到整个大区域（如东亚世界、地中海世界）的互动中理解' },
+        { v: 1, t: '聚焦特定省区、流域或地方社会，把内部肌理吃透更重要' },
+        { v: 2, t: '聚焦极具体的微观场域——一间印刷作坊、一座法庭或一条街道' }
+      ]},
+      { axis: 'stance', q: '选一句话刻在“理想史学家”的书桌前，你会选？', opts: [
+        { v: -2, t: '「既不嘲笑，也不哭泣，更不憎恨，唯有理解。」' },
+        { v: -1, t: '「尊重过去的异质性，不以今律古，不妄加评断。」' },
+        { v: 1, t: '「鉴前世之兴衰，考当今之得失。」' },
+        { v: 2, t: '「逆着历史的毛发去刷理，为无声者找回声音。」' }
+      ]}
+    ];
+
+    const PERMS = [
+      [0, 2, 1, 3], [3, 1, 2, 0], [1, 3, 0, 2], [2, 0, 3, 1],
+      [0, 3, 1, 2], [2, 1, 3, 0], [1, 0, 2, 3], [3, 2, 0, 1]
+    ];
+    const QUESTIONS = RAW_QUESTIONS.map((q, idx) => ({
+      axis: q.axis, q: q.q, opts: PERMS[idx % PERMS.length].map(i => q.opts[i])
+    }));
+
+    function getToolkit(code) {
+      const tools = [];
+      if (code[0] === 'E' && code[2] === 'm') tools.push('档案校勘', '碑刻金石', '契约文书');
+      if (code[0] === 'E' && code[2] === 'M') tools.push('计量史学', '历史地理 GIS', '物价/气候长序列');
+      if (code[0] === 'I' && code[2] === 'm') tools.push('口述史', '文本细读', '图像证史');
+      if (code[0] === 'I' && code[2] === 'M') tools.push('概念史语料库', '比较文明分析', '话语谱系');
+      if (code[1] === 'S') tools.push('环境史 / 经济统计');
+      else tools.push('记忆史 / 书信日记');
+      return tools;
+    }
+
+    function getOppositeCode(code) {
+      return (code[0] === 'E' ? 'I' : 'E') +
+             (code[1] === 'S' ? 'A' : 'S') +
+             (code[2] === 'M' ? 'm' : 'M') +
+             (code[3] === 'O' ? 'P' : 'O');
+    }
+
+    let state = { view: 'start', prevView: 'start', step: 0, answers: [], copied: false, showAllProx: false };
+
+    document.getElementById('theme-toggle').onclick = () => {
+      const root = document.documentElement;
+      root.setAttribute('data-theme', root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    };
+
+    window.addEventListener('keydown', (e) => {
+      if (state.view !== 'quiz') return;
+      const map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
+      const idx = map[e.key.toLowerCase()];
+      if (idx !== undefined) {
+        state.answers[state.step] = idx;
+        if (state.step + 1 < QUESTIONS.length) state.step++;
+        else state.view = 'result';
+        render();
+      }
+    });
+
+    function buildNuanceNote(axes) {
+      const list = [
+        { name: '认识论', side: axes.epist.side, strength: Math.abs(axes.epist.pct - 50) },
+        { name: '动力观', side: axes.driver.side, strength: Math.abs(axes.driver.pct - 50) },
+        { name: '尺度观', side: axes.scale.side, strength: Math.abs(axes.scale.pct - 50) },
+        { name: '史家立场', side: axes.stance.side, strength: Math.abs(axes.stance.pct - 50) }
+      ].sort((a, b) => b.strength - a.strength);
+      const strongest = list[0];
+      const softest = list[list.length - 1];
+      if (softest.strength <= 10) {
+        return `从你的四维强度来看，你在【${strongest.name}】上立场最为鲜明（${strongest.side}），是支撑你历史观的核心锚点；而在【${softest.name}】上则接近中间平衡区（${softest.side}），说明你并非教条主义者，能根据具体史料灵活切换视角。`;
+      }
+      return `从你的四维强度来看，四个维度均呈现出清晰而一致的倾向，其中【${strongest.name}】（${strongest.side}）是你最坚定的直觉底色，整体属于辨识度极高的纯粹型史学取向。`;
+    }
+
+    function computeResult() {
+      const sums = { epist: 0, driver: 0, scale: 0, stance: 0 };
+      state.answers.forEach((optIdx, qIdx) => {
+        const q = QUESTIONS[qIdx];
+        sums[q.axis] += q.opts[optIdx].v;
+      });
+      const vec = [sums.epist / 14, sums.driver / 14, sums.scale / 14, sums.stance / 14];
+      const toPct = (sum) => Math.max(5, Math.min(95, Math.round(((sum + 14) / 28) * 100)));
+      const epistPct = toPct(sums.epist), driverPct = toPct(sums.driver), scalePct = toPct(sums.scale), stancePct = toPct(sums.stance);
+      const code = (sums.epist > 0 ? 'I' : 'E') + (sums.driver > 0 ? 'A' : 'S') + (sums.scale > 0 ? 'm' : 'M') + (sums.stance > 0 ? 'P' : 'O');
+
+      const proximity = HISTORIANS.map(h => {
+        const dist = Math.sqrt(
+          Math.pow(vec[0] - h.vec[0], 2) +
+          Math.pow(vec[1] - h.vec[1], 2) +
+          Math.pow(vec[2] - h.vec[2], 2) +
+          Math.pow(vec[3] - h.vec[3], 2)
+        );
+        const score = Math.round(Math.max(6, Math.min(99, (1 - dist / 3.6) * 100)));
+        return { ...h, score };
+      }).sort((a, b) => b.score - a.score);
+
+      const axes = {
+        epist: { left: '实证 E', right: '阐释 I', pct: epistPct, side: sums.epist > 0 ? `阐释 I · ${epistPct}%` : `实证 E · ${100 - epistPct}%` },
+        driver: { left: '结构 S', right: '能动 A', pct: driverPct, side: sums.driver > 0 ? `能动 A · ${driverPct}%` : `结构 S · ${100 - driverPct}%` },
+        scale: { left: '宏观 M', right: '微观 m', pct: scalePct, side: sums.scale > 0 ? `微观 m · ${scalePct}%` : `宏观 M · ${100 - scalePct}%` },
+        stance: { left: '超然 O', right: '介入 P', pct: stancePct, side: sums.stance > 0 ? `介入 P · ${stancePct}%` : `超然 O · ${100 - stancePct}%` }
+      };
+
+      return {
+        code, paradigm: PARADIGMS[code], opposite: PARADIGMS[getOppositeCode(code)],
+        toolkit: getToolkit(code), axes, proximity, nuance: buildNuanceNote(axes)
+      };
+    }
+
+    function copyResult(res) {
+      const p = res.paradigm;
+      const top3 = res.proximity.slice(0, 3).map(h => `${h.name}(${h.score}%)`).join('、');
+      const far = res.proximity[res.proximity.length - 1];
+      const text = `【史学范式十六型测试结果】\n我的范式：${p.code} · ${p.name}（${p.tag}）\n四维坐标：${res.axes.epist.side}｜${res.axes.driver.side}｜${res.axes.scale.side}｜${res.axes.stance.side}\n核心信条：${p.motto}\n立场最亲近的史学家：${top3}\n思想最遥远的对照者：${far.name}(${far.score}%)\n推荐方法工具箱：${res.toolkit.join('、')}`;
+      const done = () => { state.copied = true; render(); setTimeout(() => { state.copied = false; render(); }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done);
+      else {
+        const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta);
+        ta.select(); document.execCommand('copy'); document.body.removeChild(ta); done();
+      }
+    }
+
+    function renderAxis(a) {
+      return `
+        <div>
+          <div class="axis-labels">
+            <span style="color:var(--muted)">${a.left}</span>
+            <strong>${a.side}</strong>
+            <span style="color:var(--muted)">${a.right}</span>
+          </div>
+          <div class="axis-bar">
+            <div class="axis-mid"></div>
+            <div class="axis-val" style="left:${Math.min(50, a.pct)}%; width:${Math.max(4, Math.abs(a.pct - 50))}%"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function render() {
+      const app = document.getElementById('app');
+      if (state.view === 'start') {
+        app.innerHTML = `
+          <div class="eyebrow">Historiography 16 · 四维正交 28 题</div>
+          <h1>史学范式十六型测试</h1>
+          <p class="lead">严格区分「阐释范式」与「研究方法」：通过 28 道沉浸式史学情境题（每维 7 题），精准定位你的四维史学哲学坐标、18 位代表史学家立场亲近度与深度范式解读。</p>
+          <div class="dim-grid">
+            <div class="dim-box"><span class="dim-code">E / I</span><strong>认识论</strong>：实证还原 ↔ 阐释建构</div>
+            <div class="dim-box"><span class="dim-code">S / A</span><strong>动力观</strong>：结构制约 ↔ 观念能动</div>
+            <div class="dim-box"><span class="dim-code">M / m</span><strong>尺度观</strong>：宏观长程 ↔ 微观语境</div>
+            <div class="dim-box"><span class="dim-code">O / P</span><strong>史家立场</strong>：超然本位 ↔ 介入批判</div>
+          </div>
+          <div class="btn-row">
+            <button id="btn-start" class="btn btn-primary">开始 28 题测试</button>
+            <button id="btn-gallery" class="btn">浏览 16 型范式总图谱</button>
+          </div>
+        `;
+      } else if (state.view === 'quiz') {
+        const q = QUESTIONS[state.step];
+        const axisNames = { epist: '认识论 · E/I', driver: '动力观 · S/A', scale: '尺度观 · M/m', stance: '史家立场 · O/P' };
+        const labels = ['A', 'B', 'C', 'D'];
+        app.innerHTML = `
+          <div class="progress-head">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <strong style="color:var(--accent)">第 ${state.step + 1} / ${QUESTIONS.length} 题</strong>
+              <span class="axis-pill">${axisNames[q.axis]}</span>
+              ${state.step > 0 ? `<button id="btn-back" class="link-btn">返回上一题</button>` : ''}
+            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:${(state.step / QUESTIONS.length) * 100}%"></div></div>
+          </div>
+          <h2 class="q-title">${q.q}</h2>
+          <div class="opt-list">
+            ${q.opts.map((o, i) => `
+              <button class="opt" data-idx="${i}">
+                <span class="opt-key">${labels[i]}</span>
+                <span>${o.t}</span>
+              </button>
+            `).join('')}
+          </div>
+          <div class="kbd-hint">提示：可直接按键盘 1-4 或 A-D 快速作答</div>
+        `;
+      } else if (state.view === 'result') {
+        const res = computeResult();
+        const p = res.paradigm;
+        const shownProx = state.showAllProx ? res.proximity : res.proximity.slice(0, 5);
+        const farthest = res.proximity[res.proximity.length - 1];
+        app.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap">
+            <div>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+                <span class="code-badge">${p.code}</span>
+                <span class="tag-pill">${p.tag}</span>
+                <span style="font-size:12px;color:var(--muted);font-family:system-ui,sans-serif">${p.group}</span>
+              </div>
+              <h1 style="margin:10px 0 2px">${p.name}</h1>
+            </div>
+            <div style="text-align:right;font-family:system-ui,sans-serif;font-size:13px">
+              <div style="color:var(--muted)">镜像对照范式</div>
+              <strong style="color:var(--accent);font-family:ui-monospace,monospace">${res.opposite.code}</strong>
+              <div>${res.opposite.name}</div>
+            </div>
+          </div>
+          <div class="motto">${p.motto}</div>
+          <p style="margin:0;font-size:15px">${p.desc}</p>
+          <div class="axes-grid">
+            ${renderAxis(res.axes.epist)}
+            ${renderAxis(res.axes.driver)}
+            ${renderAxis(res.axes.scale)}
+            ${renderAxis(res.axes.stance)}
+          </div>
+          <div class="meta-grid">
+            <div class="meta-box">
+              <div class="meta-label">代表学者 & 入门经典</div>
+              <div><strong>${p.scholars}</strong></div>
+              <div style="color:var(--muted);margin-top:3px">${p.works}</div>
+            </div>
+            <div class="meta-box">
+              <div class="meta-label">推荐方法工具箱（方法层，非范式）</div>
+              <div class="tool-tags">${res.toolkit.map(t => `<span class="tool-tag">${t}</span>`).join('')}</div>
+            </div>
+          </div>
+
+          <div class="section-divider">
+            <div class="section-title">主测试结果深度解读</div>
+            <div class="essay-block">
+              <div class="essay-part">
+                <div class="essay-part-title">一、你的史学直觉与核心方法</div>
+                <p>${p.essay.intuition}</p>
+              </div>
+              <div class="essay-part">
+                <div class="essay-part-title">二、你的坐标细微特征</div>
+                <p>${res.nuance}</p>
+              </div>
+              <div class="essay-part">
+                <div class="essay-part-title">三、潜在盲区与内在张力</div>
+                <p>${p.essay.tension}</p>
+              </div>
+              <div class="essay-part">
+                <div class="essay-part-title">四、进阶对话与拓展建议</div>
+                <p>${p.essay.dialogue}</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-divider">
+            <div class="section-title">
+              <span>史学家立场亲近度（Proximity）</span>
+              <button id="btn-toggle-prox" class="link-btn">${state.showAllProx ? '收起为前 5 位' : '展开全部 18 位史学家'}</button>
+            </div>
+            <div class="prox-list">
+              ${shownProx.map((h, i) => `
+                <div class="prox-card ${i === 0 ? 'top1' : ''}">
+                  <div class="prox-head">
+                    <div>
+                      <span class="prox-name">${i + 1}. ${h.name}</span>
+                      <span class="prox-role"> · ${h.role}（${h.code}）</span>
+                    </div>
+                    <span class="prox-score">亲近度 ${h.score}%</span>
+                  </div>
+                  <div class="prox-track"><div class="prox-fill" style="width:${h.score}%"></div></div>
+                  <p class="prox-desc">${h.desc}</p>
+                </div>
+              `).join('')}
+              ${!state.showAllProx ? `
+                <div class="prox-card far">
+                  <div class="prox-head">
+                    <div>
+                      <span class="prox-name">最遥远的思想他者：${farthest.name}</span>
+                      <span class="prox-role"> · ${farthest.role}（${farthest.code}）</span>
+                    </div>
+                    <span class="prox-score" style="color:var(--warn)">亲近度 ${farthest.score}%</span>
+                  </div>
+                  <div class="prox-track"><div class="prox-fill" style="width:${farthest.score}%;background:var(--warn)"></div></div>
+                  <p class="prox-desc">${farthest.desc}——你们在认识论或史家立场上几乎分处坐标两端，恰是最具张力的思想对照。</p>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button id="btn-copy" class="btn btn-primary">${state.copied ? '已复制分享文案 ✓' : '复制分享结果'}</button>
+            <button id="btn-gallery" class="btn">查看全部 16 型图谱</button>
+            <button id="btn-restart" class="btn">重新测试</button>
+          </div>
+        `;
+      } else if (state.view === 'gallery') {
+        const myCode = state.answers.length === QUESTIONS.length ? computeResult().code : null;
+        const groups = ['一、实证 × 能动组（E-A）', '二、实证 × 结构组（E-S）', '三、阐释 × 结构组（I-S）', '四、阐释 × 能动组（I-A）'];
+        const sections = groups.map(g => {
+          const items = Object.values(PARADIGMS).filter(p => p.group === g);
+          return `
+            <div class="group-title">${g}</div>
+            <div class="gallery-grid">
+              ${items.map(p => `
+                <div class="gallery-card ${myCode === p.code ? 'mine' : ''}">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+                    <strong style="font-family:ui-monospace,monospace;color:var(--accent)">${p.code}</strong>
+                    <span style="font-size:12px;color:var(--muted);font-family:system-ui,sans-serif">${p.tag}</span>
+                  </div>
+                  <div style="font-weight:700;margin:4px 0 3px">${p.name}</div>
+                  <div style="font-size:13px;color:var(--muted);margin-bottom:5px">${p.motto}</div>
+                  <div style="font-size:12px;color:var(--muted);font-family:system-ui,sans-serif">代表：${p.scholars}</div>
+                </div>
+              `).join('')}
+            </div>
+          `;
+        }).join('');
+        app.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <h1 style="margin:0;font-size:22px">史学范式 16 型总图谱</h1>
+            <button id="btn-close-gallery" class="btn" style="padding:6px 14px;font-size:13px">返回</button>
+          </div>
+          ${sections}
+        `;
+      }
+
+      const $ = id => document.getElementById(id);
+      if ($('btn-start')) $('btn-start').onclick = () => { state.view = 'quiz'; state.step = 0; state.answers = []; state.showAllProx = false; render(); };
+      if ($('btn-gallery')) $('btn-gallery').onclick = () => { state.prevView = state.view; state.view = 'gallery'; render(); };
+      if ($('btn-close-gallery')) $('btn-close-gallery').onclick = () => { state.view = state.prevView; render(); };
+      if ($('btn-back')) $('btn-back').onclick = () => { if (state.step > 0) { state.step--; state.answers.pop(); render(); } };
+      if ($('btn-restart')) $('btn-restart').onclick = () => { state.view = 'quiz'; state.step = 0; state.answers = []; state.copied = false; state.showAllProx = false; render(); };
+      if ($('btn-copy')) $('btn-copy').onclick = () => copyResult(computeResult());
+      if ($('btn-toggle-prox')) $('btn-toggle-prox').onclick = () => { state.showAllProx = !state.showAllProx; render(); };
+      document.querySelectorAll('.opt').forEach(btn => {
+        btn.onclick = () => {
+          state.answers[state.step] = Number(btn.getAttribute('data-idx'));
+          if (state.step + 1 < QUESTIONS.length) state.step++;
+          else state.view = 'result';
+          render();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+      });
+    }
+
+    render();
+  </script>
+</body>
+</html>
