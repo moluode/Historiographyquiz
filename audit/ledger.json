@@ -1980,6 +1980,15 @@
       "checked": "2026-11-28",
       "source": "UCSB Political Science 讣告 https://polsci.ucsb.edu/node/710；BlackPast https://blackpast.org/african-american-history/robinson-cedric-1940-2016",
       "comment": "政治学改为族裔研究：1994–1997 年任 UCSB 黑人研究系主任，并主持黑人研究中心"
+    },
+    "h:萨迪亚·哈特曼:disc": {
+      "hash": "e7bca0d15576",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "",
+      "comment": "作者决定：非裔研究统一标为族裔研究"
     }
   }
 }
