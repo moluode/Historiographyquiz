@@ -1971,6 +1971,15 @@
       "checked": "2026-11-28",
       "source": "",
       "comment": "随第 01 轮改判调整"
+    },
+    "h:塞德里克·罗宾逊:disc": {
+      "hash": "18fdcb0f9079",
+      "kind": "fact",
+      "status": "fixed",
+      "round": 1,
+      "checked": "2026-11-28",
+      "source": "UCSB Political Science 讣告 https://polsci.ucsb.edu/node/710；BlackPast https://blackpast.org/african-american-history/robinson-cedric-1940-2016",
+      "comment": "政治学改为族裔研究：1994–1997 年任 UCSB 黑人研究系主任，并主持黑人研究中心"
     }
   }
 }
