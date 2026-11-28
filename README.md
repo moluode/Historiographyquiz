@@ -18,7 +18,7 @@
 
 结果页给出 32 型范式解读、70 位历史思想者（含社会学、人类学、性别研究、族裔研究与后殖民研究学者）的立场亲近度，以及推荐方法工具箱。研究方法（口述史、计量史学、碑刻校勘等）与阐释范式分开呈现。
 
-设计说明见 [docs/redesign-32-types.md](docs/redesign-32-types.md)。
+五个维度的完整定义见 [docs/dimensions.md](docs/dimensions.md)，重构设计说明见 [docs/redesign-32-types.md](docs/redesign-32-types.md)。
 
 ## 在线部署（GitHub Pages）
 1. 将本仓库推至 GitHub 公开仓库。
