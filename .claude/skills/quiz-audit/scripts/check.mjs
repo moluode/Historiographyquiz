@@ -120,6 +120,24 @@ if (table) {
   nos.forEach((n, i) => { if (n !== i + 1) add('warn', 'docs-sync', `文档人物表编号不连续：第 ${i + 1} 行编号为 ${n}`); });
 }
 
+// ---------- F2. 文档 32 型总表与页面同步（类型名、代表人物） ----------
+{
+  const f = 'docs/redesign-32-types.md';
+  const docLines = fs.readFileSync(path.join(root, f), 'utf8').split(/\r?\n/);
+  const seen = new Set();
+  docLines.forEach((line, i) => {
+    const m = line.match(/^\| ([EI][AS][mM][OP]-[TB]) \| ([^|]+?) \| ([^|]+?) \|\s*$/);
+    if (!m) return;
+    const p = PARADIGM_LIST.find(x => x.code === m[1]);
+    if (!p) return;
+    seen.add(p.code);
+    const w = `${f}:${i + 1}`;
+    if (m[2] !== p.name) add('error', 'docs-sync', `32 型总表 ${p.code} 名为“${m[2]}”，页面为“${p.name}”`, w);
+    if (m[3].replace(/（存疑）$/, '') !== p.scholars) add('error', 'docs-sync', `32 型总表 ${p.code} 的代表人物与页面不同：文档“${m[3]}”，页面“${p.scholars}”`, w);
+  });
+  for (const p of PARADIGM_LIST) if (!seen.has(p.code)) add('error', 'docs-sync', `32 型总表缺少 ${p.code}`);
+}
+
 // ---------- G. 分布与模拟（只给提示） ----------
 const singles = codes.filter(c => cellCount[c] === 1);
 const crowded = codes.filter(c => cellCount[c] >= 7);

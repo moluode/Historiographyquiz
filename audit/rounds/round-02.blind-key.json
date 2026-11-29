@@ -1,0 +1,1055 @@
+{
+  "seed": 1079598592,
+  "key": {
+    "Q01": {
+      "qid": "q:epist:3",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 1,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 2,
+          "sub": null
+        }
+      }
+    },
+    "Q02": {
+      "qid": "q:driver:13",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": "col"
+        },
+        "B": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "C": {
+          "v": -2,
+          "sub": "mat"
+        },
+        "D": {
+          "v": -2,
+          "sub": "cul"
+        }
+      }
+    },
+    "Q03": {
+      "qid": "q:scale:26",
+      "opts": {
+        "A": {
+          "v": -1,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q04": {
+      "qid": "q:stance:31",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": -2,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q05": {
+      "qid": "q:view:45",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 1,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q06": {
+      "qid": "q:epist:0",
+      "opts": {
+        "A": {
+          "v": -1,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": 1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q07": {
+      "qid": "q:epist:2",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": -2,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q08": {
+      "qid": "q:view:48",
+      "opts": {
+        "A": {
+          "v": -1,
+          "sub": null
+        },
+        "B": {
+          "v": -2,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q09": {
+      "qid": "q:stance:32",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": -2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q10": {
+      "qid": "q:scale:24",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q11": {
+      "qid": "q:view:41",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q12": {
+      "qid": "q:view:46",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q13": {
+      "qid": "q:epist:9",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 1,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 2,
+          "sub": null
+        }
+      }
+    },
+    "Q14": {
+      "qid": "q:view:43",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q15": {
+      "qid": "q:scale:27",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q16": {
+      "qid": "q:stance:33",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q17": {
+      "qid": "q:epist:1",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 1,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q18": {
+      "qid": "q:stance:36",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q19": {
+      "qid": "q:driver:17",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "B": {
+          "v": 2,
+          "sub": "col"
+        },
+        "C": {
+          "v": -2,
+          "sub": "cul"
+        },
+        "D": {
+          "v": -2,
+          "sub": "mat"
+        }
+      }
+    },
+    "Q20": {
+      "qid": "q:driver:14",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": "mat"
+        },
+        "B": {
+          "v": -2,
+          "sub": "cul"
+        },
+        "C": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "D": {
+          "v": 2,
+          "sub": "col"
+        }
+      }
+    },
+    "Q21": {
+      "qid": "q:scale:21",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": 1,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q22": {
+      "qid": "q:stance:34",
+      "opts": {
+        "A": {
+          "v": -1,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q23": {
+      "qid": "q:driver:19",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": "mat"
+        },
+        "B": {
+          "v": 2,
+          "sub": "col"
+        },
+        "C": {
+          "v": -2,
+          "sub": "cul"
+        },
+        "D": {
+          "v": 2,
+          "sub": "ind"
+        }
+      }
+    },
+    "Q24": {
+      "qid": "q:scale:20",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q25": {
+      "qid": "q:epist:8",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q26": {
+      "qid": "q:view:47",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": 1,
+          "sub": null
+        },
+        "C": {
+          "v": -2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q27": {
+      "qid": "q:driver:12",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "B": {
+          "v": -2,
+          "sub": "mat"
+        },
+        "C": {
+          "v": -2,
+          "sub": "cul"
+        },
+        "D": {
+          "v": 2,
+          "sub": "col"
+        }
+      }
+    },
+    "Q28": {
+      "qid": "q:view:40",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 1,
+          "sub": null
+        },
+        "D": {
+          "v": 2,
+          "sub": null
+        }
+      }
+    },
+    "Q29": {
+      "qid": "q:scale:22",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": -2,
+          "sub": null
+        },
+        "D": {
+          "v": 2,
+          "sub": null
+        }
+      }
+    },
+    "Q30": {
+      "qid": "q:driver:15",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "B": {
+          "v": 2,
+          "sub": "col"
+        },
+        "C": {
+          "v": -2,
+          "sub": "mat"
+        },
+        "D": {
+          "v": -2,
+          "sub": "cul"
+        }
+      }
+    },
+    "Q31": {
+      "qid": "q:scale:23",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q32": {
+      "qid": "q:view:49",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q33": {
+      "qid": "q:driver:16",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": "mat"
+        },
+        "B": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "C": {
+          "v": 2,
+          "sub": "col"
+        },
+        "D": {
+          "v": -2,
+          "sub": "cul"
+        }
+      }
+    },
+    "Q34": {
+      "qid": "q:epist:6",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 1,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q35": {
+      "qid": "q:stance:35",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q36": {
+      "qid": "q:stance:30",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q37": {
+      "qid": "q:epist:5",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 1,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": -1,
+          "sub": null
+        }
+      }
+    },
+    "Q38": {
+      "qid": "q:epist:4",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": -2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q39": {
+      "qid": "q:epist:7",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": -2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 2,
+          "sub": null
+        }
+      }
+    },
+    "Q40": {
+      "qid": "q:driver:10",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": "col"
+        },
+        "B": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "C": {
+          "v": -2,
+          "sub": "cul"
+        },
+        "D": {
+          "v": -2,
+          "sub": "mat"
+        }
+      }
+    },
+    "Q41": {
+      "qid": "q:view:44",
+      "opts": {
+        "A": {
+          "v": 2,
+          "sub": null
+        },
+        "B": {
+          "v": -2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q42": {
+      "qid": "q:stance:39",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q43": {
+      "qid": "q:stance:37",
+      "opts": {
+        "A": {
+          "v": -1,
+          "sub": null
+        },
+        "B": {
+          "v": -2,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q44": {
+      "qid": "q:driver:11",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": "cul"
+        },
+        "B": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "C": {
+          "v": 2,
+          "sub": "col"
+        },
+        "D": {
+          "v": -2,
+          "sub": "mat"
+        }
+      }
+    },
+    "Q45": {
+      "qid": "q:scale:29",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q46": {
+      "qid": "q:scale:28",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": -1,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q47": {
+      "qid": "q:view:42",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": -2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": 2,
+          "sub": null
+        }
+      }
+    },
+    "Q48": {
+      "qid": "q:stance:38",
+      "opts": {
+        "A": {
+          "v": 1,
+          "sub": null
+        },
+        "B": {
+          "v": 2,
+          "sub": null
+        },
+        "C": {
+          "v": -1,
+          "sub": null
+        },
+        "D": {
+          "v": -2,
+          "sub": null
+        }
+      }
+    },
+    "Q49": {
+      "qid": "q:scale:25",
+      "opts": {
+        "A": {
+          "v": -1,
+          "sub": null
+        },
+        "B": {
+          "v": -2,
+          "sub": null
+        },
+        "C": {
+          "v": 2,
+          "sub": null
+        },
+        "D": {
+          "v": 1,
+          "sub": null
+        }
+      }
+    },
+    "Q50": {
+      "qid": "q:driver:18",
+      "opts": {
+        "A": {
+          "v": -2,
+          "sub": "mat"
+        },
+        "B": {
+          "v": 2,
+          "sub": "col"
+        },
+        "C": {
+          "v": 2,
+          "sub": "ind"
+        },
+        "D": {
+          "v": -2,
+          "sub": "cul"
+        }
+      }
+    }
+  }
+}

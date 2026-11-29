@@ -1,0 +1,1364 @@
+[
+ {
+  "id": "h:钱大昕:desc",
+  "status": "ok",
+  "source": "钱大昕《廿二史考异》一百卷（嘉庆间潜研堂刊本）；Britannica 'Qian Daxin'；《清史稿·儒林传二·钱大昕传》（称其于音韵、金石、天文历算无不精通）",
+  "comment": ""
+ },
+ {
+  "id": "h:陈寅恪:desc",
+  "status": "ok",
+  "source": "陈寅恪《元白诗笺证稿》（1950）、《柳如是别传》（1965成稿，1980上海古籍出版社）、《唐代政治史述论稿》（1943，关陇集团/关中本位政策说）",
+  "comment": ""
+ },
+ {
+  "id": "h:劳雷尔·撒切尔·乌尔里克:desc",
+  "status": "fixed",
+  "source": "Laurel Thatcher Ulrich, A Midwife's Tale: The Life of Martha Ballard, Based on Her Diary, 1785-1812 (New York: Knopf, 1990); Penguin Random House book page https://penguinrandomhouse.com/books/181591/a-midwifes-tale-by-laurel-thatcher-ulrich/9780679733768",
+  "comment": "日记跨度为1785—1812年，二十七年无误，但其中近半落在十九世纪，说“十八世纪缅因乡村”不准确；且该书按章节选取日记片段并加评注，并非“逐日重建”。建议：“由一位助产士跨越二十七年（1785—1812）的日记，重建十八、十九世纪之交缅因乡村的日常生活。”"
+ },
+ {
+  "id": "h:修昔底德:desc",
+  "status": "ok",
+  "source": "Thucydides, History of the Peloponnesian War 1.21–22 (κτῆμα ἐς αἰεί, 'a possession for all time'); 5.26 (亲历战争与流放)；Britannica 'Thucydides'",
+  "comment": ""
+ },
+ {
+  "id": "h:塔西佗:desc",
+  "status": "ok",
+  "source": "Tacitus, Annales 1.1 ('sine ira et studio')；Britannica 'Tacitus'",
+  "comment": ""
+ },
+ {
+  "id": "h:詹姆斯·C·斯科特:desc",
+  "status": "fixed",
+  "source": "James C. Scott, Weapons of the Weak: Everyday Forms of Peasant Resistance (Yale University Press, 1985), Preface/ch.1: 'foot dragging, dissimulation, false compliance, pilfering, feigned ignorance, slander, arson, sabotage'; 田野地点为马来西亚吉打州 Sedaka 村（1978—1980）",
+  "comment": "田野地点与“弱者的武器”无误。但斯科特列举的是拖延（foot dragging）、伪装顺从、小偷小摸（pilfering）、装傻（feigned ignorance）、诽谤、纵火、破坏等，没有单列“偷懒”；“偷懒”与“拖延”重复，且漏掉了书中的典型例子。建议：“在马来西亚村庄做田野，记录农民拖延、装傻、阳奉阴违与小偷小摸等‘弱者的武器’。”"
+ },
+ {
+  "id": "h:詹姆斯·C·斯科特:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:C.L.R. 詹姆斯:desc",
+  "status": "ok",
+  "source": "C. L. R. James, The Black Jacobins: Toussaint L'Ouverture and the San Domingo Revolution (London: Secker & Warburg, 1938; rev. Vintage 1963)，序言及第13章 'The War of Independence' 论杜桑之悲剧",
+  "comment": ""
+ },
+ {
+  "id": "h:C.L.R. 詹姆斯:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:爱德华·吉本:desc",
+  "status": "fixed",
+  "source": "Edward Gibbon, The History of the Decline and Fall of the Roman Empire (6 vols., 1776–1788)；Britannica 'The History of the Decline and Fall of the Roman Empire'（自2世纪安东尼王朝写至1453年君士坦丁堡陷落）",
+  "comment": "吉本写的是“衰亡”，起点是二世纪的帝国鼎盛期，不写罗马的兴起；时间跨度约一千三百年。“千年兴衰”既多出“兴”，跨度也不准。建议：“以宏大实证叙事俯瞰罗马帝国一千三百年的衰亡，字里行间带着启蒙时代的冷峻反讽。”"
+ },
+ {
+  "id": "h:利奥波德·冯·兰克:desc",
+  "status": "fixed",
+  "source": "Ranke, Geschichten der romanischen und germanischen Völker von 1494 bis 1514 (1824), Vorrede: 'er will bloß zeigen, wie es eigentlich gewesen'；Georg G. Iggers, 'The Image of Ranke in American and German Historical Thought', History and Theory 2.1 (1962): 17–40；Britannica 'Leopold von Ranke'（称其为 founder of the modern objective/source-based historical school）",
+  "comment": "改为“近代科学史学（史料批判史学）之父”；Iggers 指出把兰克称为实证主义者是误读"
+ },
+ {
+  "id": "h:查尔斯·蒂利:desc",
+  "status": "ok",
+  "source": "Charles Tilly, The Contentious French: Four Centuries of Popular Struggle (Cambridge, MA: Harvard University Press, 1986), ch.1 & ch.12 'Four Centuries of Struggle'；Cambridge Core review in International Labor and Working-Class History",
+  "comment": ""
+ },
+ {
+  "id": "h:查尔斯·蒂利:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:弗雷德里克·库珀:desc",
+  "status": "fixed",
+  "source": "Frederick Cooper, Colonialism in Question: Theory, Knowledge, History (University of California Press, 2005)；Decolonization and African Society: The Labor Question in French and British Africa (Cambridge University Press, 1996), https://www.cambridge.org/core/books/decolonization-and-african-society/E6DECD6720A23DBCEBC699EF3949D502",
+  "comment": "非洲工会借用帝国关于发展、平等的话语提出诉求，这一点符合1996年那本书。但库珀是站在社会史/历史学立场批评后殖民研究的外部批评者，并不属于后殖民理论阵营，“内部批评者”不准确。建议：“以历史学立场批评后殖民理论的抽象化，研究非洲工会如何借用帝国自己的语言提出诉求。”"
+ },
+ {
+  "id": "h:司马迁:desc",
+  "status": "ok",
+  "source": "司马迁《报任少卿书》（《汉书·司马迁传》、《文选》卷四十一）：“亦欲以究天人之际，通古今之变，成一家之言。”",
+  "comment": ""
+ },
+ {
+  "id": "h:司马光:desc",
+  "status": "ok",
+  "source": "司马光《资治通鉴考异》三十卷；《进资治通鉴表》：“监（鉴）前世之兴衰，考当今之得失”",
+  "comment": ""
+ },
+ {
+  "id": "h:托马斯·麦考莱:desc",
+  "status": "ok",
+  "source": "Thomas Babington Macaulay, The History of England from the Accession of James the Second (1848–1861)；Herbert Butterfield, The Whig Interpretation of History (1931)；Britannica 'Thomas Babington Macaulay'",
+  "comment": ""
+ },
+ {
+  "id": "h:霍华德·津恩:desc",
+  "status": "ok",
+  "source": "Howard Zinn, A People's History of the United States (New York: Harper & Row, 1980)；中译本《美国人民的历史》（上海人民出版社，2000）",
+  "comment": ""
+ },
+ {
+  "id": "h:伊本·赫勒敦:desc",
+  "status": "ok",
+  "source": "Ibn Khaldun, The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958), Introduction（批评史家盲目传抄）& ch.2–3 ('asabiyya 与王朝兴衰)；Britannica 'Ibn Khaldun'",
+  "comment": ""
+ },
+ {
+  "id": "h:保罗·肯尼迪:desc",
+  "status": "ok",
+  "source": "Paul Kennedy, The Rise and Fall of the Great Powers: Economic Change and Military Conflict from 1500 to 2000 (Random House, 1987)（提出 imperial overstretch）",
+  "comment": ""
+ },
+ {
+  "id": "h:西达·斯考切波:desc",
+  "status": "ok",
+  "source": "Theda Skocpol, States and Social Revolutions: A Comparative Analysis of France, Russia, and China (Cambridge University Press, 1979), ch.1 'A Structural Perspective'（主张 nonvoluntarist, structural perspective）",
+  "comment": ""
+ },
+ {
+  "id": "h:西达·斯考切波:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:费尔南·布罗代尔:desc",
+  "status": "ok",
+  "source": "Fernand Braudel, La Méditerranée et le monde méditerranéen à l'époque de Philippe II (1949), Préface（事件史为“表层的波动”“浪花”）；Britannica 'Fernand Braudel'",
+  "comment": ""
+ },
+ {
+  "id": "h:阿尔弗雷德·克罗斯比:desc",
+  "status": "ok",
+  "source": "Alfred W. Crosby, The Columbian Exchange: Biological and Cultural Consequences of 1492 (Westport, CT: Greenwood, 1972)",
+  "comment": ""
+ },
+ {
+  "id": "h:佩里·安德森:desc",
+  "status": "ok",
+  "source": "Perry Anderson, Lineages of the Absolutist State (London: NLB, 1974), ch.1 'The Absolutist State in the West': absolutism as 'a redeployed and recharged apparatus of feudal domination' (quoted in J. Breuilly's critique, doi:10.1023/a:1014308324923); Verso edition https://www.penguinrandomhouse.com/books/232782/",
+  "comment": ""
+ },
+ {
+  "id": "h:马哈茂德·马姆达尼:desc",
+  "status": "ok",
+  "source": "Mahmood Mamdani, Citizen and Subject: Contemporary Africa and the Legacy of Late Colonialism (Princeton UP, 1996), ch.2 'Decentralized Despotism', ch.3 'Indirect Rule: The Politics of Decentralized Despotism'; https://press.princeton.edu/node/272 ; https://muse.jhu.edu/book/64749",
+  "comment": ""
+ },
+ {
+  "id": "h:马哈茂德·马姆达尼:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:卡尔·马克思:desc",
+  "status": "ok",
+  "source": "马克思《路易·波拿巴的雾月十八日》第一章开篇，中文马克思主义文库 https://www.marxists.org/chinese/marx/1851-1852/01.htm （原译：“人们自己创造自己的历史，但是他们并不是随心所欲地创造……”）",
+  "comment": ""
+ },
+ {
+  "id": "h:卡尔·马克思:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:伊曼纽尔·沃勒斯坦:desc",
+  "status": "ok",
+  "source": "Immanuel Wallerstein, The Modern World-System, vol. I (Academic Press, 1974); Britannica, 'Immanuel Wallerstein' (core/semiperiphery/periphery; cyclical rhythms and secular trends of the capitalist world-economy)",
+  "comment": ""
+ },
+ {
+  "id": "h:伊曼纽尔·沃勒斯坦:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:埃里克·沃尔夫:desc",
+  "status": "ok",
+  "source": "Eric R. Wolf, Europe and the People Without History (University of California Press, 1982)",
+  "comment": ""
+ },
+ {
+  "id": "h:埃里克·沃尔夫:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:瞿同祖:desc",
+  "status": "ok",
+  "source": "Ch'ü T'ung-tsu, Local Government in China under the Ch'ing (Harvard UP, 1962), chs. on clerks (pp.36-55), runners (56-73), personal servants (74-92), private secretaries (93-115), 'The Gentry and Local Administration' (168-192); TOC https://muse.jhu.edu/book/75612",
+  "comment": "表述准确；原书另有“长随”一章，可酌情补入，但不算错误。"
+ },
+ {
+  "id": "h:瞿同祖:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:傅衣凌:desc",
+  "status": "ok",
+  "source": "傅衣凌《福建佃农经济史丛考》(1944)、《明清时代永安农村的社会经济关系》，据1939年永安黄历乡发现的契约文书写成；杨国桢等评述见 https://www.aisixiang.com/data/105401.html ；https://www.thepaper.cn/newsDetail_forward_1665054",
+  "comment": "“开区域社会经济史研究之先河”是傅衣凌学派后学（杨国桢、陈支平等）与学界通行评价，可接受。"
+ },
+ {
+  "id": "h:费孝通:desc",
+  "status": "ok",
+  "source": "Fei Hsiao-tung, Peasant Life in China: A Field Study of Country Life in the Yangtze Valley (London: Routledge, 1939)，基于江苏吴江开弦弓村调查",
+  "comment": ""
+ },
+ {
+  "id": "h:费孝通:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:黄宗智:desc",
+  "status": "fixed",
+  "source": "Philip C. C. Huang, The Peasant Economy and Social Change in North China (Stanford UP, 1985), https://www.sup.org/books/cite/?id=2760 （R. Myers 1986 书评指出该书已提出 involution 模型）; The Peasant Family and Rural Development in the Yangzi Delta, 1350-1988 (Stanford UP, 1990), https://sup.org/books/cite/?id=2761",
+  "comment": "“内卷化/过密化”概念黄宗智最早在1985年的华北研究中提出，1990年长江三角洲研究中系统发展（“过密型商品化”“没有发展的增长”）。写“以长江三角洲……提出”把首创归于后书，不够准确。建议：“以华北与长江三角洲的小农家庭为单位，提出并发展“过密化（内卷化）”的经济史解释。”"
+ },
+ {
+  "id": "h:查尔斯·比尔德:desc",
+  "status": "ok",
+  "source": "Charles A. Beard, An Economic Interpretation of the Constitution of the United States (Macmillan, 1913), Preface（称首次使用财政部档案）及ch.5 delegates' economic interests; https://gutenberg.org/files/70677/70677-h/70677-h.htm ；批评见 Forrest McDonald, We the People (1958)",
+  "comment": ""
+ },
+ {
+  "id": "h:乔治·鲁德:desc",
+  "status": "ok",
+  "source": "George Rudé, The Crowd in the French Revolution (Oxford: Clarendon, 1959)（使用巴黎警察档案）; E. J. Hobsbawm & George Rudé, Captain Swing (London: Lawrence & Wishart, 1969)",
+  "comment": ""
+ },
+ {
+  "id": "h:诺贝特·埃利亚斯:desc",
+  "status": "ok",
+  "source": "Norbert Elias, Über den Prozeß der Zivilisation (1939), 2 vols.（礼仪手册、羞耻与难堪阈限、国家对暴力与税收的垄断、宫廷化）; Britannica, 'Norbert Elias'",
+  "comment": ""
+ },
+ {
+  "id": "h:诺贝特·埃利亚斯:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:莱因哈特·科泽勒克:desc",
+  "status": "fixed",
+  "source": "R. Koselleck, 'Einleitung', Geschichtliche Grundbegriffe, Bd.1 (1972)（Sattelzeit 约1750-1850：概念的时间化、民主化、意识形态化、政治化）; 'Geschichte' 与 'Revolution' 词条; Koselleck, Vergangene Zukunft (1979)",
+  "comment": "“意义翻转”强于原论。科泽勒克讲的是鞍型期概念的“意义转变/重塑”：“革命”从天体循环、回到原点转为指向未来的断裂，可说近乎反转；但“历史”是由复数的诸种“故事”变为集合单数的“历史本身”，并非翻转。建议改为：“以概念史追踪“历史”“革命”等概念在“鞍型期”的意义转变。”"
+ },
+ {
+  "id": "h:托马斯·库恩:desc",
+  "status": "ok",
+  "source": "Thomas S. Kuhn, The Structure of Scientific Revolutions (University of Chicago Press, 1962); Stanford Encyclopedia of Philosophy, 'Thomas Kuhn' https://plato.stanford.edu/entries/thomas-kuhn/",
+  "comment": "“本测试的‘范式’一词即源于此”属测试自述，无法外部核查；作为术语来源（史学界通行的“范式”用法来自库恩）成立。"
+ },
+ {
+  "id": "h:托马斯·库恩:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:顾颉刚:desc",
+  "status": "ok",
+  "source": "顾颉刚《与钱玄同先生论古史书》，《读书杂志》第9期（1923），收入《古史辨》第一册（朴社，1926）",
+  "comment": ""
+ },
+ {
+  "id": "h:菲利普·阿里耶斯:desc",
+  "status": "ok",
+  "source": "Philippe Ariès, L'Enfant et la vie familiale sous l'Ancien Régime (1960)（大量使用肖像与图像材料）; L'Homme devant la mort (1977) / The Hour of Our Death（遗嘱、墓葬、墓志），见 LRB 书评 https://lrb.co.uk/v03/n18/frank-kermode/bumper-book-of-death ; NYRB https://www.nybooks.com/articles/1978/10/12/death-and-its-history/",
+  "comment": ""
+ },
+ {
+  "id": "h:爱德华·萨义德:desc",
+  "status": "ok",
+  "source": "Edward W. Said, Orientalism (New York: Pantheon, 1978); Britannica, 'Edward Said'",
+  "comment": ""
+ },
+ {
+  "id": "h:爱德华·萨义德:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:迪佩什·查克拉巴蒂:desc",
+  "status": "ok",
+  "source": "Dipesh Chakrabarty, Provincializing Europe: Postcolonial Thought and Historical Difference (Princeton UP, 2000), https://press.princeton.edu/books/paperback/9780691130019/provincializing-europe",
+  "comment": ""
+ },
+ {
+  "id": "h:帕沙·查特吉:desc",
+  "status": "ok",
+  "source": "Partha Chatterjee, Nationalist Thought and the Colonial World: A Derivative Discourse? (London: Zed Books, 1986; Univ. of Minnesota Press, 1993)",
+  "comment": ""
+ },
+ {
+  "id": "h:帕沙·查特吉:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:杜赞奇:desc",
+  "status": "ok",
+  "source": "Prasenjit Duara, Rescuing History from the Nation: Questioning Narratives of Modern China (University of Chicago Press, 1995)",
+  "comment": ""
+ },
+ {
+  "id": "h:西尔维娅·费德里奇:desc",
+  "status": "ok",
+  "source": "Silvia Federici, Caliban and the Witch: Women, the Body and Primitive Accumulation (Brooklyn: Autonomedia, 2004)",
+  "comment": ""
+ },
+ {
+  "id": "h:西尔维娅·费德里奇:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:琼·斯科特:desc",
+  "status": "ok",
+  "source": "Joan W. Scott, \"Gender: A Useful Category of Historical Analysis,\" American Historical Review 91, no. 5 (1986): 1053-1075",
+  "comment": ""
+ },
+ {
+  "id": "h:阿尼瓦尔·基哈诺:desc",
+  "status": "ok",
+  "source": "Aníbal Quijano, \"Coloniality of Power, Eurocentrism, and Latin America,\" Nepantla: Views from South 1, no. 3 (2000): 533-580, https://muse.jhu.edu/article/23906",
+  "comment": ""
+ },
+ {
+  "id": "h:阿尼瓦尔·基哈诺:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:克利福德·格尔茨:desc",
+  "status": "ok",
+  "source": "Clifford Geertz, Negara: The Theatre State in Nineteenth-Century Bali (Princeton University Press, 1980), https://press.princeton.edu/titles/756.html",
+  "comment": ""
+ },
+ {
+  "id": "h:克利福德·格尔茨:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:勒华拉杜里:desc",
+  "status": "ok",
+  "source": "Emmanuel Le Roy Ladurie, Montaillou, village occitan de 1294 à 1324 (Paris: Gallimard, 1975)，依据帕米耶主教雅克·富尼耶的宗教裁判所审讯记录",
+  "comment": ""
+ },
+ {
+  "id": "h:斯蒂芬·格林布拉特:desc",
+  "status": "ok",
+  "source": "Stephen Greenblatt, Renaissance Self-Fashioning: From More to Shakespeare (University of Chicago Press, 1980), https://press.uchicago.edu/ucp/books/book/chicago/R/bo3680145.html",
+  "comment": ""
+ },
+ {
+  "id": "h:斯蒂芬·格林布拉特:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:安·劳拉·斯托勒:desc",
+  "status": "ok",
+  "source": "Ann Laura Stoler, Along the Archival Grain: Epistemic Anxieties and Colonial Common Sense (Princeton University Press, 2009), https://press.princeton.edu/books/paperback/9780691146362/along-the-archival-grain",
+  "comment": ""
+ },
+ {
+  "id": "h:安·劳拉·斯托勒:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:米歇尔·福柯:desc",
+  "status": "ok",
+  "source": "Michel Foucault, Histoire de la folie à l'âge classique (1961); Naissance de la clinique (1963); Surveiller et punir (1975)",
+  "comment": ""
+ },
+ {
+  "id": "h:米歇尔·福柯:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:米歇尔-罗尔夫·特鲁约:desc",
+  "status": "ok",
+  "source": "Michel-Rolph Trouillot, Silencing the Past: Power and the Production of History (Boston: Beacon Press, 1995), ch. 1, p. 26 (fact creation/sources, fact assembly/archives, fact retrieval/narratives, retrospective significance/history); excerpt: https://nyu.manifoldapp.org/read/silencing-the-past-excerpt-trulliot/section/2f251038-7193-4e95-aba1-01953ed871c3",
+  "comment": ""
+ },
+ {
+  "id": "h:米歇尔-罗尔夫·特鲁约:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:斯皮瓦克:desc",
+  "status": "ok",
+  "source": "Gayatri Chakravorty Spivak, \"Can the Subaltern Speak?\" in Cary Nelson and Lawrence Grossberg, eds., Marxism and the Interpretation of Culture (University of Illinois Press, 1988), 271-313",
+  "comment": ""
+ },
+ {
+  "id": "h:斯皮瓦克:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:萨迪亚·哈特曼:desc",
+  "status": "fixed",
+  "source": "Saidiya Hartman, \"Venus in Two Acts,\" Small Axe 12, no. 2 (2008): 1-14; Scenes of Subjection (Oxford University Press, 1997)",
+  "comment": "“廉价的”比原意尖锐，改为“质疑轻易读出‘能动性’的叙事”"
+ },
+ {
+  "id": "h:昆廷·斯金纳:desc",
+  "status": "ok",
+  "source": "Quentin Skinner, \"Meaning and Understanding in the History of Ideas,\" History and Theory 8, no. 1 (1969): 3-53; Visions of Politics, vol. 1 (Cambridge University Press, 2002)",
+  "comment": ""
+ },
+ {
+  "id": "h:柯林武德:desc",
+  "status": "ok",
+  "source": "R. G. Collingwood, The Idea of History (Oxford: Clarendon Press, 1946), Part V §4 \"History as Re-enactment of Past Experience\" (\"All history is the history of thought\")",
+  "comment": ""
+ },
+ {
+  "id": "h:柯林武德:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:林恩·亨特:desc",
+  "status": "ok",
+  "source": "Lynn Hunt, Politics, Culture, and Class in the French Revolution (University of California Press, 1984); Lynn Hunt, ed., The New Cultural History (University of California Press, 1989)",
+  "comment": ""
+ },
+ {
+  "id": "h:卡洛·金茨堡:desc",
+  "status": "ok",
+  "source": "Carlo Ginzburg, Il formaggio e i vermi: Il cosmo di un mugnaio del '500 (Turin: Einaudi, 1976)",
+  "comment": ""
+ },
+ {
+  "id": "h:史景迁:desc",
+  "status": "ok",
+  "source": "Jonathan D. Spence, The Death of Woman Wang (New York: Viking, 1978); Emperor of China: Self-Portrait of K'ang-hsi (New York: Knopf, 1974)",
+  "comment": ""
+ },
+ {
+  "id": "h:托马斯·卡莱尔:desc",
+  "status": "ok",
+  "source": "Thomas Carlyle, On Heroes, Hero-Worship, and the Heroic in History (London, 1841), Lecture I: \"The History of the world is but the Biography of great men.\"",
+  "comment": ""
+ },
+ {
+  "id": "h:海登·怀特:desc",
+  "status": "fixed",
+  "source": "Hayden White, Metahistory: The Historical Imagination in Nineteenth-Century Europe (Johns Hopkins University Press, 1973), Introduction: \"The Poetics of History\"",
+  "comment": "怀特的框架是四种比喻/转义（tropes：隐喻、换喻、提喻、反讽）作为深层结构，其上是情节编织、形式论证、意识形态蕴含三种解释模式。原文只写“隐喻”，把四种转义缩成其中一种，并漏掉了“论证”。建议改为：“《元史学》揭示史书由比喻（转义）、情节编织、论证模式与意识形态蕴含共同编织。”或至少把“隐喻”改为“比喻（转义）”。"
+ },
+ {
+  "id": "h:卡罗琳·斯蒂德曼:desc",
+  "status": "ok",
+  "source": "Carolyn Steedman, Landscape for a Good Woman: A Story of Two Lives (London: Virago, 1986; Rutgers University Press, 1987)",
+  "comment": ""
+ },
+ {
+  "id": "h:沙希德·阿明:desc",
+  "status": "ok",
+  "source": "Shahid Amin, \"Gandhi as Mahatma: Gorakhpur District, Eastern UP, 1921-2,\" in Ranajit Guha, ed., Subaltern Studies III (Delhi: Oxford University Press, 1984); Event, Metaphor, Memory: Chauri Chaura, 1922-1992 (University of California Press, 1995), https://www.ucpress.edu/books/event-metaphor-memory/paper",
+  "comment": ""
+ },
+ {
+  "id": "h:雅各布·布克哈特:desc",
+  "status": "fixed",
+  "source": "Britannica, 'Jacob Burckhardt – Works' https://www.britannica.com/biography/Jacob-Burckhardt/Works ; Burckhardt, Die Kultur der Renaissance in Italien (1860), Einleitung; Renaissance News 1960 'Burckhardt's Civilization of the Renaissance a Century after its Publication' (Cambridge Core)",
+  "comment": "《意大利文艺复兴时期的文化》刻意未处理艺术（布克哈特原计划另写一部文艺复兴艺术专著，只部分实现），各篇为“作为艺术品的国家”“个人的发展”“古典文化的复兴”“世界和人的发现”“社交与节庆”“道德与宗教”。“艺术”一词易被理解为美术。建议改为：“《意大利文艺复兴时期的文化》从国家、个人、古典复兴与社会风俗中读出一个时代的精神。”"
+ },
+ {
+  "id": "h:彼得·伯克:desc",
+  "status": "ok",
+  "source": "Peter Burke, Popular Culture in Early Modern Europe (London: Temple Smith, 1978; 3rd ed. Ashgate/Routledge 2009), chs. 'Traditional Forms', 'The World of Carnival'; Routledge catalog https://www.routledge.com/products/9780754665076",
+  "comment": ""
+ },
+ {
+  "id": "h:贝奈戴托·克罗齐:desc",
+  "status": "ok",
+  "source": "Croce, Teoria e storia della storiografia (1917), ch.1 ('ogni vera storia è storia contemporanea'); Croce, La storia come pensiero e come azione (1938; Eng. History as the Story of Liberty, 1941); Croce, 'Storia economico-politica e storia etico-politica', in Etica e politica (1931); Storia d'Europa nel secolo decimonono (1932); encyclopedia.com 'History as the Story of Liberty'",
+  "comment": ""
+ },
+ {
+  "id": "h:贝奈戴托·克罗齐:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:特赖奇克:desc",
+  "status": "ok",
+  "source": "Treitschke, Deutsche Geschichte im neunzehnten Jahrhundert (5 Bde., 1879–1894); Treitschke, 'Unsere Aussichten', Preußische Jahrbücher, 15 Nov. 1879 (GHDI: https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/heinrich-von-treitschke-pronounces-the-jews-are-our-misfortune-november-15-1879); DHM LeMO 'Der Berliner Antisemitismusstreit' https://www.dhm.de/lemo/kapitel/kaiserreich/antisemitismus/asstreit ; K. Krieger (Hg.), Der Berliner Antisemitismusstreit 1879–1881 (Saur 2003)",
+  "comment": ""
+ },
+ {
+  "id": "h:E.P. 汤普森:desc",
+  "status": "ok",
+  "source": "E. P. Thompson, The Making of the English Working Class (London: Gollancz, 1963), Preface: 'The working class did not rise like the sun at an appointed time. It was present at its own making.'",
+  "comment": ""
+ },
+ {
+  "id": "h:W.E.B. 杜波依斯:desc",
+  "status": "ok",
+  "source": "W. E. B. Du Bois, Black Reconstruction in America, 1860–1880 (New York: Harcourt, Brace, 1935), ch. 4 'The General Strike'; ch. 16 'Back Toward Slavery' ('a sort of public and psychological wage')",
+  "comment": ""
+ },
+ {
+  "id": "h:W.E.B. 杜波依斯:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:塞德里克·罗宾逊:desc",
+  "status": "fixed",
+  "source": "Kevin Okoth, 'Resistance from Elsewhere', London Review of Books 44:7 (2022) https://lrb.co.uk/the-paper/v44/n07/kevin-okoth/resistance-from-elsewhere ; Levenson & Paret, 'The Three Dialectics of Racial Capitalism', Du Bois Review (2022), Cambridge Core; Martin Legassick & David Hemson, Foreign Investment and the Reproduction of Racial Capitalism in South Africa (1976); Cedric J. Robinson, Black Marxism (London: Zed, 1983)",
+  "comment": "“种族资本主义”一词并非罗宾逊首创：1970年代南非马克思主义者（Legassick、Hemson 1976 等）已使用，罗宾逊在《黑人马克思主义》中加以重新阐发并使之广为流传。“提出”过强。建议改为：“《黑人马克思主义》阐发“种族资本主义”概念，并追溯黑人激进传统的集体意识。”"
+ },
+ {
+  "id": "h:安东·德·科姆:desc",
+  "status": "ok",
+  "source": "Anton de Kom, Wij slaven van Suriname (Amsterdam: Contact, 1934); Eng. We Slaves of Suriname (Polity, 2022); DBNL author page for Anton de Kom",
+  "comment": ""
+ },
+ {
+  "id": "h:安东·德·科姆:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:古哈:desc",
+  "status": "ok",
+  "source": "Ranajit Guha (ed.), Subaltern Studies I (Delhi: OUP, 1982); Guha, Elementary Aspects of Peasant Insurgency in Colonial India (Delhi: OUP, 1983)",
+  "comment": ""
+ },
+ {
+  "id": "h:儒勒·米什莱:desc",
+  "status": "ok",
+  "source": "Michelet, Histoire de la Révolution française (1847–1853), Le Peuple (1846); Ohio Univ. Encyclopedia of 1848 Revolutions 'Jules Michelet' https://sites.ohio.edu/chastain/ip/michelet.htm ; Gareth Stedman Jones, 'The Redemptive Power of Violence? Carlyle, Marx and Dickens', History Workshop Journal 65 (2008) https://muse.jhu.edu/journals/history_workshop_journal/v065/65.jones.pdf ; Carlyle, On Heroes, Hero-Worship and the Heroic in History (1841)",
+  "comment": "对照的是卡莱尔《论英雄》的英雄史观，不是其《法国革命史》；保留"
+ },
+ {
+  "id": "h:钱穆:desc",
+  "status": "ok",
+  "source": "钱穆《国史大纲》（商务印书馆，1940），卷首“凡读本书请先具下列诸信念”：“所谓对其本国已往历史有一种温情与敬意者……”",
+  "comment": ""
+ },
+ {
+  "id": "h:托克维尔:desc",
+  "status": "ok",
+  "source": "Alexis de Tocqueville, L'Ancien Régime et la Révolution (Paris: Michel Lévy, 1856), Avant-propos (archives of the intendances, esp. Tours/Languedoc) and Livre II chs. 2–5 on administrative centralization as 'une institution de l'Ancien Régime'; Britannica 'Alexis de Tocqueville'",
+  "comment": ""
+ },
+ {
+  "id": "h:托克维尔:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:伊波利特·泰纳:desc",
+  "status": "fixed",
+  "source": "Britannica, 'race, milieu, and moment' https://www.britannica.com/art/race-milieu-and-moment ; Britannica 'Hippolyte Taine'; Taine, Histoire de la littérature anglaise (1863–64), Introduction; Taine, Les Origines de la France contemporaine (1875–1893), t. III 'La Révolution: la conquête jacobine', ch. 'Psychologie du Jacobin'",
+  "comment": "“种族、环境、时代”三要素是泰纳在《英国文学史》（1863）导言中提出的文学—文化史方法，并非《现代法国的起源》解释法国的框架；后者以“古典精神”与心理分析解释旧制度和大革命。把雅各宾派写成病态政治心理属实。建议改为：“以“种族、环境、时代”解释文学与文化；《现代法国的起源》把雅各宾派写成一种病态的政治心理。”"
+ },
+ {
+  "id": "h:埃德蒙·伯克:desc",
+  "status": "ok",
+  "source": "Edmund Burke, Reflections on the Revolution in France (London: Dodsley, 1790) ('entailed inheritance'; prescription); Burke 中译《法国革命论》（何兆武等译，商务印书馆，1998）; Stanford Encyclopedia of Philosophy 'Edmund Burke'",
+  "comment": ""
+ },
+ {
+  "id": "h:埃德蒙·伯克:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:理查德·派普斯:desc",
+  "status": "ok",
+  "source": "Richard Pipes, The Russian Revolution (New York: Knopf, 1990), Introduction and chs. on the intelligentsia and Lenin; Britannica 'Richard Pipes'; NYT obituary 17 May 2018",
+  "comment": ""
+ },
+ {
+  "id": "h:格特鲁德·希梅尔法布:desc",
+  "status": "ok",
+  "source": "Gertrude Himmelfarb, The Idea of Poverty (Knopf, 1984); The De-Moralization of Society: From Victorian Virtues to Modern Values (Knopf, 1995); The New History and the Old (Harvard UP, 1987); On Looking into the Abyss (Knopf, 1994)",
+  "comment": ""
+ },
+ {
+  "id": "h:尼尔·弗格森:desc",
+  "status": "ok",
+  "source": "Niall Ferguson, Empire: How Britain Made the Modern World (London: Allen Lane, 2003); Niall Ferguson (ed.), Virtual History: Alternatives and Counterfactuals (London: Picador, 1997)",
+  "comment": ""
+ },
+ {
+  "id": "h:杰弗里·埃尔顿:desc",
+  "status": "ok",
+  "source": "G. R. Elton, The Tudor Revolution in Government (Cambridge UP, 1953); G. R. Elton, The Practice of History (Sydney UP / London: Fontana, 1967); Oxford DNB 'Elton, Sir Geoffrey Rudolph'",
+  "comment": ""
+ },
+ {
+  "id": "h:迈克尔·奥克肖特:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:弗朗索瓦·孚雷:desc",
+  "status": "ok",
+  "source": "François Furet, Penser la Révolution française (Paris: Gallimard, 1978), esp. 'Le catéchisme révolutionnaire'; Britannica 'François Furet'",
+  "comment": ""
+ },
+ {
+  "id": "h:约瑟夫·德·迈斯特:desc",
+  "status": "ok",
+  "source": "Joseph de Maistre, Considérations sur la France (1796/1797), ch. I: 'ce ne sont point les hommes qui mènent la révolution, c'est la révolution qui emploie les hommes'; ch. I–III on chastisement/purification; Eng. tr. R. Lebrun, Considerations on France (Cambridge UP, 1994), p. 8; Wikiquote 'Considerations on France' as lead",
+  "comment": ""
+ },
+ {
+  "id": "h:约瑟夫·德·迈斯特:note",
+  "status": "fixed",
+  "source": "Stanford Encyclopedia of Philosophy / Britannica 'Joseph de Maistre' (envoy of the King of Sardinia at St Petersburg 1803–1817; Du Pape, 1819)",
+  "comment": "事实无误（1803–1817 任撒丁国王驻圣彼得堡公使；《论教皇》主张教皇无误与王权、教权权威），但国名通行译法为“撒丁王国”，“萨丁”为非标准写法。建议改为：“撒丁王国驻圣彼得堡公使，反革命思想的代表人物，主张王权与教权的绝对权威。”"
+ },
+ {
+  "id": "h:约瑟夫·德·迈斯特:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:奥斯瓦尔德·斯宾格勒:desc",
+  "status": "ok",
+  "source": "Oswald Spengler, Der Untergang des Abendlandes: Umrisse einer Morphologie der Weltgeschichte, 2 Bde. (München: C.H. Beck, 1918/1922); Encyclopaedia Britannica, 'Oswald Spengler' / 'The Decline of the West'",
+  "comment": ""
+ },
+ {
+  "id": "h:奥斯瓦尔德·斯宾格勒:disc",
+  "status": "ok",
+  "source": "Britannica / 各人通行学科归属",
+  "comment": ""
+ },
+ {
+  "id": "h:瓦尔特·弗兰克:desc",
+  "status": "ok",
+  "source": "Walter Frank, Hofprediger Adolf Stoecker und die christlichsoziale Bewegung (Berlin: Reimar Hobbing, 1928; 2. Aufl. Hamburg: Hanseatische Verlagsanstalt, 1935), catalog record https://relbib.de/Record/1100009728/Details ; Walter Frank, Kämpfende Wissenschaft (Hamburg: Hanseatische Verlagsanstalt, 1934); Helmut Heiber, Walter Frank und sein Reichsinstitut für Geschichte des neuen Deutschlands (Stuttgart: DVA, 1966)",
+  "comment": ""
+ },
+ {
+  "id": "h:焦阿基诺·沃尔佩:desc",
+  "status": "disputed",
+  "source": "Enrico Artifoni, 'Volpe, Gioacchino', Dizionario Biografico degli Italiani, vol. 100 (2020), https://www.treccani.it/enciclopedia/gioacchino-volpe_(Dizionario-Biografico)/ (Studi sulle istituzioni comunali a Pisa 1902; Movimenti religiosi e sette ereticali 1922; L'Italia in cammino 1927, covering 1870–1915); Pearson Italia, '1915: l'intervento italiano nella storiografia' (Volpe as exponent of official Fascist historiography in 1927)",
+  "comment": "《行进中的意大利》叙述止于 1915 年，Treccani 称其为民族力量成长史；“通向法西斯”是常见解读而非书中明言，措辞待作者决定"
+ },
+ {
+  "id": "h:焦阿基诺·沃尔佩:note",
+  "status": "ok",
+  "source": "Artifoni, 'Volpe, Gioacchino', DBI vol. 100 (2020), treccani.it (deputy 1924 on the listone, XXVII legislature; adhered to the 1925 Manifesto degli intellettuali del fascismo; directed the Scuola di storia moderna e contemporanea 1925–1943); G. Volpe, Storia del movimento fascista (Milano: Istituto per gli studi di politica internazionale, 1939)",
+  "comment": ""
+ },
+ {
+  "id": "h:平泉澄:desc",
+  "status": "ok",
+  "source": "コトバンク「平泉澄」（『日本大百科全書』『20世紀日本人名事典』『世界大百科事典』各項）https://kotobank.jp/word/平泉澄 ：東京帝大文学部国史学科卒、1935年教授、「皇国史観」の熱烈な主唱者、国体を絶対視",
+  "comment": ""
+ },
+ {
+  "id": "h:平泉澄:note",
+  "status": "ok",
+  "source": "コトバンク「平泉澄」https://kotobank.jp/word/平泉澄 ：戦時下に軍部との関係を深め、宮城事件の陸軍将校らも信奉者；1945年8月の敗戦直後に東京帝大を辞職し郷里平泉寺に帰る",
+  "comment": ""
+ },
+ {
+  "id": "h:奥托·布伦纳:desc",
+  "status": "ok",
+  "source": "Otto Brunner, Land und Herrschaft: Grundfragen der territorialen Verfassungsgeschichte Südostdeutschlands im Mittelalter (Baden bei Wien: Rohrer, 1939); Otto Brunner, Werner Conze, Reinhart Koselleck (Hg.), Geschichtliche Grundbegriffe, 8 Bde. (Stuttgart: Klett-Cotta, 1972–1997); Deutsche Biographie, 'Brunner, Otto'",
+  "comment": ""
+ },
+ {
+  "id": "h:U.B. 菲利普斯:desc",
+  "status": "ok",
+  "source": "Ulrich B. Phillips, American Negro Slavery: A Survey of the Supply, Employment and Control of Negro Labor as Determined by the Plantation Regime (New York: D. Appleton, 1918); Encyclopaedia Britannica, 'Ulrich B. Phillips' (plantation as paternalistic, civilizing 'school')",
+  "comment": ""
+ },
+ {
+  "id": "h:威廉·邓宁:desc",
+  "status": "ok",
+  "source": "William A. Dunning, Reconstruction, Political and Economic, 1865–1877 (New York: Harper & Brothers, 1907, American Nation series vol. 22); Eric Foner, Reconstruction: America's Unfinished Revolution (1988), preface on the Dunning School",
+  "comment": ""
+ },
+ {
+  "id": "h:威廉·邓宁:note",
+  "status": "ok",
+  "source": "W. E. B. Du Bois, Black Reconstruction in America, 1860–1880 (New York: Harcourt, Brace, 1935), ch. XVII 'The Propaganda of History' (final chapter; criticizes Dunning, Burgess and the state studies by Dunning's students)",
+  "comment": ""
+ },
+ {
+  "id": "h:马克·布洛赫:desc",
+  "status": "ok",
+  "source": "Marc Bloch, Les Rois thaumaturges (Strasbourg/Paris: Istra, 1924); La Société féodale, 2 vols. (Paris: Albin Michel, 1939–1940); Annales d'histoire économique et sociale founded 1929 with Lucien Febvre; Encyclopaedia Britannica, 'Marc Bloch'",
+  "comment": ""
+ },
+ {
+  "id": "h:马克·布洛赫:note",
+  "status": "ok",
+  "source": "Encyclopaedia Britannica, 'Marc Bloch' (shot by the Gestapo near Lyon, 16 June 1944, as a Resistance member); Marc Bloch, Apologie pour l'histoire ou Métier d'historien (Paris: Armand Colin, 1949, posthumous)",
+  "comment": ""
+ },
+ {
+  "id": "h:吕西安·费弗尔:desc",
+  "status": "ok",
+  "source": "Lucien Febvre, Le Problème de l'incroyance au XVIe siècle: la religion de Rabelais (Paris: Albin Michel, 1942), concept 'outillage mental'; Encyclopaedia Britannica, 'Lucien Febvre'",
+  "comment": ""
+ },
+ {
+  "id": "h:欧内斯特·拉布鲁斯:desc",
+  "status": "fixed",
+  "source": "C.-E. Labrousse, Esquisse du mouvement des prix et des revenus en France au XVIIIe siècle (Paris: Dalloz, 1933); La Crise de l'économie française à la fin de l'Ancien Régime et au début de la Révolution (Paris: PUF, 1944); Encyclopaedia Universalis, 'Labrousse Camille-Ernest (1895–1988)' https://www.universalis.fr/encyclopedie/camille-ernest-labrousse/",
+  "comment": "措辞略强：拉布鲁斯把 1770 年代末以来的经济衰退与 1788–89 年的价格危机视为“促发”革命的重要因素（Universalis：危机使贫困的城乡民众“动起来”，1789 既是“繁荣的革命”也是“贫困的革命”），并非唯一“起因”；“系列史”一词由肖努提出，拉布鲁斯通常被称为价格与收入系列研究的奠基者。建议改为：“以 18 世纪法国价格与收入的长序列，论证经济危机是促发大革命的重要因素，为系列史（计量经济史）奠基。”"
+ },
+ {
+  "id": "h:欧内斯特·拉布鲁斯:placement",
+  "status": "disputed",
+  "source": "",
+  "comment": "立场维规则 4 下是否判 P，仍待作者决定"
+ },
+ {
+  "id": "h:皮埃尔·古贝尔:desc",
+  "status": "ok",
+  "source": "Pierre Goubert, Beauvais et le Beauvaisis de 1600 à 1730: contribution à l'histoire sociale de la France du XVIIe siècle (Paris: SEVPEN, 1960); Louis XIV et vingt millions de Français (Paris: Fayard, 1966); Encyclopaedia Universalis, 'Goubert Pierre'",
+  "comment": ""
+ },
+ {
+  "id": "h:皮埃尔·肖努:desc",
+  "status": "ok",
+  "source": "Huguette et Pierre Chaunu, Séville et l'Atlantique (1504–1650), 8 tomes en 12 vols. (Paris: SEVPEN, 1955–1960); Encyclopaedia Universalis, 'Chaunu Pierre'",
+  "comment": ""
+ },
+ {
+  "id": "h:雅克·勒高夫:desc",
+  "status": "ok",
+  "source": "Jacques Le Goff, La Naissance du Purgatoire (Paris: Gallimard, 1981) ('troisième lieu'); Le Goff, 'Pour un long Moyen Âge', in L'Imaginaire médiéval (Gallimard, 1985) and Un long Moyen Âge (Tallandier, 2004); Pour un autre Moyen Âge (Gallimard, 1977) on clerical and folkloric culture",
+  "comment": ""
+ },
+ {
+  "id": "h:乔治·杜比:desc",
+  "status": "ok",
+  "source": "Georges Duby, Les Trois Ordres ou l'imaginaire du féodalisme (Paris: Gallimard, 1978) (Adalbéron de Laon, Gérard de Cambrai: oratores, bellatores, laboratores); Le Dimanche de Bouvines, 27 juillet 1214 (Paris: Gallimard, 1973)",
+  "comment": ""
+ },
+ {
+  "id": "h:罗贝尔·芒德鲁:desc",
+  "status": "ok",
+  "source": "Robert Mandrou, De la culture populaire aux XVIIe et XVIIIe siècles: la Bibliothèque bleue de Troyes (Paris: Stock, 1964); Magistrats et sorciers en France au XVIIe siècle: une analyse de psychologie historique (Paris: Plon, 1968)",
+  "comment": ""
+ },
+ {
+  "id": "h:罗杰·夏蒂埃:desc",
+  "status": "ok",
+  "source": "Roger Chartier, Lectures et lecteurs dans la France d'Ancien Régime (Paris: Seuil, 1987); 'Culture as Appropriation: Popular Cultural Uses in Early Modern France', in S. Kaplan (ed.), Understanding Popular Culture (Berlin: Mouton, 1984); The Cultural Uses of Print in Early Modern France (Princeton UP, 1987)",
+  "comment": ""
+ },
+ {
+  "id": "p:EAmO-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:EAmO-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:EAmO-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:EAmP-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:EAmP-T:text",
+  "status": "fixed",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:EAmP-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:EAmP-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:EAMO-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:EAMO-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:EAMO-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:EAMO-B:text",
+  "status": "ok",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:EAMP-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:EAMP-T:text",
+  "status": "fixed",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:EAMP-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:EAMP-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESMO-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESMO-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESMP-T:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ESMP-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESMP-T:text",
+  "status": "ok",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:ESMP-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ESMP-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESmO-T:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ESmO-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESmO-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ESmO-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESmO-B:text",
+  "status": "ok",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:ESmP-T:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ESmP-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESmP-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ESmP-B:text",
+  "status": "fixed",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:ISMO-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ISMO-T:text",
+  "status": "fixed",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:ISMO-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ISMO-B:text",
+  "status": "ok",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:ISMP-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ISMP-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ISMP-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ISmO-T:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ISmO-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ISmO-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ISmO-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ISmP-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:ISmP-T:text",
+  "status": "fixed",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:ISmP-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:ISmP-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:IAmO-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:IAmO-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:IAmO-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:IAmO-B:text",
+  "status": "fixed",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:IAmP-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:IAmP-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:IAmP-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:IAMO-T:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:IAMO-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:IAMO-T:text",
+  "status": "fixed",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:IAMO-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:IAMO-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:IAMP-T:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "p:IAMP-T:text",
+  "status": "fixed",
+  "source": "",
+  "comment": "第 02 轮逐型对照成员复核"
+ },
+ {
+  "id": "p:IAMP-B:works",
+  "status": "ok",
+  "source": "各书出版信息（出版社页面 / 图书馆目录）",
+  "comment": ""
+ },
+ {
+  "id": "p:IAMP-B:motto",
+  "status": "ok",
+  "source": "",
+  "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+ },
+ {
+  "id": "q:epist:0",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.50"
+ },
+ {
+  "id": "q:epist:1",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，待改写"
+ },
+ {
+  "id": "q:epist:3",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -1.17，待改写"
+ },
+ {
+  "id": "q:epist:5",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -0.83"
+ },
+ {
+  "id": "q:epist:7",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.50"
+ },
+ {
+  "id": "q:epist:8",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.00"
+ },
+ {
+  "id": "q:epist:9",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.00"
+ },
+ {
+  "id": "q:driver:11",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.50"
+ },
+ {
+  "id": "q:driver:12",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -0.17"
+ },
+ {
+  "id": "q:driver:15",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -1.50，待改写"
+ },
+ {
+  "id": "q:driver:16",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -0.83"
+ },
+ {
+  "id": "q:scale:21",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，待改写"
+ },
+ {
+  "id": "q:scale:24",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.67"
+ },
+ {
+  "id": "q:scale:25",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.83"
+ },
+ {
+  "id": "q:scale:27",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.33"
+ },
+ {
+  "id": "q:stance:30",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -0.00"
+ },
+ {
+  "id": "q:stance:31",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.00"
+ },
+ {
+  "id": "q:stance:32",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -1.00，待改写"
+ },
+ {
+  "id": "q:stance:34",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -0.33"
+ },
+ {
+  "id": "q:stance:37",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.83"
+ },
+ {
+  "id": "q:stance:39",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -0.50"
+ },
+ {
+  "id": "q:view:40",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.50"
+ },
+ {
+  "id": "q:view:41",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.67"
+ },
+ {
+  "id": "q:view:42",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.67"
+ },
+ {
+  "id": "q:view:43",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 1.67，待改写"
+ },
+ {
+  "id": "q:view:44",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 1.33，待改写"
+ },
+ {
+  "id": "q:view:45",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，待改写"
+ },
+ {
+  "id": "q:view:46",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，待改写"
+ },
+ {
+  "id": "q:view:48",
+  "status": "ok",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 0.33"
+ },
+ {
+  "id": "d:7. 按本定义修正的归类",
+  "status": "ok",
+  "source": "",
+  "comment": "§7 新增修正记录"
+ },
+ {
+  "id": "q:view:49",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，待改写"
+ },
+ {
+  "id": "q:stance:38",
+  "status": "disputed",
+  "source": "第 02 轮三位评分者盲评",
+  "comment": "吸引力差 -1.00，待改写"
+ }
+]
