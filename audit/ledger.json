@@ -1307,13 +1307,13 @@
       "comment": "吸引力差 -0.17"
     },
     "q:driver:13": {
-      "hash": "76338461f5a1",
+      "hash": "2aa0b96b2411",
       "kind": "wording",
       "status": "ok",
-      "round": 5,
+      "round": 7,
       "checked": "2026-11-29",
-      "source": "第 05 轮三位评分者盲评",
-      "comment": "吸引力差 -0.50"
+      "source": "Britannica: Slave trade; Suez Canal（1854 年特许、1864 年前的徭役劳工）",
+      "comment": "情境改为大西洋奴隶贸易的废除；子标签结构不变，本轮未盲评，下次盲评时复核"
     },
     "q:driver:14": {
       "hash": "5de6d6a71e36",
@@ -1559,13 +1559,13 @@
       "comment": "改为子标签式；吸引力差 0.00"
     },
     "q:view:41": {
-      "hash": "d5eaf93686ac",
+      "hash": "6731c5e27899",
       "kind": "wording",
-      "status": "fixed",
-      "round": 4,
+      "status": "ok",
+      "round": 7,
       "checked": "2026-11-29",
-      "source": "第 04 轮三位评分者盲评",
-      "comment": "改为子标签式；吸引力差 0.67"
+      "source": "Britannica: Slave trade; Suez Canal（1854 年特许、1864 年前的徭役劳工）",
+      "comment": "情境改为苏伊士运河；子标签结构不变，本轮未盲评，下次盲评时复核"
     },
     "q:view:42": {
       "hash": "1b1976aba929",
@@ -1613,13 +1613,13 @@
       "comment": "改为子标签式；吸引力差 0.83"
     },
     "q:view:47": {
-      "hash": "56a3367b4cc7",
+      "hash": "e98fd78b660a",
       "kind": "wording",
-      "status": "fixed",
-      "round": 4,
+      "status": "ok",
+      "round": 7,
       "checked": "2026-11-29",
-      "source": "第 04 轮三位评分者盲评",
-      "comment": "改为子标签式；吸引力差 0.00"
+      "source": "Britannica: Slave trade; Suez Canal（1854 年特许、1864 年前的徭役劳工）",
+      "comment": "情境改为十九世纪伊斯坦布尔；子标签结构不变，本轮未盲评，下次盲评时复核"
     },
     "q:view:48": {
       "hash": "0098473301c3",
