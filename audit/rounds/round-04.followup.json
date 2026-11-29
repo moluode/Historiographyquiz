@@ -1,0 +1,32 @@
+[
+ {
+  "id": "q:stance:36",
+  "status": "disputed",
+  "source": "第 04 轮三位评分者盲评",
+  "comment": "吸引力差 -1.33；本题未改动，上轮低于阈值，可能含评分者差异"
+ },
+ {
+  "id": "q:stance:37",
+  "status": "disputed",
+  "source": "第 04 轮三位评分者盲评",
+  "comment": "吸引力差 1.00；本题未改动，上轮低于阈值，可能含评分者差异"
+ },
+ {
+  "id": "q:stance:38",
+  "status": "disputed",
+  "source": "第 04 轮三位评分者盲评",
+  "comment": "吸引力差 -1.00；本题未改动，上轮低于阈值，可能含评分者差异"
+ },
+ {
+  "id": "q:driver:13",
+  "status": "disputed",
+  "source": "第 04 轮三位评分者盲评",
+  "comment": "吸引力差 -1.00；本题未改动，上轮低于阈值，可能含评分者差异"
+ },
+ {
+  "id": "q:view:42",
+  "status": "disputed",
+  "source": "第 04 轮三位评分者盲评",
+  "comment": "吸引力差 1.00；本题未改动，上轮低于阈值，可能含评分者差异"
+ }
+]

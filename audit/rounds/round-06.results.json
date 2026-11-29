@@ -1,0 +1,56 @@
+[
+ {
+  "id": "q:epist:8",
+  "status": "ok",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "吸引力差 0.17"
+ },
+ {
+  "id": "q:driver:16",
+  "status": "ok",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "吸引力差 -0.50"
+ },
+ {
+  "id": "q:scale:20",
+  "status": "ok",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "吸引力差 0.50"
+ },
+ {
+  "id": "q:scale:21",
+  "status": "disputed",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，处于阈值"
+ },
+ {
+  "id": "q:scale:27",
+  "status": "disputed",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，处于阈值"
+ },
+ {
+  "id": "q:stance:38",
+  "status": "ok",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "吸引力差 -0.83"
+ },
+ {
+  "id": "q:view:44",
+  "status": "fixed",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "换成“孝”观念史的强度式做法题（环节⑤，观念史材料）；吸引力差 0.00"
+ },
+ {
+  "id": "q:view:49",
+  "status": "ok",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "吸引力差 0.33"
+ },
+ {
+  "id": "q:stance:37",
+  "status": "disputed",
+  "source": "第 06 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，处于阈值"
+ }
+]

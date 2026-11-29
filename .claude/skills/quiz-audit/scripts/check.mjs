@@ -74,10 +74,13 @@ for (const ax of AXES) {
     const w = at(q.q);
     if (q.opts.length !== 4) { add('error', 'bank', `选项不是 4 个：${q.q}`, w); continue; }
     const vs = q.opts.map(o => o.v).sort((a, b) => a - b).join(',');
-    if (ax === 'driver') {
-      if (vs !== '-2,-2,2,2') add('error', 'bank', `动力观题的分值应为 -2,-2,2,2：${q.q}`, w);
-      const subs = q.opts.map(o => o.sub).sort().join(',');
-      if (subs !== 'col,cul,ind,mat') add('error', 'bank', `动力观题应各含 mat/cul/ind/col 一项：${q.q}`, w);
+    const isSub = q.opts.some(o => o.sub);
+    if (ax === 'driver' && !isSub) add('error', 'bank', `动力观题必须是子标签式：${q.q}`, w);
+    if (isSub) {
+      if (vs !== '-2,-2,2,2') add('error', 'bank', `子标签式题目的分值应为 -2,-2,2,2：${q.q}`, w);
+      const want = { epist: ['phil', 'quant', 'herm', 'cons'], driver: ['mat', 'cul', 'ind', 'col'], scale: ['comp', 'total', 'pers', 'local'], stance: ['auto', 'prud', 'chg', 'pres'], view: ['ruler', 'elite', 'ord', 'marg'] }[ax];
+      const ok = q.opts.every(o => (o.v < 0 ? want.slice(0, 2) : want.slice(2)).includes(o.sub)) && new Set(q.opts.map(o => o.sub)).size === 4;
+      if (!ok) add('error', 'bank', `子标签式题目应各含 ${want.join('/')} 一项，且负极两项、正极两项：${q.q}`, w);
     } else if (vs !== '-2,-1,1,2') add('error', 'bank', `分值应为 -2,-1,1,2：${q.q}`, w);
     const texts = q.opts.map(o => o.t);
     if (new Set(texts).size !== 4) add('error', 'bank', `选项文字重复：${q.q}`, w);
@@ -164,6 +167,8 @@ for (const h of HISTORIANS) {
       const want = v < 0 ? (h.vec[0] > 0 ? 'cul' : 'mat') : (h.vec[4] > 0 ? 'col' : 'ind');
       return q.opts.findIndex(o => o.sub === want);
     }
+    // 其余维的子标签式题：人物没有子标签坐标，按符号取该极任一选项，不影响五维得分
+    if (q.opts.some(o => o.sub)) return q.opts.findIndex(o => Math.sign(o.v) === Math.sign(v));
     const target = Math.abs(v) >= 0.6 ? Math.sign(v) * 2 : Math.sign(v);
     return q.opts.findIndex(o => o.v === target);
   });
@@ -181,6 +186,48 @@ const stats = {
   neverTop1: neverTop, idealSelfTop1: `${selfTop}/${nH}`, idealMisses: notSelf,
 };
 
+// ---------- H. 题库设计配额（docs/question-design.md §5–§6，只列缺口，不计入 error / warn） ----------
+const SUBS = {
+  epist: ['phil', 'quant', 'herm', 'cons'], driver: ['mat', 'cul', 'ind', 'col'],
+  scale: ['comp', 'total', 'pers', 'local'], stance: ['auto', 'prud', 'chg', 'pres'], view: ['ruler', 'elite', 'ord', 'marg'],
+};
+const AXES_LABEL = { epist: '认识论', driver: '动力观', scale: '尺度观', stance: '史家立场', view: '视角' };
+const design = [];
+const subQs = (qs, s) => qs.filter(q => q.opts.some(o => o.sub === s)).length;
+for (const ax of AXES) {
+  const qs = BANK.filter(q => q.axis === ax);
+  if (qs.some(q => !q.kind || q.stage === undefined || !q.field)) { design.push(`${ax}：有题目缺少 stage / kind / field 标注`); continue; }
+  const n = k => qs.filter(q => q.kind === k).length;
+  const practice = qs.filter(q => q.kind === 'practice');
+  const stages = new Set(practice.map(q => q.stage)).size;
+  const field = f => qs.filter(q => q.field === f).length;
+  const gaps = [];
+  if (n('practice') < 5 || n('practice') > 6) gaps.push(`做法题 ${n('practice')}（应 5–6）`);
+  if (n('attitude') !== 2) gaps.push(`态度题 ${n('attitude')}（应 2）`);
+  if (n('taste') < 2 || n('taste') > 3) gaps.push(`口味题 ${n('taste')}（应 2–3）`);
+  if (ax !== 'stance' && stages < 4) gaps.push(`做法题只覆盖 ${stages} 个环节（应 ≥ 4）`);
+  if (field('cul') < 3) gaps.push(`文化与观念 ${field('cul')} 道（应 ≥ 3）`);
+  if (ax !== 'epist' && !qs.some(q => q.idea)) gaps.push('没有观念史材料（应 ≥ 1）');
+  for (const [f, label] of [['pol', '政治与制度'], ['soc', '社会与经济'], ['geo', '跨地域与环境']]) if (!field(f)) gaps.push(`缺${label}`);
+  if (ax !== 'stance' && !qs.some(q => q.silence)) gaps.push('缺“史料匮乏或沉默”情境');
+  const thin = SUBS[ax].filter(s => subQs(qs, s) < 4);
+  if (thin.length) gaps.push(`子标签不足 4 题：${thin.join('、')}`);
+  // 标准版随机抽题时 §6.2 约束被违反的比例
+  const k = Math.round(qStd / AXES.length), trials = 10000;
+  let bad = 0;
+  for (let t = 0; t < trials; t++) {
+    const pick = [...qs].sort(() => Math.random() - 0.5).slice(0, k);
+    const c = kk => pick.filter(q => q.kind === kk).length;
+    const ok = c('practice') >= 4 && c('attitude') >= 1 && c('taste') >= 1 &&
+      pick.filter(q => q.field === 'cul').length >= 2 &&
+      new Set(pick.filter(q => q.kind === 'practice').map(q => q.stage)).size >= 3 &&
+      SUBS[ax].every(s => subQs(pick, s) >= 2);
+    if (!ok) bad++;
+  }
+  gaps.push(`标准版不分层抽样时违反约束 ${(100 * bad / trials).toFixed(0)}%`);
+  design.push(`${AXES_LABEL[ax] || ax}：${gaps.join('；')}`);
+}
+
 // ---------- 输出 ----------
 const errs = findings.filter(f => f.level === 'error'), warns = findings.filter(f => f.level === 'warn');
 const out = [];
@@ -196,6 +243,8 @@ out.push(`- 人物 ${stats.historians}，题目 标准版 ${qStd} / 完整版 ${
 out.push(`- 模拟 ${simN} 次：到达类型 ${stats.typesReachedInSim}/32，辩证型 ${(stats.dialecticRate * 100).toFixed(1)}%`);
 out.push(`- 随机答题排第一最多的人：${stats.top1Leaders.join('，')}；从未排第一 ${neverTop} 人`);
 out.push(`- 理想答题者把本人排到第一：${stats.idealSelfTop1}`);
+out.push('\n## 题库设计配额（docs/question-design.md，缺口不计入 error / warn）\n');
+for (const d of design) out.push(`- ${d}`);
 console.log(out.join('\n'));
-if (jsonOut) fs.writeFileSync(path.resolve(root, jsonOut), JSON.stringify({ findings, stats }, null, 2));
+if (jsonOut) fs.writeFileSync(path.resolve(root, jsonOut), JSON.stringify({ findings, stats, design }, null, 2));
 process.exit(errs.length ? 1 : 0);

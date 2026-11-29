@@ -91,8 +91,8 @@ function scan() {
   const negLetter = { epist: 'E', driver: 'S', scale: 'M', stance: 'O', view: 'T' };
   for (let t = 0; t < simN; t++) {
     st.session = Q.buildSession(t % 2 ? 'full' : 'standard');
-    // 只统计非动力观题：动力观题有两个 +2 选项，取不到唯一的“最强正向选项”
-    st.session.forEach(s => { if (s.axis !== 'driver') pos[s.opts.findIndex(o => o.v === 2)]++; });
+    // 只统计强度式题目：子标签式题目有两个 +2 选项，取不到唯一的“最强正向选项”
+    st.session.forEach(s => { if (!s.opts.some(o => o.sub)) pos[s.opts.findIndex(o => o.v === 2)]++; });
     st.answers = st.session.map(() => Math.floor(Math.random() * 4));
     const r = Q.computeResult();
     types[r.code] = (types[r.code] || 0) + 1;

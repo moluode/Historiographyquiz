@@ -1,0 +1,44 @@
+[
+ {
+  "id": "q:driver:13",
+  "status": "ok",
+  "source": "第 05 轮三位评分者盲评",
+  "comment": "吸引力差 -0.50"
+ },
+ {
+  "id": "q:stance:36",
+  "status": "ok",
+  "source": "第 05 轮三位评分者盲评",
+  "comment": "吸引力差 -0.83"
+ },
+ {
+  "id": "q:stance:37",
+  "status": "ok",
+  "source": "第 05 轮三位评分者盲评",
+  "comment": "吸引力差 0.83"
+ },
+ {
+  "id": "q:stance:38",
+  "status": "disputed",
+  "source": "第 05 轮三位评分者盲评",
+  "comment": "吸引力差 -1.33"
+ },
+ {
+  "id": "q:view:42",
+  "status": "fixed",
+  "source": "第 05 轮三位评分者盲评",
+  "comment": "改为子标签式；吸引力差 0.67"
+ },
+ {
+  "id": "q:view:44",
+  "status": "disputed",
+  "source": "第 05 轮三位评分者盲评",
+  "comment": "保留强度式，四档措辞拉平；吸引力差 2.00"
+ },
+ {
+  "id": "q:view:45",
+  "status": "fixed",
+  "source": "第 05 轮三位评分者盲评",
+  "comment": "改为子标签式；吸引力差 0.83"
+ }
+]
