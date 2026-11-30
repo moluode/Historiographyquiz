@@ -1,0 +1,56 @@
+[
+ {
+  "id": "q:scale:25",
+  "status": "ok",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "吸引力差 0.67"
+ },
+ {
+  "id": "q:stance:39",
+  "status": "ok",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "吸引力差 -0.33"
+ },
+ {
+  "id": "q:scale:54",
+  "status": "ok",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "尺度观新增子标签式题（比较 / 总体 / 个人 / 地方与事件）；吸引力差 0.00"
+ },
+ {
+  "id": "q:scale:55",
+  "status": "ok",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "尺度观新增子标签式题（比较 / 总体 / 个人 / 地方与事件）；吸引力差 -0.83"
+ },
+ {
+  "id": "q:scale:56",
+  "status": "ok",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "尺度观新增子标签式题（比较 / 总体 / 个人 / 地方与事件）；吸引力差 0.17"
+ },
+ {
+  "id": "q:scale:57",
+  "status": "ok",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "尺度观新增子标签式题（比较 / 总体 / 个人 / 地方与事件）；吸引力差 0.00"
+ },
+ {
+  "id": "q:scale:27",
+  "status": "disputed",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，处于阈值"
+ },
+ {
+  "id": "q:scale:21",
+  "status": "disputed",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，处于阈值"
+ },
+ {
+  "id": "q:view:45",
+  "status": "wontfix",
+  "source": "第 09 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，处于阈值"
+ }
+]

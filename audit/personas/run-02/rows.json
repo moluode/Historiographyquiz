@@ -1,0 +1,3002 @@
+[
+ {
+  "name": "马哈茂德·马姆达尼",
+  "preset": "ESMP-T",
+  "got": "ISMP-B",
+  "vec": [
+   -0.4,
+   -0.8,
+   -0.8,
+   0.85,
+   -0.55
+  ],
+  "score": [
+   0.7142857142857143,
+   0,
+   -0.25,
+   0.8,
+   0.2
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  "rank": 48,
+  "top": "琼·斯科特",
+  "note": "Q03 was hard: chose social norms by analogy with his critique of colonially codified customary law rather than economic or movement explanations.",
+  "bad": 0
+ },
+ {
+  "name": "贝奈戴托·克罗齐",
+  "preset": "IAMP-T",
+  "got": "ISmP-T",
+  "vec": [
+   0.85,
+   0.4,
+   -0.6,
+   0.55,
+   -0.6
+  ],
+  "score": [
+   0.42857142857142855,
+   -0.8,
+   0.05,
+   0.3,
+   -0.9
+  ],
+  "match": [
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "rank": 31,
+  "top": "奥托·布伦纳",
+  "note": "Q28 was hard: he rejected counterfactuals outright, so the ideas option was the nearest fit.",
+  "bad": 0
+ },
+ {
+  "name": "彼得·伯克",
+  "preset": "IAMO-B",
+  "got": "ISmO-B",
+  "vec": [
+   0.55,
+   0.4,
+   -0.65,
+   -0.55,
+   0.8
+  ],
+  "score": [
+   0.6071428571428571,
+   -1,
+   0.1,
+   -0.3,
+   0.5
+  ],
+  "match": [
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "rank": 30,
+  "top": "罗贝尔·芒德鲁",
+  "note": "Q10 was hard: Burke takes narrative seriously but resists White's view that history and fiction share the same form.",
+  "bad": 0
+ },
+ {
+  "name": "西达·斯考切波",
+  "preset": "ESMO-T",
+  "got": "EAMP-T",
+  "vec": [
+   -0.55,
+   -0.95,
+   -0.85,
+   -0.6,
+   -0.65
+  ],
+  "score": [
+   -0.6071428571428571,
+   0.4,
+   -0.6,
+   0.25,
+   -1
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "rank": 30,
+  "top": "爱德华·吉本",
+  "note": "Q29 and Q45 were hard because none of the options names state breakdown under international pressure directly.",
+  "bad": 0
+ },
+ {
+  "name": "迪佩什·查克拉巴蒂",
+  "preset": "ISMP-T",
+  "got": "ISmP-B",
+  "vec": [
+   0.9,
+   -0.55,
+   -0.7,
+   0.8,
+   -0.4
+  ],
+  "score": [
+   1,
+   -0.8,
+   0.55,
+   0.4,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "rank": 28,
+  "top": "斯皮瓦克",
+  "note": "Q30 was hard: subaltern work favours dense slices while his climate writing turns to deep time.",
+  "bad": 0
+ },
+ {
+  "name": "平泉澄",
+  "preset": "IAMP-T",
+  "got": "EAmP-T",
+  "vec": [
+   0.8,
+   0.8,
+   -0.6,
+   0.98,
+   -0.85
+  ],
+  "score": [
+   -0.5357142857142857,
+   0.4,
+   0.05,
+   0.55,
+   -0.95
+  ],
+  "match": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 27,
+  "top": "威廉·邓宁",
+  "note": "Q51 was hard because his nation-centred imperial frame fits none of the regional, micro or global options well.",
+  "bad": 0
+ },
+ {
+  "name": "林恩·亨特",
+  "preset": "IAmO-T",
+  "got": "ISmP-T",
+  "vec": [
+   0.55,
+   0.35,
+   0.25,
+   -0.3,
+   -0.3
+  ],
+  "score": [
+   0.5357142857142857,
+   -1,
+   0.45,
+   0.35,
+   -0.1
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "rank": 21,
+  "top": "米歇尔·福柯",
+  "note": "Q10 was hard: Hunt helped launch the cultural turn but defended practical realism against narrativist relativism.",
+  "bad": 0
+ },
+ {
+  "name": "劳雷尔·撒切尔·乌尔里克",
+  "preset": "EAmO-B",
+  "got": "ISmO-B",
+  "vec": [
+   -0.85,
+   0.55,
+   0.95,
+   -0.55,
+   0.85
+  ],
+  "score": [
+   0.5357142857142857,
+   -0.2,
+   0.9,
+   0,
+   0.95
+  ],
+  "match": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 19,
+  "top": "勒华拉杜里",
+  "note": "Q18 and Q43 were close calls; chose biography-leaning neighbour discipline and the \"understand\" motto over the voiceless-recovery motto.",
+  "bad": 0
+ },
+ {
+  "name": "顾颉刚",
+  "preset": "ISMO-T",
+  "got": "ESMO-B",
+  "vec": [
+   0.3,
+   -0.55,
+   -0.75,
+   -0.3,
+   -0.5
+  ],
+  "score": [
+   -0.14285714285714285,
+   -0.8,
+   0,
+   -0.4,
+   0.55
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  "rank": 18,
+  "top": "马克·布洛赫",
+  "note": "Q22 was hard: early on he held that scholarship seeks truth rather than use, but in the 1930s he turned to history for national salvation.",
+  "bad": 0
+ },
+ {
+  "name": "弗朗索瓦·孚雷",
+  "preset": "ISmP-T",
+  "got": "ISMO-T",
+  "vec": [
+   0.7,
+   -0.55,
+   0.3,
+   0.75,
+   -0.55
+  ],
+  "score": [
+   0.10714285714285714,
+   -0.8,
+   -0.15,
+   -0.25,
+   -0.9
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "rank": 17,
+  "top": "顾颉刚",
+  "note": "Q06 was hard: his early serial-quantitative work pulls against his later political-cultural turn.",
+  "bad": 0
+ },
+ {
+  "name": "弗雷德里克·库珀",
+  "preset": "EAMO-B",
+  "got": "IAMP-B",
+  "vec": [
+   -0.75,
+   0.5,
+   -0.6,
+   -0.45,
+   0.4
+  ],
+  "score": [
+   0.4642857142857143,
+   1,
+   -0.1,
+   0.1,
+   0.95
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "rank": 17,
+  "top": "古哈",
+  "note": "Q07 was hard: he reads colonial archives critically yet resists over-reading silences, so contextual reading (D) beat B.",
+  "bad": 0
+ },
+ {
+  "name": "爱德华·萨义德",
+  "preset": "ISMP-T",
+  "got": "ISmP-B",
+  "vec": [
+   0.85,
+   -0.6,
+   -0.85,
+   0.95,
+   -0.5
+  ],
+  "score": [
+   1,
+   -0.8,
+   0,
+   0.65,
+   0.45
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "rank": 16,
+  "top": "琼·斯科特",
+  "note": "Q47 hard: Orientalism centers on Western construction of Islam; chose suppressed beliefs (C) over canonical doctrine formation (A).",
+  "bad": 0
+ },
+ {
+  "name": "勒华拉杜里",
+  "preset": "ISmO-B",
+  "got": "ESMO-B",
+  "vec": [
+   0.65,
+   -0.55,
+   0.85,
+   -0.7,
+   0.8
+  ],
+  "score": [
+   -0.5,
+   -1,
+   -0.05,
+   -0.55,
+   0.95
+  ],
+  "match": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 15,
+  "top": "皮埃尔·古贝尔",
+  "note": "Q16 and Q24 were hard because he moves between serial regional history and Montaillou-style village microhistory.",
+  "bad": 0
+ },
+ {
+  "name": "查尔斯·蒂利",
+  "preset": "ESMO-B",
+  "got": "EAMP-B",
+  "vec": [
+   -0.7,
+   -0.4,
+   -0.75,
+   -0.4,
+   0.6
+  ],
+  "score": [
+   -0.25,
+   0.8,
+   -0.65,
+   0.25,
+   0.6
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "rank": 15,
+  "top": "霍华德·津恩",
+  "note": "Q08 was hard: Tilly studied ordinary people as collective actors, and none of the memoir options captures that well.",
+  "bad": 0
+ },
+ {
+  "name": "雅各布·布克哈特",
+  "preset": "IAMO-T",
+  "got": "ISmO-T",
+  "vec": [
+   0.7,
+   0.6,
+   -0.7,
+   -0.7,
+   -0.7
+  ],
+  "score": [
+   0.21428571428571427,
+   -0.2,
+   0.2,
+   -0.75,
+   -0.9
+  ],
+  "match": [
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "rank": 13,
+  "top": "克利福德·格尔茨",
+  "note": "Q13 was hard: his work spans epochs and civilizations but works through cultural portraiture rather than systems.",
+  "bad": 0
+ },
+ {
+  "name": "卡洛·金茨堡",
+  "preset": "IAmO-B",
+  "got": "ISmP-B",
+  "vec": [
+   0.75,
+   0.6,
+   0.95,
+   -0.45,
+   0.9
+  ],
+  "score": [
+   0.4642857142857143,
+   -1,
+   1,
+   0,
+   1
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "rank": 11,
+  "top": "勒华拉杜里",
+  "note": "Q09/Q10 were hard: he grants rhetoric a role in history but firmly defends proof against narrativist relativism.",
+  "bad": 0
+ },
+ {
+  "name": "霍华德·津恩",
+  "preset": "EAMP-B",
+  "got": "IAmP-B",
+  "vec": [
+   -0.3,
+   0.6,
+   -0.8,
+   0.95,
+   0.95
+  ],
+  "score": [
+   0.6071428571428571,
+   1,
+   0.2,
+   1,
+   0.95
+  ],
+  "match": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 11,
+  "top": "古哈",
+  "note": "Q09 was hard: Zinn denied neutral objectivity but was no narrativist, so A beat B.",
+  "bad": 0
+ },
+ {
+  "name": "威廉·邓宁",
+  "preset": "EAmP-T",
+  "got": "EAMO-T",
+  "vec": [
+   -0.6,
+   0.5,
+   0.3,
+   0.75,
+   -0.75
+  ],
+  "score": [
+   -0.8928571428571429,
+   1,
+   -0.35,
+   -0.6,
+   -1
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "rank": 11,
+  "top": "杰弗里·埃尔顿",
+  "note": "Q01 hard: his school shaped Lost Cause public memory but he saw himself as a scientific, neutral historian, so D.",
+  "bad": 0
+ },
+ {
+  "name": "雅克·勒高夫",
+  "preset": "ISMO-T",
+  "got": "ISmO-B",
+  "vec": [
+   0.65,
+   -0.7,
+   -0.7,
+   -0.45,
+   -0.3
+  ],
+  "score": [
+   0.5357142857142857,
+   -1,
+   0,
+   -0.1,
+   0.7
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "rank": 10,
+  "top": "罗贝尔·芒德鲁",
+  "note": "Q13 was hard: his long-Middle-Ages scale pulls toward the Eurasian option, but his anthropological interests favour the microhistory title.",
+  "bad": 0
+ },
+ {
+  "name": "帕沙·查特吉",
+  "preset": "ISMP-T",
+  "got": "ISmP-B",
+  "vec": [
+   0.85,
+   -0.5,
+   -0.55,
+   0.85,
+   -0.6
+  ],
+  "score": [
+   1,
+   -0.6,
+   0.3,
+   0.85,
+   0.25
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "rank": 10,
+  "top": "斯皮瓦克",
+  "note": "Q51 was hard: his frame is the colonial nation-state and empire rather than a region or the globe.",
+  "bad": 0
+ },
+ {
+  "name": "罗杰·夏蒂埃",
+  "preset": "IAmO-B",
+  "got": "ISmO-T",
+  "vec": [
+   0.8,
+   0.2,
+   0.45,
+   -0.6,
+   0.25
+  ],
+  "score": [
+   0.6428571428571429,
+   -1,
+   0.8,
+   -0.15,
+   -0.1
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   false
+  ],
+  "rank": 9,
+  "top": "克利福德·格尔茨",
+  "note": "Q10 was hard: he stresses narrative form but explicitly refuses to collapse history into fiction, so he gets D rather than C.",
+  "bad": 0
+ },
+ {
+  "name": "费孝通",
+  "preset": "ESmO-B",
+  "got": "ISmP-B",
+  "vec": [
+   -0.65,
+   -0.6,
+   0.85,
+   -0.3,
+   0.7
+  ],
+  "score": [
+   0.03571428571428571,
+   -0.8,
+   0.3,
+   0.45,
+   0.75
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "rank": 7,
+  "top": "米歇尔·伏维尔",
+  "note": "Q54 was hard: his functionalism sits between structural determinism and cultural shaping.",
+  "bad": 0
+ },
+ {
+  "name": "修昔底德",
+  "preset": "EAmP-T",
+  "got": "EAMO-T",
+  "vec": [
+   -0.65,
+   0.65,
+   0.45,
+   0.65,
+   -0.85
+  ],
+  "score": [
+   -0.7142857142857143,
+   1,
+   -0.35,
+   -0.1,
+   -1
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "rank": 6,
+  "top": "爱德华·吉本",
+  "note": "Q24 was hard: the Peloponnesian War is one war, but it spans the whole Greek world for a generation.",
+  "bad": 0
+ },
+ {
+  "name": "吕西安·费弗尔",
+  "preset": "ISMO-T",
+  "got": "ISmO-B",
+  "vec": [
+   0.6,
+   -0.7,
+   -0.4,
+   -0.3,
+   -0.35
+  ],
+  "score": [
+   0.4642857142857143,
+   -1,
+   0.15,
+   -0.2,
+   0.4
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "rank": 2,
+  "top": "罗贝尔·芒德鲁",
+  "note": "Q20 was hard: his Rabelais reads an individual through collective mentality, so chose placing the case within its era over celebrating the anomaly.",
+  "bad": 0
+ },
+ {
+  "name": "海登·怀特",
+  "preset": "IAMP-T",
+  "got": "ISMP-T",
+  "vec": [
+   0.95,
+   0.5,
+   -0.4,
+   0.75,
+   -0.4
+  ],
+  "score": [
+   0.9285714285714286,
+   -1,
+   -0.1,
+   0.9,
+   -0.5
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 25,
+  "top": "奥托·布伦纳",
+  "note": "Q01 and Q34 were hard: White wrote mainly about historical discourse, so concrete research choices were inferred from his narrativist and presentist stance.",
+  "bad": 0
+ },
+ {
+  "name": "查尔斯·比尔德",
+  "preset": "ESmP-T",
+  "got": "ESMP-T",
+  "vec": [
+   -0.8,
+   -0.75,
+   0.5,
+   0.8,
+   -0.8
+  ],
+  "score": [
+   -0.2857142857142857,
+   -1,
+   -0.5,
+   0.6,
+   -0.2
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 23,
+  "top": "伊波利特·泰纳",
+  "note": "Q10 was hard: his relativism (written history as an act of faith) pulls toward the narrative options, but he still wanted history to be scientific.",
+  "bad": 0
+ },
+ {
+  "name": "托马斯·麦考莱",
+  "preset": "EAMP-T",
+  "got": "IAMP-T",
+  "vec": [
+   -0.6,
+   0.65,
+   -0.8,
+   0.85,
+   -0.5
+  ],
+  "score": [
+   0.14285714285714285,
+   1,
+   -0.15,
+   0.75,
+   -0.95
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 16,
+  "top": "托马斯·卡莱尔",
+  "note": "Q01 and Q05 were hard since his Whig partisanship and literary narrative fit no option cleanly; chose A for both.",
+  "bad": 0
+ },
+ {
+  "name": "伊波利特·泰纳",
+  "preset": "ESMP-T",
+  "got": "ISMP-T",
+  "vec": [
+   -0.4,
+   -0.75,
+   -0.7,
+   0.85,
+   -0.5
+  ],
+  "score": [
+   0.17857142857142858,
+   -1,
+   -0.05,
+   0.1,
+   -0.7
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 16,
+  "top": "奥托·布伦纳",
+  "note": "Q07 was hard: Taine's positivism pulls toward rigorous evidence, but his race-milieu-moment framework favors theory-driven reconstruction.",
+  "bad": 0
+ },
+ {
+  "name": "西尔维娅·费德里奇",
+  "preset": "ISMP-B",
+  "got": "IAMP-B",
+  "vec": [
+   0.55,
+   -0.55,
+   -0.75,
+   0.95,
+   0.85
+  ],
+  "score": [
+   0.6785714285714286,
+   1,
+   -0.25,
+   1,
+   1
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 15,
+  "top": "古哈",
+  "note": "Q03 was hard: her focus on reproductive labour points to D, but her stress on struggle won out, so I chose C.",
+  "bad": 0
+ },
+ {
+  "name": "詹姆斯·C·斯科特",
+  "preset": "EAmP-B",
+  "got": "IAmP-B",
+  "vec": [
+   -0.4,
+   0.6,
+   0.85,
+   0.6,
+   0.95
+  ],
+  "score": [
+   0.7142857142857143,
+   0.4,
+   0.25,
+   0.5,
+   1
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 15,
+  "top": "卡罗琳·斯蒂德曼",
+  "note": "Q45 was hard: moral-economy subsistence crisis versus collective consciousness.",
+  "bad": 0
+ },
+ {
+  "name": "昆廷·斯金纳",
+  "preset": "IAmO-T",
+  "got": "ISmO-T",
+  "vec": [
+   0.8,
+   0.55,
+   0.8,
+   -0.85,
+   -0.8
+  ],
+  "score": [
+   0.4642857142857143,
+   -0.6,
+   0.5,
+   -0.45,
+   -0.9
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 14,
+  "top": "克利福德·格尔茨",
+  "note": "Q22 and Q49 were hard: he holds that recovering past contexts frees us from present assumptions, a benefit but not the aim.",
+  "bad": 0
+ },
+ {
+  "name": "特赖奇克",
+  "preset": "IAMP-T",
+  "got": "EAMP-T",
+  "vec": [
+   0.35,
+   0.7,
+   -0.75,
+   0.95,
+   -0.8
+  ],
+  "score": [
+   -0.5,
+   1,
+   -0.25,
+   0.9,
+   -1
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 12,
+  "top": "司马光",
+  "note": "Q53 was hard: he moralized freely but not in a victim-centred way",
+  "bad": 0
+ },
+ {
+  "name": "乔治·杜比",
+  "preset": "ISMO-T",
+  "got": "ISmO-T",
+  "vec": [
+   0.65,
+   -0.65,
+   -0.55,
+   -0.45,
+   -0.55
+  ],
+  "score": [
+   0.6428571428571429,
+   -1,
+   0.65,
+   -0.15,
+   0
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 11,
+  "top": "克利福德·格尔茨",
+  "note": "Q10 was hard: Duby admitted history is partly imaginative writing but never equated it with fiction.",
+  "bad": 0
+ },
+ {
+  "name": "钱穆",
+  "preset": "ISMP-T",
+  "got": "ESMP-T",
+  "vec": [
+   0.55,
+   -0.3,
+   -0.85,
+   0.8,
+   -0.6
+  ],
+  "score": [
+   -0.32142857142857145,
+   -0.4,
+   -0.3,
+   0.55,
+   -0.95
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 11,
+  "top": "U.B. 菲利普斯",
+  "note": "Q02 was hard: his history served national revival yet he insisted on fidelity to the past; D chosen for his stated mission.",
+  "bad": 0
+ },
+ {
+  "name": "焦阿基诺·沃尔佩",
+  "preset": "EAMP-T",
+  "got": "ESMP-T",
+  "vec": [
+   -0.5,
+   0.6,
+   -0.8,
+   0.9,
+   -0.7
+  ],
+  "score": [
+   -0.6071428571428571,
+   -0.2,
+   -0.4,
+   0.7,
+   -0.6
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 10,
+  "top": "U.B. 菲利普斯",
+  "note": "Q47 was hard: his early heresy studies pull toward suppressed movements while his national-state focus pulls elsewhere.",
+  "bad": 0
+ },
+ {
+  "name": "埃德蒙·伯克",
+  "preset": "ESMP-T",
+  "got": "ISMP-T",
+  "vec": [
+   -0.2,
+   -0.7,
+   -0.75,
+   0.95,
+   -0.8
+  ],
+  "score": [
+   0.42857142857142855,
+   -0.6,
+   -0.2,
+   0.7,
+   -0.95
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 8,
+  "top": "奥托·布伦纳",
+  "note": "Q02 was hard since Burke both binds past to present and attacks abstract present-minded rewriting of tradition.",
+  "bad": 0
+ },
+ {
+  "name": "琼·斯科特",
+  "preset": "ISMP-B",
+  "got": "ISmP-B",
+  "vec": [
+   0.85,
+   -0.55,
+   -0.3,
+   0.85,
+   0.6
+  ],
+  "score": [
+   0.8571428571428571,
+   -1,
+   0.75,
+   0.55,
+   0.35
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 8,
+  "top": "斯皮瓦克",
+  "note": "Q24 was hard: her studies of French workers and parité sit at a meso scale, so I chose B over a microhistory.",
+  "bad": 0
+ },
+ {
+  "name": "儒勒·米什莱",
+  "preset": "IAMP-B",
+  "got": "IAmP-B",
+  "vec": [
+   0.75,
+   0.7,
+   -0.7,
+   0.85,
+   0.85
+  ],
+  "score": [
+   0.42857142857142855,
+   1,
+   0.5,
+   0.85,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 8,
+  "top": "沙希德·阿明",
+  "note": "Q10 was hard: he wrote history as literature, yet he saw it as resurrecting the true past from the archives and would not equate it with fiction.",
+  "bad": 0
+ },
+ {
+  "name": "尼尔·弗格森",
+  "preset": "EAMP-T",
+  "got": "ESMP-T",
+  "vec": [
+   -0.45,
+   0.55,
+   -0.9,
+   0.85,
+   -0.75
+  ],
+  "score": [
+   -0.6428571428571429,
+   0,
+   -0.35,
+   0.25,
+   -0.95
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 7,
+  "top": "U.B. 菲利普斯",
+  "note": "Q24 and Q48 were hard because he writes both financial and quantitative history and broad civilizational surveys built around great men.",
+  "bad": 0
+ },
+ {
+  "name": "米歇尔·福柯",
+  "preset": "ISmP-T",
+  "got": "ISmP-B",
+  "vec": [
+   0.9,
+   -0.85,
+   0.6,
+   0.9,
+   -0.4
+  ],
+  "score": [
+   1,
+   -0.8,
+   0.9,
+   0.85,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "rank": 7,
+  "top": "斯皮瓦克",
+  "note": "Q12 was hard: Foucault would distrust both humanitarian and economic explanations; chose resistance as closest to his counter-history.",
+  "bad": 0
+ },
+ {
+  "name": "托马斯·库恩",
+  "preset": "ISMO-T",
+  "got": "ISmO-T",
+  "vec": [
+   0.7,
+   -0.65,
+   -0.6,
+   -0.7,
+   -0.6
+  ],
+  "score": [
+   0.5357142857142857,
+   -0.8,
+   0.85,
+   -0.85,
+   -0.9
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 7,
+  "top": "克利福德·格尔茨",
+  "note": "Q28 was hard: Kuhn never really took up military contingency.",
+  "bad": 0
+ },
+ {
+  "name": "安东·德·科姆",
+  "preset": "IAMP-B",
+  "got": "IAmP-B",
+  "vec": [
+   0.2,
+   0.65,
+   -0.65,
+   0.98,
+   0.98
+  ],
+  "score": [
+   0.6071428571428571,
+   1,
+   0.2,
+   1,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 6,
+  "top": "古哈",
+  "note": "Q25 was hard between treating oral memory and colonial archives as equal evidence (A) and asking whose memory became archive (B); chose A.",
+  "bad": 0
+ },
+ {
+  "name": "安·劳拉·斯托勒",
+  "preset": "ISmP-T",
+  "got": "ISmP-B",
+  "vec": [
+   0.85,
+   -0.65,
+   0.6,
+   0.7,
+   -0.65
+  ],
+  "score": [
+   1,
+   -1,
+   0.6,
+   0.6,
+   0.55
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "rank": 6,
+  "top": "斯皮瓦克",
+  "note": "Q12 was hard: she has no position on abolition, chose the affective/sentiment option by analogy with her work on colonial sentiments.",
+  "bad": 0
+ },
+ {
+  "name": "E.P. 汤普森",
+  "preset": "IAMP-B",
+  "got": "IAmP-B",
+  "vec": [
+   0.65,
+   0.55,
+   -0.45,
+   0.9,
+   0.95
+  ],
+  "score": [
+   0.5357142857142857,
+   0.6,
+   0.55,
+   0.6,
+   0.95
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 6,
+  "top": "卡罗琳·斯蒂德曼",
+  "note": "Q10 was hard: he valued narrative but in The Poverty of Theory insisted on evidence-bound historical logic.",
+  "bad": 0
+ },
+ {
+  "name": "米歇尔-罗尔夫·特鲁约",
+  "preset": "ISmP-B",
+  "got": "IAmP-B",
+  "vec": [
+   0.6,
+   -0.55,
+   0.45,
+   0.7,
+   0.75
+  ],
+  "score": [
+   0.8571428571428571,
+   0.4,
+   0.55,
+   0.55,
+   1
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 5,
+  "top": "卡罗琳·斯蒂德曼",
+  "note": "Q10: despite stressing narrative power, Trouillot rejected pure constructivism, so D over C.",
+  "bad": 0
+ },
+ {
+  "name": "傅衣凌",
+  "preset": "ESmO-B",
+  "got": "ESmP-B",
+  "vec": [
+   -0.8,
+   -0.75,
+   0.8,
+   -0.65,
+   0.7
+  ],
+  "score": [
+   -0.6428571428571429,
+   -1,
+   0.2,
+   0,
+   0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "rank": 5,
+  "top": "皮埃尔·古贝尔",
+  "note": "Q01 and Q43 were hard for an academic Marxist socio-economic historian; chose documentary presentation and the anti-anachronism motto.",
+  "bad": 0
+ },
+ {
+  "name": "C.L.R. 詹姆斯",
+  "preset": "EAmP-B",
+  "got": "IAmP-B",
+  "vec": [
+   -0.3,
+   0.8,
+   0.4,
+   0.95,
+   0.8
+  ],
+  "score": [
+   0.5714285714285714,
+   1,
+   0.05,
+   0.95,
+   0.95
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 5,
+  "top": "古哈",
+  "note": "Q54 was hard: he gave Toussaint a heroic role but within mass action, so chose collective will over the lone great man.",
+  "bad": 0
+ },
+ {
+  "name": "钱大昕",
+  "preset": "EAmO-T",
+  "got": "EAMO-T",
+  "vec": [
+   -0.95,
+   0.3,
+   0.9,
+   -0.8,
+   -0.4
+  ],
+  "score": [
+   -0.8214285714285714,
+   1,
+   -0.15,
+   -0.75,
+   -0.95
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 5,
+  "top": "杰弗里·埃尔顿",
+  "note": "Q22 was hard: evidential learning claims practical value, but his insistence on recording facts without praise-and-blame points to D.",
+  "bad": 0
+ },
+ {
+  "name": "瞿同祖",
+  "preset": "ESmO-T",
+  "got": "ESMO-T",
+  "vec": [
+   -0.7,
+   -0.7,
+   0.3,
+   -0.75,
+   -0.75
+  ],
+  "score": [
+   -0.32142857142857145,
+   -0.8,
+   -0.35,
+   -0.45,
+   -0.75
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 4,
+  "top": "伊本·赫勒敦",
+  "note": "Q31 and Q51 were hard because his sociological, empire-wide institutional method fits no single option cleanly.",
+  "bad": 0
+ },
+ {
+  "name": "卡罗琳·斯蒂德曼",
+  "preset": "IAmP-B",
+  "got": "ISmP-B",
+  "vec": [
+   0.85,
+   0.5,
+   0.9,
+   0.7,
+   0.9
+  ],
+  "score": [
+   0.9642857142857143,
+   -0.4,
+   1,
+   0.35,
+   0.95
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 4,
+  "top": "萨迪亚·哈特曼",
+  "note": "Q08 was hard between ordinary soldiers letters and the most voiceless",
+  "bad": 0
+ },
+ {
+  "name": "乔治·鲁德",
+  "preset": "ESmP-B",
+  "got": "EAmP-B",
+  "vec": [
+   -0.75,
+   -0.3,
+   0.4,
+   0.8,
+   0.9
+  ],
+  "score": [
+   -0.6071428571428571,
+   0.8,
+   0.2,
+   0.5,
+   0.95
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 4,
+  "top": "C.L.R. 詹姆斯",
+  "note": "Q05 was hard: his mining of police dossiers argues for C, but D was chosen for the durability of his crowd findings.",
+  "bad": 0
+ },
+ {
+  "name": "迈克尔·奥克肖特",
+  "preset": "IAmO-T",
+  "got": "EAmO-T",
+  "vec": [
+   0.85,
+   0.4,
+   0.5,
+   -0.9,
+   -0.4
+  ],
+  "score": [
+   -0.10714285714285714,
+   0.6,
+   0.55,
+   -0.95,
+   -0.7
+  ],
+  "match": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 4,
+  "top": "陈寅恪",
+  "note": "Q12 was hard: Oakeshott rejects historical causes, so every option fits him poorly.",
+  "bad": 0
+ },
+ {
+  "name": "理查德·派普斯",
+  "preset": "EAmP-T",
+  "got": "EAMP-T",
+  "vec": [
+   -0.6,
+   0.65,
+   0.3,
+   0.85,
+   -0.75
+  ],
+  "score": [
+   -0.5,
+   1,
+   -0.15,
+   0.2,
+   -0.9
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 3,
+  "top": "修昔底德",
+  "note": "Q43 was hard because none of the mottos fits his openly judgmental anti-Bolshevik stance.",
+  "bad": 0
+ },
+ {
+  "name": "萨迪亚·哈特曼",
+  "preset": "ISmP-B",
+  "got": "IAmP-B",
+  "vec": [
+   0.95,
+   -0.3,
+   0.9,
+   0.95,
+   0.95
+  ],
+  "score": [
+   1,
+   0.2,
+   0.95,
+   0.95,
+   1
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 3,
+  "top": "卡罗琳·斯蒂德曼",
+  "note": "Q03 was hard: her Wayward Lives stresses everyday experiments with intimacy and refusal over organized collective campaigns, so norms (B) edged out struggle (C).",
+  "bad": 0
+ },
+ {
+  "name": "古哈",
+  "preset": "IAMP-B",
+  "got": "IAmP-B",
+  "vec": [
+   0.7,
+   0.75,
+   -0.3,
+   0.9,
+   0.95
+  ],
+  "score": [
+   1,
+   1,
+   0.8,
+   0.8,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 3,
+  "top": "沙希德·阿明",
+  "note": "Q36 was hard: insurgent peasants as subjects (B) and the voiceless bystander (A) both reflect subaltern concerns.",
+  "bad": 0
+ },
+ {
+  "name": "菲利普·阿里耶斯",
+  "preset": "ISMO-B",
+  "got": "ISmO-B",
+  "vec": [
+   0.6,
+   -0.75,
+   -0.8,
+   -0.6,
+   0.6
+  ],
+  "score": [
+   0.5714285714285714,
+   -1,
+   0.1,
+   -0.15,
+   0.7
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "罗贝尔·芒德鲁",
+  "note": "Q24 and Q51 were hard because his work covers a millennium of attitudes but stays within France and the West.",
+  "bad": 0
+ },
+ {
+  "name": "杰弗里·埃尔顿",
+  "preset": "EAMO-T",
+  "got": "EAmO-T",
+  "vec": [
+   -0.95,
+   0.6,
+   -0.4,
+   -0.8,
+   -0.85
+  ],
+  "score": [
+   -0.9285714285714286,
+   1,
+   0.05,
+   -0.85,
+   -1
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "利奥波德·冯·兰克",
+  "note": "Q24 was hard because he wrote both national syntheses and tightly focused administrative monographs.",
+  "bad": 0
+ },
+ {
+  "name": "陈寅恪",
+  "preset": "EAmO-T",
+  "got": "ESmO-T",
+  "vec": [
+   -0.75,
+   0.3,
+   0.5,
+   -0.5,
+   -0.7
+  ],
+  "score": [
+   -0.35714285714285715,
+   -0.2,
+   0,
+   -0.65,
+   -0.75
+  ],
+  "match": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "瞿同祖",
+  "note": "Q22 and Q54 were hard: his culture-over-race view and elite-group analysis compete with his detached scholarly ideal.",
+  "bad": 0
+ },
+ {
+  "name": "爱德华·吉本",
+  "preset": "EAMP-T",
+  "got": "EAMO-T",
+  "vec": [
+   -0.65,
+   0.6,
+   -0.85,
+   0.3,
+   -0.6
+  ],
+  "score": [
+   -0.7142857142857143,
+   0.2,
+   -0.55,
+   -0.1,
+   -1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "rank": 1,
+  "top": "爱德华·吉本",
+  "note": "Q38 was hard: Gibbon's five secondary causes mix doctrine and community discipline; chose the organizational answer.",
+  "bad": 0
+ },
+ {
+  "name": "伊曼纽尔·沃勒斯坦",
+  "preset": "ESMP-B",
+  "got": "ESMP-T",
+  "vec": [
+   -0.55,
+   -0.95,
+   -0.95,
+   0.8,
+   0.3
+  ],
+  "score": [
+   -0.32142857142857145,
+   -1,
+   -0.65,
+   0.6,
+   0
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "rank": 1,
+  "top": "伊曼纽尔·沃勒斯坦",
+  "note": "Q08 was hard: no option matches a world-systems structural reading of a war, so I chose the periphery-leaning view.",
+  "bad": 0
+ },
+ {
+  "name": "罗贝尔·芒德鲁",
+  "preset": "ISMO-B",
+  "got": "ISmO-B",
+  "vec": [
+   0.5,
+   -0.7,
+   -0.6,
+   -0.5,
+   0.7
+  ],
+  "score": [
+   0.39285714285714285,
+   -1,
+   0.05,
+   -0.25,
+   0.95
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "罗贝尔·芒德鲁",
+  "note": "Q12 was hard: his Marxist sympathies point to economic transformation, but his history of mentalities points to changed collective attitudes.",
+  "bad": 0
+ },
+ {
+  "name": "U.B. 菲利普斯",
+  "preset": "ESMP-T",
+  "got": "ESmP-T",
+  "vec": [
+   -0.6,
+   -0.55,
+   -0.4,
+   0.7,
+   -0.9
+  ],
+  "score": [
+   -0.8928571428571429,
+   -0.4,
+   0.05,
+   0.15,
+   -0.95
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "U.B. 菲利普斯",
+  "note": "Q24 scale was hard: regional South vs synthetic American Negro Slavery",
+  "bad": 0
+ },
+ {
+  "name": "维尔纳·孔策",
+  "preset": "ESmP-B",
+  "got": "ESMP-B",
+  "vec": [
+   -0.6,
+   -0.7,
+   0.5,
+   0.7,
+   0.3
+  ],
+  "score": [
+   -0.6071428571428571,
+   -1,
+   -0.05,
+   0.7,
+   0.35
+  ],
+  "match": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "维尔纳·孔策",
+  "note": "Q53 was hard: his Ostforschung served Volkstum politics, but his writing presented itself as detached structural analysis.",
+  "bad": 0
+ },
+ {
+  "name": "司马迁",
+  "preset": "EAMP-T",
+  "got": "EAMP-T",
+  "vec": [
+   -0.4,
+   0.75,
+   -0.9,
+   0.6,
+   -0.3
+  ],
+  "score": [
+   -0.21428571428571427,
+   1,
+   -0.15,
+   0.55,
+   -0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 13,
+  "top": "理查德·派普斯",
+  "note": "Q43 was hard because his moral judgment and reverence for the past fit both D and A.",
+  "bad": 0
+ },
+ {
+  "name": "塞德里克·罗宾逊",
+  "preset": "IAMP-B",
+  "got": "IAMP-B",
+  "vec": [
+   0.75,
+   0.15,
+   -0.85,
+   0.95,
+   0.9
+  ],
+  "score": [
+   1,
+   1,
+   -0.4,
+   0.9,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 6,
+  "top": "古哈",
+  "note": "Q13 was hard: Robinson criticised world-systems Eurocentrism but still worked at a global scale, so I chose the transoceanic option.",
+  "bad": 0
+ },
+ {
+  "name": "W.E.B. 杜波依斯",
+  "preset": "IAMP-B",
+  "got": "IAMP-B",
+  "vec": [
+   0.6,
+   0.1,
+   -0.6,
+   0.95,
+   0.9
+  ],
+  "score": [
+   0.39285714285714285,
+   1,
+   -0.4,
+   0.9,
+   0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 6,
+  "top": "古哈",
+  "note": "Q09 was hard: he exposed the propaganda of history yet insisted on scientific truth.",
+  "bad": 0
+ },
+ {
+  "name": "特奥多尔·席德尔",
+  "preset": "ESMP-T",
+  "got": "ESMP-T",
+  "vec": [
+   -0.5,
+   -0.7,
+   -0.6,
+   0.9,
+   -0.7
+  ],
+  "score": [
+   -0.32142857142857145,
+   0,
+   -0.1,
+   0.7,
+   -0.3
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 6,
+  "top": "格特鲁德·希梅尔法布",
+  "note": "Q09 hard: trained in Rankean method but Nazi-era Volksgeschichte rejected neutral objectivity, so A over C.",
+  "bad": 0
+ },
+ {
+  "name": "皮埃尔·肖努",
+  "preset": "ESMO-B",
+  "got": "ESMO-B",
+  "vec": [
+   -0.9,
+   -0.85,
+   -0.9,
+   -0.4,
+   0.15
+  ],
+  "score": [
+   -0.5714285714285714,
+   -1,
+   -0.85,
+   -0.05,
+   0.9
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 6,
+  "top": "欧内斯特·拉布鲁斯",
+  "note": "Q36 and Q54 were hard: his serial structuralism sits uneasily with his conservative Protestant polemics and Vendee advocacy.",
+  "bad": 0
+ },
+ {
+  "name": "奥斯瓦尔德·斯宾格勒",
+  "preset": "ISMP-T",
+  "got": "ISMP-T",
+  "vec": [
+   0.9,
+   -0.9,
+   -0.98,
+   0.6,
+   -0.3
+  ],
+  "score": [
+   0.7142857142857143,
+   -1,
+   -0.8,
+   0.65,
+   -0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 5,
+  "top": "约瑟夫·德·迈斯特",
+  "note": "Q19 was hard: Spengler saw number itself as a cultural expression; chose the interpretive rather than deconstructive answer.",
+  "bad": 0
+ },
+ {
+  "name": "格特鲁德·希梅尔法布",
+  "preset": "EAMP-T",
+  "got": "EAMP-T",
+  "vec": [
+   -0.55,
+   0.55,
+   -0.45,
+   0.8,
+   -0.55
+  ],
+  "score": [
+   -0.6071428571428571,
+   0,
+   -0.1,
+   0.15,
+   -0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 5,
+  "top": "U.B. 菲利普斯",
+  "note": "Q53 was hard: she defended Actonian moral judgment yet also respect for the past, so chose naming the violence over pure detachment.",
+  "bad": 0
+ },
+ {
+  "name": "莱因哈特·科泽勒克",
+  "preset": "ISMO-T",
+  "got": "ISMO-T",
+  "vec": [
+   0.7,
+   -0.6,
+   -0.7,
+   -0.6,
+   -0.5
+  ],
+  "score": [
+   0.5714285714285714,
+   -1,
+   -0.45,
+   -0.35,
+   -0.9
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 5,
+  "top": "诺贝特·埃利亚斯",
+  "note": "Q30 was hard: Sattelzeit suggests mid-duration while his layers of time span all scales",
+  "bad": 0
+ },
+ {
+  "name": "柯林武德",
+  "preset": "IAmO-T",
+  "got": "IAmO-T",
+  "vec": [
+   0.85,
+   0.85,
+   0.4,
+   -0.6,
+   -0.4
+  ],
+  "score": [
+   0.4642857142857143,
+   0.2,
+   0.8,
+   -0.15,
+   -0.9
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 5,
+  "top": "昆廷·斯金纳",
+  "note": "Q07 was hard: his interpolation by historical imagination fits none of the options cleanly.",
+  "bad": 0
+ },
+ {
+  "name": "约瑟夫·德·迈斯特",
+  "preset": "ISMP-T",
+  "got": "ISMP-T",
+  "vec": [
+   0.85,
+   -0.8,
+   -0.75,
+   0.95,
+   -0.7
+  ],
+  "score": [
+   0.4642857142857143,
+   -0.8,
+   -0.15,
+   0.7,
+   -0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 4,
+  "top": "奥托·布伦纳",
+  "note": "Q04 and Q36 were hard: he judged the past by timeless truths, and he blamed the Revolution on the philosophes rather than on its leaders, whom he saw as instruments of Providence.",
+  "bad": 0
+ },
+ {
+  "name": "阿尔弗雷德·克罗斯比",
+  "preset": "ESMO-B",
+  "got": "ESMO-B",
+  "vec": [
+   -0.65,
+   -0.95,
+   -0.95,
+   -0.6,
+   0.15
+  ],
+  "score": [
+   -0.4642857142857143,
+   -1,
+   -0.9,
+   -0.3,
+   0.8
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 4,
+  "top": "费尔南·布罗代尔",
+  "note": "Q08 and Q16 were hard because his biological-ecological focus fits none of the options cleanly.",
+  "bad": 0
+ },
+ {
+  "name": "阿尼瓦尔·基哈诺",
+  "preset": "ISMP-B",
+  "got": "ISMP-B",
+  "vec": [
+   0.65,
+   -0.9,
+   -0.95,
+   0.95,
+   0.2
+  ],
+  "score": [
+   0.7142857142857143,
+   -0.8,
+   -0.75,
+   1,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 3,
+  "top": "西尔维娅·费德里奇",
+  "note": "Q10 was hard because as a structural theorist he has no documented narrativist position.",
+  "bad": 0
+ },
+ {
+  "name": "马克·布洛赫",
+  "preset": "ESMO-B",
+  "got": "ESMO-B",
+  "vec": [
+   -0.25,
+   -0.75,
+   -0.7,
+   -0.4,
+   0.25
+  ],
+  "score": [
+   0,
+   -0.8,
+   -0.05,
+   0,
+   0.9
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 3,
+  "top": "米歇尔·伏维尔",
+  "note": "Q12 was hard: economic transformation versus collective mentalities both fit his method.",
+  "bad": 0
+ },
+ {
+  "name": "杜赞奇",
+  "preset": "ISMP-T",
+  "got": "ISMP-T",
+  "vec": [
+   0.8,
+   -0.45,
+   -0.6,
+   0.65,
+   -0.45
+  ],
+  "score": [
+   1,
+   -1,
+   -0.6,
+   0.2,
+   -0.45
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "奥斯瓦尔德·斯宾格勒",
+  "note": "Q24 and Q46 were hard: his work spans North China villages and transnational Asian frames; chose the transnational options.",
+  "bad": 0
+ },
+ {
+  "name": "利奥波德·冯·兰克",
+  "preset": "EAMO-T",
+  "got": "EAMO-T",
+  "vec": [
+   -0.95,
+   0.55,
+   -0.3,
+   -0.9,
+   -0.7
+  ],
+  "score": [
+   -0.8571428571428571,
+   1,
+   -0.2,
+   -0.85,
+   -1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "杰弗里·埃尔顿",
+  "note": "Q35 was hard between source-only restraint (A) and suspending stance to understand all sides (C); chose C for his impartial understanding of all powers.",
+  "bad": 0
+ },
+ {
+  "name": "佩里·安德森",
+  "preset": "ESMP-T",
+  "got": "ESMP-T",
+  "vec": [
+   -0.35,
+   -0.85,
+   -0.9,
+   0.8,
+   -0.6
+  ],
+  "score": [
+   -0.39285714285714285,
+   -1,
+   -0.7,
+   0.35,
+   -1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "托克维尔",
+  "note": "Q15 hesitated between ruling-class decision-makers (Lineages focuses on states) and conscripted peasants; chose B.",
+  "bad": 0
+ },
+ {
+  "name": "卡尔·马克思",
+  "preset": "ESMP-B",
+  "got": "ESMP-B",
+  "vec": [
+   -0.2,
+   -0.1,
+   -0.7,
+   0.95,
+   0.8
+  ],
+  "score": [
+   -0.17857142857142858,
+   -0.6,
+   -0.8,
+   0.85,
+   0.6
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "埃里克·沃尔夫",
+  "note": "Q54 balances \"men make their own history but not as they please\" between structure (C) and collective struggle (D); chose C.",
+  "bad": 0
+ },
+ {
+  "name": "塔西佗",
+  "preset": "EAmP-T",
+  "got": "EAmP-T",
+  "vec": [
+   -0.5,
+   0.7,
+   0.5,
+   0.75,
+   -0.9
+  ],
+  "score": [
+   -0.21428571428571427,
+   1,
+   0.2,
+   0.05,
+   -0.8
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "修昔底德",
+  "note": "Q10 was hard: ancient history was rhetorical art, yet Tacitus claimed truth sine ira et studio.",
+  "bad": 0
+ },
+ {
+  "name": "托克维尔",
+  "preset": "ESMP-T",
+  "got": "ESMP-T",
+  "vec": [
+   -0.55,
+   -0.7,
+   -0.75,
+   0.55,
+   -0.6
+  ],
+  "score": [
+   -0.07142857142857142,
+   -1,
+   -0.6,
+   0.35,
+   -0.7
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "佩里·安德森",
+  "note": "Q54 was hard: he rejected both fatalist general causes and great-man accident, so A (choices shaped by mores and ideas) was the closest fit.",
+  "bad": 0
+ },
+ {
+  "name": "伊本·赫勒敦",
+  "preset": "ESMO-T",
+  "got": "ESMO-T",
+  "vec": [
+   -0.4,
+   -0.6,
+   -0.9,
+   -0.4,
+   -0.6
+  ],
+  "score": [
+   -0.5,
+   -0.6,
+   -0.6,
+   -0.15,
+   -0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "保罗·肯尼迪",
+  "note": "Q01/Q14 hard: he served rulers yet framed history as critical truth-seeking, so neutral presentation vs serving policy was a judgment call.",
+  "bad": 0
+ },
+ {
+  "name": "黄宗智",
+  "preset": "ESmO-B",
+  "got": "ESmO-B",
+  "vec": [
+   -0.7,
+   -0.8,
+   0.7,
+   -0.5,
+   0.8
+  ],
+  "score": [
+   -0.10714285714285714,
+   -0.8,
+   0.25,
+   -0.1,
+   0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "米歇尔·伏维尔",
+  "note": "Q04 hard: he coined involution as an analytic concept yet warns against imposing Western paradigms, so A over D.",
+  "bad": 0
+ },
+ {
+  "name": "沙希德·阿明",
+  "preset": "IAmP-B",
+  "got": "IAmP-B",
+  "vec": [
+   0.8,
+   0.55,
+   0.9,
+   0.75,
+   0.95
+  ],
+  "score": [
+   0.9642857142857143,
+   0.6,
+   0.7,
+   0.45,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 2,
+  "top": "卡罗琳·斯蒂德曼",
+  "note": "Q25 was hard: he treats oral memory and court records both as evidence but foregrounds how the archive institutionalized one version.",
+  "bad": 0
+ },
+ {
+  "name": "费尔南·布罗代尔",
+  "preset": "ESMO-B",
+  "got": "ESMO-B",
+  "vec": [
+   -0.7,
+   -0.95,
+   -0.95,
+   -0.75,
+   0.4
+  ],
+  "score": [
+   -0.2857142857142857,
+   -1,
+   -0.9,
+   -0.45,
+   0.9
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "费尔南·布罗代尔",
+  "note": "Q51 was hard between the regional Mediterranean frame (A) and the global world-economy frame (D); chose D.",
+  "bad": 0
+ },
+ {
+  "name": "斯皮瓦克",
+  "preset": "ISmP-B",
+  "got": "ISmP-B",
+  "vec": [
+   0.95,
+   -0.7,
+   0.5,
+   0.9,
+   0.8
+  ],
+  "score": [
+   1,
+   -0.8,
+   0.75,
+   0.8,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "斯皮瓦克",
+  "note": "Q11 and Q42 were hard because she distrusts both naive recovery of subaltern voices and nationalist history.",
+  "bad": 0
+ },
+ {
+  "name": "托马斯·卡莱尔",
+  "preset": "IAmP-T",
+  "got": "IAmP-T",
+  "vec": [
+   0.6,
+   0.9,
+   0.4,
+   0.85,
+   -0.95
+  ],
+  "score": [
+   0.6428571428571429,
+   1,
+   0.55,
+   0.85,
+   -0.7
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "托马斯·卡莱尔",
+  "note": "Q45 was hard: his French Revolution stresses hunger and exploding shams, but his general creed is heroic agency.",
+  "bad": 0
+ },
+ {
+  "name": "保罗·肯尼迪",
+  "preset": "ESMO-T",
+  "got": "ESMO-T",
+  "vec": [
+   -0.6,
+   -0.75,
+   -0.9,
+   -0.4,
+   -0.8
+  ],
+  "score": [
+   -0.4642857142857143,
+   -1,
+   -0.8,
+   0,
+   -1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "保罗·肯尼迪",
+  "note": "Q54 was hard: Rise and Fall is strongly structural yet Kennedy leaves room for statesmanship.",
+  "bad": 0
+ },
+ {
+  "name": "斯蒂芬·格林布拉特",
+  "preset": "ISmP-T",
+  "got": "ISmP-T",
+  "vec": [
+   0.85,
+   -0.6,
+   0.7,
+   0.4,
+   -0.7
+  ],
+  "score": [
+   0.6428571428571429,
+   -1,
+   0.85,
+   0.2,
+   -0.35
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "斯蒂芬·格林布拉特",
+  "note": "Q43 was hard: his wish to speak with the dead fits several mottos.",
+  "bad": 0
+ },
+ {
+  "name": "奥托·布伦纳",
+  "preset": "ISMP-T",
+  "got": "ISMP-T",
+  "vec": [
+   0.6,
+   -0.75,
+   -0.3,
+   0.6,
+   -0.7
+  ],
+  "score": [
+   0.39285714285714285,
+   -1,
+   -0.35,
+   0.1,
+   -0.8
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "奥托·布伦纳",
+  "note": "Q02 and Q14 were hard given the tension between his 1930s Volk-oriented engagement and his postwar Begriffsgeschichte restraint.",
+  "bad": 0
+ },
+ {
+  "name": "诺贝特·埃利亚斯",
+  "preset": "ISMO-T",
+  "got": "ISMO-T",
+  "vec": [
+   0.55,
+   -0.8,
+   -0.75,
+   -0.65,
+   -0.7
+  ],
+  "score": [
+   0.5357142857142857,
+   -1,
+   -0.6,
+   -0.45,
+   -0.5
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "诺贝特·埃利亚斯",
+  "note": "Q29 was hard because his figurational account mixes state-formation dynamics with changing habitus.",
+  "bad": 0
+ },
+ {
+  "name": "瓦尔特·弗兰克",
+  "preset": "IAMP-T",
+  "got": "IAMP-T",
+  "vec": [
+   0.3,
+   0.6,
+   -0.6,
+   0.98,
+   -0.6
+  ],
+  "score": [
+   0.25,
+   0.4,
+   -0.1,
+   0.7,
+   -0.75
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "瓦尔特·弗兰克",
+  "note": "Q12 was hard: Frank never wrote on abolition, so I chose the heroic-agent answer that fits his politics centred on great men.",
+  "bad": 0
+ },
+ {
+  "name": "埃里克·沃尔夫",
+  "preset": "ESMP-B",
+  "got": "ESMP-B",
+  "vec": [
+   -0.5,
+   -0.8,
+   -0.9,
+   0.7,
+   0.8
+  ],
+  "score": [
+   -0.10714285714285714,
+   -1,
+   -0.85,
+   0.65,
+   1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "埃里克·沃尔夫",
+  "note": "Q25 was hard: as an anthropologist he valued oral testimony, but his focus on power makes the politics of the archive the stronger pull.",
+  "bad": 0
+ },
+ {
+  "name": "史景迁",
+  "preset": "IAmO-B",
+  "got": "IAmO-B",
+  "vec": [
+   0.7,
+   0.6,
+   0.85,
+   -0.7,
+   0.3
+  ],
+  "score": [
+   0.35714285714285715,
+   0.8,
+   0.9,
+   -0.55,
+   0.2
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "史景迁",
+  "note": "Q10 was hard given his literary craft, but he always held narrative answerable to documented fact.",
+  "bad": 0
+ },
+ {
+  "name": "欧内斯特·拉布鲁斯",
+  "preset": "ESMP-B",
+  "got": "ESMP-B",
+  "vec": [
+   -0.85,
+   -0.9,
+   -0.75,
+   0.3,
+   0.5
+  ],
+  "score": [
+   -0.6428571428571429,
+   -1,
+   -0.35,
+   0.4,
+   0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "欧内斯特·拉布鲁斯",
+  "note": "consolidating Q01 public role vs scholarly restraint was hard",
+  "bad": 0
+ },
+ {
+  "name": "司马光",
+  "preset": "EAMP-T",
+  "got": "EAMP-T",
+  "vec": [
+   -0.75,
+   0.7,
+   -0.8,
+   0.85,
+   -0.85
+  ],
+  "score": [
+   -0.7142857142857143,
+   1,
+   -0.35,
+   0.5,
+   -1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "司马光",
+  "note": "Q01 was hard: he set out divergent sources side by side in the Kaoyi yet wrote openly to instruct rulers morally.",
+  "bad": 0
+ },
+ {
+  "name": "克利福德·格尔茨",
+  "preset": "ISmO-T",
+  "got": "ISmO-T",
+  "vec": [
+   0.85,
+   -0.7,
+   0.7,
+   -0.75,
+   -0.6
+  ],
+  "score": [
+   0.7142857142857143,
+   -1,
+   0.7,
+   -0.4,
+   -0.1
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "克利福德·格尔茨",
+  "note": "Q11 was hard: popular moral literature and ordinary usages both fit his reading of culture as public symbols.",
+  "bad": 0
+ },
+ {
+  "name": "皮埃尔·古贝尔",
+  "preset": "ESmO-B",
+  "got": "ESmO-B",
+  "vec": [
+   -0.85,
+   -0.85,
+   0.35,
+   -0.5,
+   0.8
+  ],
+  "score": [
+   -0.5,
+   -1,
+   0.3,
+   -0.5,
+   0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "皮埃尔·古贝尔",
+  "note": "Q40 was hard: as a regional historian he might dislike either sweeping syntheses or trivial antiquarianism.",
+  "bad": 0
+ },
+ {
+  "name": "米歇尔·伏维尔",
+  "preset": "ESmP-B",
+  "got": "ESmP-B",
+  "vec": [
+   -0.3,
+   -0.7,
+   0.3,
+   0.5,
+   0.7
+  ],
+  "score": [
+   -0.10714285714285714,
+   -1,
+   0.1,
+   0.45,
+   0.95
+  ],
+  "match": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "rank": 1,
+  "top": "米歇尔·伏维尔",
+  "note": "Q45 was hard: as a Marxist he could pick A, but his work on mentalites points to C.",
+  "bad": 0
+ }
+]

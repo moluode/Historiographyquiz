@@ -1382,9 +1382,9 @@
       "hash": "859ff8fd185b",
       "kind": "wording",
       "status": "disputed",
-      "round": 6,
-      "checked": "2026-11-29",
-      "source": "第 06 轮三位评分者盲评",
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
       "comment": "吸引力差 1.00，处于阈值"
     },
     "q:scale:22": {
@@ -1418,10 +1418,10 @@
       "hash": "826025c00581",
       "kind": "wording",
       "status": "ok",
-      "round": 2,
-      "checked": "2026-11-29",
-      "source": "第 02 轮三位评分者盲评",
-      "comment": "吸引力差 0.83"
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
+      "comment": "吸引力差 0.67"
     },
     "q:scale:26": {
       "hash": "545c1a0bfe63",
@@ -1436,9 +1436,9 @@
       "hash": "3da57e449e1c",
       "kind": "wording",
       "status": "disputed",
-      "round": 6,
-      "checked": "2026-11-29",
-      "source": "第 06 轮三位评分者盲评",
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
       "comment": "吸引力差 1.00，处于阈值"
     },
     "q:scale:28": {
@@ -1525,11 +1525,11 @@
     "q:stance:37": {
       "hash": "8984d76eae1b",
       "kind": "wording",
-      "status": "disputed",
-      "round": 6,
+      "status": "ok",
+      "round": 8,
       "checked": "2026-11-29",
-      "source": "第 06 轮三位评分者盲评",
-      "comment": "吸引力差 1.00，处于阈值"
+      "source": "第 08 轮三位评分者盲评",
+      "comment": "吸引力差 0.67"
     },
     "q:stance:38": {
       "hash": "0297744bed6f",
@@ -1544,10 +1544,10 @@
       "hash": "b41455846ea3",
       "kind": "wording",
       "status": "ok",
-      "round": 2,
-      "checked": "2026-11-29",
-      "source": "第 02 轮三位评分者盲评",
-      "comment": "吸引力差 -0.50"
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
+      "comment": "吸引力差 -0.33"
     },
     "q:view:40": {
       "hash": "4881611bf92e",
@@ -1597,11 +1597,11 @@
     "q:view:45": {
       "hash": "014101c9110c",
       "kind": "wording",
-      "status": "fixed",
-      "round": 5,
-      "checked": "2026-11-29",
-      "source": "第 05 轮三位评分者盲评",
-      "comment": "改为子标签式；吸引力差 0.83"
+      "status": "wontfix",
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
+      "comment": "吸引力差 1.00，处于阈值"
     },
     "q:view:46": {
       "hash": "cc5f6f73ca13",
@@ -3609,6 +3609,78 @@
       "checked": "2026-11-29",
       "source": "",
       "comment": "题词为类型概括；含引语者已核：无征不信（《中庸》）、永远的财富（修昔底德 I.22）、鉴前世之兴衰（司马光《进资治通鉴表》）、一切真历史都是当代史（克罗齐）、人们自己创造自己的历史（马克思《路易·波拿巴的雾月十八日》）"
+    },
+    "q:epist:50": {
+      "hash": "27c831a3bd17",
+      "kind": "wording",
+      "status": "ok",
+      "round": 8,
+      "checked": "2026-11-29",
+      "source": "第 08 轮三位评分者盲评",
+      "comment": "认识论新增子标签式题（考订 / 计量 / 理解 / 建构）；吸引力差 -0.33"
+    },
+    "q:epist:51": {
+      "hash": "95bdfa0b18eb",
+      "kind": "wording",
+      "status": "ok",
+      "round": 8,
+      "checked": "2026-11-29",
+      "source": "第 08 轮三位评分者盲评",
+      "comment": "认识论新增子标签式题（考订 / 计量 / 理解 / 建构）；吸引力差 0.00"
+    },
+    "q:epist:52": {
+      "hash": "88dd34f2c88f",
+      "kind": "wording",
+      "status": "ok",
+      "round": 8,
+      "checked": "2026-11-29",
+      "source": "第 08 轮三位评分者盲评",
+      "comment": "认识论新增子标签式题（考订 / 计量 / 理解 / 建构）；吸引力差 0.17"
+    },
+    "q:epist:53": {
+      "hash": "81c6e5962dc2",
+      "kind": "wording",
+      "status": "ok",
+      "round": 8,
+      "checked": "2026-11-29",
+      "source": "第 08 轮三位评分者盲评",
+      "comment": "认识论新增子标签式题（考订 / 计量 / 理解 / 建构）；吸引力差 0.00"
+    },
+    "q:scale:54": {
+      "hash": "3dfa47a2a14d",
+      "kind": "wording",
+      "status": "ok",
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
+      "comment": "尺度观新增子标签式题（比较 / 总体 / 个人 / 地方与事件）；吸引力差 0.00"
+    },
+    "q:scale:55": {
+      "hash": "889434a4d070",
+      "kind": "wording",
+      "status": "ok",
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
+      "comment": "尺度观新增子标签式题（比较 / 总体 / 个人 / 地方与事件）；吸引力差 -0.83"
+    },
+    "q:scale:56": {
+      "hash": "cac6f39ed5e4",
+      "kind": "wording",
+      "status": "ok",
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
+      "comment": "尺度观新增子标签式题（比较 / 总体 / 个人 / 地方与事件）；吸引力差 0.17"
+    },
+    "q:scale:57": {
+      "hash": "f1973ed55a24",
+      "kind": "wording",
+      "status": "ok",
+      "round": 9,
+      "checked": "2026-11-30",
+      "source": "第 09 轮三位评分者盲评",
+      "comment": "尺度观新增子标签式题（比较 / 总体 / 个人 / 地方与事件）；吸引力差 0.00"
     }
   }
 }

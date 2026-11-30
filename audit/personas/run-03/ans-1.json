@@ -1,0 +1,22 @@
+{
+  "Prasenjit Duara": { "Q01": "C", "Q02": "D", "Q03": "C", "Q04": "B" },
+  "Leopold von Ranke": { "Q01": "B", "Q02": "C", "Q03": "A", "Q04": "D" },
+  "Fernand Braudel": { "Q01": "B", "Q02": "A", "Q03": "C", "Q04": "B" },
+  "Thomas Babington Macaulay": { "Q01": "B", "Q02": "C", "Q03": "A", "Q04": "D" },
+  "Anton de Kom": { "Q01": "B", "Q02": "B", "Q03": "D", "Q04": "D" },
+  "Ch'ü T'ung-tsu (Qu Tongzu)": { "Q01": "B", "Q02": "A", "Q03": "A", "Q04": "A" },
+  "Richard Pipes": { "Q01": "D", "Q02": "C", "Q03": "A", "Q04": "D" },
+  "Gayatri Chakravorty Spivak": { "Q01": "A", "Q02": "B", "Q03": "D", "Q04": "C" },
+  "Aníbal Quijano": { "Q01": "C", "Q02": "A", "Q03": "C", "Q04": "B" },
+  "Sima Qian": { "Q01": "A", "Q02": "B", "Q03": "D", "Q04": "C" },
+  "Joseph de Maistre": { "Q01": "B", "Q02": "C", "Q03": "A", "Q04": "A" },
+  "Philippe Ariès": { "Q01": "B", "Q02": "A", "Q03": "A", "Q04": "A" },
+  "Niall Ferguson": { "Q01": "C", "Q02": "D", "Q03": "C", "Q04": "B" },
+  "Emmanuel Le Roy Ladurie": { "Q01": "D", "Q02": "B", "Q03": "B", "Q04": "D" },
+  "Roger Chartier": { "Q01": "B", "Q02": "A", "Q03": "A", "Q04": "A" },
+  "Edward Gibbon": { "Q01": "B", "Q02": "A", "Q03": "A", "Q04": "B" },
+  "Michel Foucault": { "Q01": "D", "Q02": "A", "Q03": "A", "Q04": "A" },
+  "Thomas Carlyle": { "Q01": "A", "Q02": "C", "Q03": "D", "Q04": "C" },
+  "Oswald Spengler": { "Q01": "B", "Q02": "D", "Q03": "C", "Q04": "B" },
+  "Hippolyte Taine": { "Q01": "B", "Q02": "A", "Q03": "A", "Q04": "A" }
+}

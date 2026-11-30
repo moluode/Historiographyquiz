@@ -1,0 +1,56 @@
+[
+ {
+  "id": "q:scale:21",
+  "status": "ok",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "吸引力差 0.00"
+ },
+ {
+  "id": "q:scale:27",
+  "status": "ok",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "吸引力差 0.17"
+ },
+ {
+  "id": "q:stance:37",
+  "status": "ok",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "吸引力差 0.67"
+ },
+ {
+  "id": "q:epist:50",
+  "status": "ok",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "认识论新增子标签式题（考订 / 计量 / 理解 / 建构）；吸引力差 -0.33"
+ },
+ {
+  "id": "q:epist:51",
+  "status": "ok",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "认识论新增子标签式题（考订 / 计量 / 理解 / 建构）；吸引力差 0.00"
+ },
+ {
+  "id": "q:epist:52",
+  "status": "ok",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "认识论新增子标签式题（考订 / 计量 / 理解 / 建构）；吸引力差 0.17"
+ },
+ {
+  "id": "q:epist:53",
+  "status": "ok",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "认识论新增子标签式题（考订 / 计量 / 理解 / 建构）；吸引力差 0.00"
+ },
+ {
+  "id": "q:scale:25",
+  "status": "disputed",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "吸引力差 1.00，处于阈值"
+ },
+ {
+  "id": "q:stance:39",
+  "status": "disputed",
+  "source": "第 08 轮三位评分者盲评",
+  "comment": "吸引力差 -1.00，处于阈值"
+ }
+]

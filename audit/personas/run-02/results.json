@@ -1,0 +1,1140 @@
+{
+  "seed": 20261129,
+  "bankHash": "52b671125695084c21aee73f09ace36e63541890ae8a2fd16ded404909515e4e",
+  "pageHash": "66004feedeea21ec6a8957a0d78a27e0022e9564873309f2888e3f15dc6525b7",
+  "summary": {
+    "ballots": 20,
+    "questionsPerBallot": 54,
+    "exactMatches": 6,
+    "matchedLetters": 81,
+    "top1": 4,
+    "sharedTop1": 4,
+    "top5": 8,
+    "top10": 16,
+    "medianRank": 6.5,
+    "axes": [
+      {
+        "axis": "epist",
+        "matched": 16,
+        "middle": 0,
+        "presetPositive": 10,
+        "measuredPositive": 10,
+        "meanAbsoluteDifference": 0.32678571428571423
+      },
+      {
+        "axis": "driver",
+        "matched": 15,
+        "middle": 4,
+        "presetPositive": 12,
+        "measuredPositive": 9,
+        "meanAbsoluteDifference": 0.45
+      },
+      {
+        "axis": "scale",
+        "matched": 14,
+        "middle": 0,
+        "presetPositive": 10,
+        "measuredPositive": 10,
+        "meanAbsoluteDifference": 0.40249999999999997
+      },
+      {
+        "axis": "stance",
+        "matched": 17,
+        "middle": 1,
+        "presetPositive": 12,
+        "measuredPositive": 11,
+        "meanAbsoluteDifference": 0.4
+      },
+      {
+        "axis": "view",
+        "matched": 19,
+        "middle": 0,
+        "presetPositive": 8,
+        "measuredPositive": 9,
+        "meanAbsoluteDifference": 0.2374999999999999
+      }
+    ]
+  },
+  "results": [
+    {
+      "name": "钱大昕",
+      "preset": "EAmO-T",
+      "measured": "ESMO-T",
+      "presetValues": [
+        -0.95,
+        0.3,
+        0.9,
+        -0.8,
+        -0.4
+      ],
+      "values": [
+        -0.7857142857142857,
+        0,
+        -0.25,
+        -0.65,
+        -0.95
+      ],
+      "matched": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.3283409938409516,
+      "selfRank": 8,
+      "selfScore": 67,
+      "tiedRanks": [
+        8,
+        9
+      ],
+      "top": [
+        {
+          "name": "利奥波德·冯·兰克",
+          "score": 83
+        },
+        {
+          "name": "杰弗里·埃尔顿",
+          "score": 83
+        },
+        {
+          "name": "陈寅恪",
+          "score": 79
+        }
+      ]
+    },
+    {
+      "name": "劳雷尔·撒切尔·乌尔里克",
+      "preset": "EAmO-B",
+      "measured": "IAmP-B",
+      "presetValues": [
+        -0.85,
+        0.55,
+        0.95,
+        -0.55,
+        0.85
+      ],
+      "values": [
+        0.25,
+        0.2,
+        0.9,
+        0.3,
+        0.95
+      ],
+      "matched": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.4378803844548407,
+      "selfRank": 15,
+      "selfScore": 64,
+      "tiedRanks": [
+        15,
+        15
+      ],
+      "top": [
+        {
+          "name": "卡罗琳·斯蒂德曼",
+          "score": 80
+        },
+        {
+          "name": "沙希德·阿明",
+          "score": 80
+        },
+        {
+          "name": "詹姆斯·C·斯科特",
+          "score": 79
+        }
+      ]
+    },
+    {
+      "name": "修昔底德",
+      "preset": "EAmP-T",
+      "measured": "EAMO-T",
+      "presetValues": [
+        -0.65,
+        0.65,
+        0.45,
+        0.65,
+        -0.85
+      ],
+      "values": [
+        -0.7142857142857143,
+        0.2,
+        -0.3,
+        -0.35,
+        -0.8
+      ],
+      "matched": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.3310269167305462,
+      "selfRank": 11,
+      "selfScore": 67,
+      "tiedRanks": [
+        11,
+        13
+      ],
+      "top": [
+        {
+          "name": "杰弗里·埃尔顿",
+          "score": 84
+        },
+        {
+          "name": "利奥波德·冯·兰克",
+          "score": 82
+        },
+        {
+          "name": "陈寅恪",
+          "score": 79
+        }
+      ]
+    },
+    {
+      "name": "费尔南·布罗代尔",
+      "preset": "ESMO-B",
+      "measured": "ESMO-B",
+      "presetValues": [
+        -0.7,
+        -0.95,
+        -0.95,
+        -0.75,
+        0.4
+      ],
+      "values": [
+        -0.32142857142857145,
+        -1,
+        -0.8,
+        -0.05,
+        0.7
+      ],
+      "matched": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 0.8650527882913343,
+      "selfRank": 6,
+      "selfScore": 78,
+      "tiedRanks": [
+        6,
+        7
+      ],
+      "top": [
+        {
+          "name": "马克·布洛赫",
+          "score": 84
+        },
+        {
+          "name": "欧内斯特·拉布鲁斯",
+          "score": 83
+        },
+        {
+          "name": "查尔斯·蒂利",
+          "score": 80
+        }
+      ]
+    },
+    {
+      "name": "米歇尔·福柯",
+      "preset": "ISmP-T",
+      "measured": "ISmP-B",
+      "presetValues": [
+        0.9,
+        -0.85,
+        0.6,
+        0.9,
+        -0.4
+      ],
+      "values": [
+        0.9642857142857143,
+        -0.6,
+        0.6,
+        0.45,
+        0.7
+      ],
+      "matched": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.2161959764204224,
+      "selfRank": 5,
+      "selfScore": 70,
+      "tiedRanks": [
+        5,
+        6
+      ],
+      "top": [
+        {
+          "name": "米歇尔-罗尔夫·特鲁约",
+          "score": 88
+        },
+        {
+          "name": "斯皮瓦克",
+          "score": 88
+        },
+        {
+          "name": "萨迪亚·哈特曼",
+          "score": 82
+        }
+      ]
+    },
+    {
+      "name": "托克维尔",
+      "preset": "ESMP-T",
+      "measured": "ISMP-T",
+      "presetValues": [
+        -0.55,
+        -0.7,
+        -0.75,
+        0.55,
+        -0.6
+      ],
+      "values": [
+        0.03571428571428571,
+        0,
+        -0.4,
+        0.3,
+        -0.75
+      ],
+      "matched": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.0200790285511196,
+      "selfRank": 10,
+      "selfScore": 74,
+      "tiedRanks": [
+        9,
+        12
+      ],
+      "top": [
+        {
+          "name": "钱穆",
+          "score": 77
+        },
+        {
+          "name": "顾颉刚",
+          "score": 76
+        },
+        {
+          "name": "贝奈戴托·克罗齐",
+          "score": 76
+        }
+      ]
+    },
+    {
+      "name": "古哈",
+      "preset": "IAMP-B",
+      "measured": "IAmP-B",
+      "presetValues": [
+        0.7,
+        0.75,
+        -0.3,
+        0.9,
+        0.95
+      ],
+      "values": [
+        0.8928571428571429,
+        1,
+        0.6,
+        0.5,
+        1
+      ],
+      "matched": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.0354679510013916,
+      "selfRank": 3,
+      "selfScore": 74,
+      "tiedRanks": [
+        3,
+        3
+      ],
+      "top": [
+        {
+          "name": "沙希德·阿明",
+          "score": 85
+        },
+        {
+          "name": "卡罗琳·斯蒂德曼",
+          "score": 84
+        },
+        {
+          "name": "古哈",
+          "score": 74
+        }
+      ]
+    },
+    {
+      "name": "陈寅恪",
+      "preset": "EAmO-T",
+      "measured": "ESmO-T",
+      "presetValues": [
+        -0.75,
+        0.3,
+        0.5,
+        -0.5,
+        -0.7
+      ],
+      "values": [
+        -0.6071428571428571,
+        0,
+        0.35,
+        -0.5,
+        -0.9
+      ],
+      "matched": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "distance": 0.4158222736522253,
+      "selfRank": 1,
+      "selfScore": 90,
+      "tiedRanks": [
+        1,
+        1
+      ],
+      "top": [
+        {
+          "name": "陈寅恪",
+          "score": 90
+        },
+        {
+          "name": "瞿同祖",
+          "score": 81
+        },
+        {
+          "name": "钱大昕",
+          "score": 77
+        }
+      ]
+    },
+    {
+      "name": "司马光",
+      "preset": "EAMP-T",
+      "measured": "EAMP-T",
+      "presetValues": [
+        -0.75,
+        0.7,
+        -0.8,
+        0.85,
+        -0.85
+      ],
+      "values": [
+        -0.6785714285714286,
+        0.8,
+        -0.25,
+        0.65,
+        -1
+      ],
+      "matched": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 0.616524160772574,
+      "selfRank": 1,
+      "selfScore": 85,
+      "tiedRanks": [
+        1,
+        2
+      ],
+      "top": [
+        {
+          "name": "司马光",
+          "score": 85
+        },
+        {
+          "name": "格特鲁德·希梅尔法布",
+          "score": 85
+        },
+        {
+          "name": "理查德·派普斯",
+          "score": 84
+        }
+      ]
+    },
+    {
+      "name": "伊本·赫勒敦",
+      "preset": "ESMO-T",
+      "measured": "ESMO-T",
+      "presetValues": [
+        -0.4,
+        -0.6,
+        -0.9,
+        -0.4,
+        -0.6
+      ],
+      "values": [
+        -0.39285714285714285,
+        -0.2,
+        -0.55,
+        -0.25,
+        -0.05
+      ],
+      "matched": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 0.7794555923259279,
+      "selfRank": 2,
+      "selfScore": 81,
+      "tiedRanks": [
+        2,
+        2
+      ],
+      "top": [
+        {
+          "name": "马克·布洛赫",
+          "score": 83
+        },
+        {
+          "name": "伊本·赫勒敦",
+          "score": 81
+        },
+        {
+          "name": "查尔斯·蒂利",
+          "score": 80
+        }
+      ]
+    },
+    {
+      "name": "欧内斯特·拉布鲁斯",
+      "preset": "ESMP-B",
+      "measured": "ESMP-B",
+      "presetValues": [
+        -0.85,
+        -0.9,
+        -0.75,
+        0.3,
+        0.5
+      ],
+      "values": [
+        -0.5357142857142857,
+        -1,
+        -0.3,
+        0.15,
+        0.95
+      ],
+      "matched": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 0.7323083436668474,
+      "selfRank": 1,
+      "selfScore": 82,
+      "tiedRanks": [
+        1,
+        1
+      ],
+      "top": [
+        {
+          "name": "欧内斯特·拉布鲁斯",
+          "score": 82
+        },
+        {
+          "name": "埃里克·沃尔夫",
+          "score": 79
+        },
+        {
+          "name": "米歇尔·伏维尔",
+          "score": 79
+        }
+      ]
+    },
+    {
+      "name": "昆廷·斯金纳",
+      "preset": "IAmO-T",
+      "measured": "ISmO-T",
+      "presetValues": [
+        0.8,
+        0.55,
+        0.8,
+        -0.85,
+        -0.8
+      ],
+      "values": [
+        0.5714285714285714,
+        -0.8,
+        0.65,
+        -0.25,
+        -0.7
+      ],
+      "matched": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.5057373270126448,
+      "selfRank": 18,
+      "selfScore": 62,
+      "tiedRanks": [
+        18,
+        18
+      ],
+      "top": [
+        {
+          "name": "克利福德·格尔茨",
+          "score": 85
+        },
+        {
+          "name": "斯蒂芬·格林布拉特",
+          "score": 82
+        },
+        {
+          "name": "安·劳拉·斯托勒",
+          "score": 75
+        }
+      ]
+    },
+    {
+      "name": "W.E.B. 杜波依斯",
+      "preset": "IAMP-B",
+      "measured": "IAMP-B",
+      "presetValues": [
+        0.6,
+        0.1,
+        -0.6,
+        0.95,
+        0.9
+      ],
+      "values": [
+        0.2857142857142857,
+        0.8,
+        -0.25,
+        0.85,
+        0.95
+      ],
+      "matched": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 0.8507499692648138,
+      "selfRank": 6,
+      "selfScore": 79,
+      "tiedRanks": [
+        5,
+        6
+      ],
+      "top": [
+        {
+          "name": "安东·德·科姆",
+          "score": 89
+        },
+        {
+          "name": "古哈",
+          "score": 89
+        },
+        {
+          "name": "E.P. 汤普森",
+          "score": 88
+        }
+      ]
+    },
+    {
+      "name": "托马斯·卡莱尔",
+      "preset": "IAmP-T",
+      "measured": "IAmP-T",
+      "presetValues": [
+        0.6,
+        0.9,
+        0.4,
+        0.85,
+        -0.95
+      ],
+      "values": [
+        0.5714285714285714,
+        0.8,
+        0.45,
+        0.65,
+        -0.95
+      ],
+      "matched": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 0.23090328393206586,
+      "selfRank": 1,
+      "selfScore": 94,
+      "tiedRanks": [
+        1,
+        1
+      ],
+      "top": [
+        {
+          "name": "托马斯·卡莱尔",
+          "score": 94
+        },
+        {
+          "name": "塔西佗",
+          "score": 73
+        },
+        {
+          "name": "海登·怀特",
+          "score": 72
+        }
+      ]
+    },
+    {
+      "name": "顾颉刚",
+      "preset": "ISMO-T",
+      "measured": "ESmO-T",
+      "presetValues": [
+        0.3,
+        -0.55,
+        -0.75,
+        -0.3,
+        -0.5
+      ],
+      "values": [
+        -0.2857142857142857,
+        -0.6,
+        0.1,
+        0,
+        -0.25
+      ],
+      "matched": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "distance": 1.1047901268973197,
+      "selfRank": 7,
+      "selfScore": 72,
+      "tiedRanks": [
+        6,
+        9
+      ],
+      "top": [
+        {
+          "name": "瞿同祖",
+          "score": 75
+        },
+        {
+          "name": "维尔纳·孔策",
+          "score": 74
+        },
+        {
+          "name": "马克·布洛赫",
+          "score": 74
+        }
+      ]
+    },
+    {
+      "name": "卡洛·金茨堡",
+      "preset": "IAmO-B",
+      "measured": "ISmO-B",
+      "presetValues": [
+        0.75,
+        0.6,
+        0.95,
+        -0.45,
+        0.9
+      ],
+      "values": [
+        0.25,
+        -0.6,
+        0.95,
+        -0.3,
+        1
+      ],
+      "matched": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.3124404748406688,
+      "selfRank": 7,
+      "selfScore": 67,
+      "tiedRanks": [
+        7,
+        8
+      ],
+      "top": [
+        {
+          "name": "勒华拉杜里",
+          "score": 85
+        },
+        {
+          "name": "费孝通",
+          "score": 76
+        },
+        {
+          "name": "黄宗智",
+          "score": 74
+        }
+      ]
+    },
+    {
+      "name": "E.P. 汤普森",
+      "preset": "IAMP-B",
+      "measured": "IAmP-B",
+      "presetValues": [
+        0.65,
+        0.55,
+        -0.45,
+        0.9,
+        0.95
+      ],
+      "values": [
+        0.32142857142857145,
+        1,
+        0.45,
+        0.35,
+        0.95
+      ],
+      "matched": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.1928785284652705,
+      "selfRank": 7,
+      "selfScore": 70,
+      "tiedRanks": [
+        7,
+        7
+      ],
+      "top": [
+        {
+          "name": "沙希德·阿明",
+          "score": 78
+        },
+        {
+          "name": "C.L.R. 詹姆斯",
+          "score": 77
+        },
+        {
+          "name": "卡罗琳·斯蒂德曼",
+          "score": 77
+        }
+      ]
+    },
+    {
+      "name": "钱穆",
+      "preset": "ISMP-T",
+      "measured": "ESMP-T",
+      "presetValues": [
+        0.55,
+        -0.3,
+        -0.85,
+        0.8,
+        -0.6
+      ],
+      "values": [
+        -0.6428571428571429,
+        0,
+        -0.6,
+        0.45,
+        -0.9
+      ],
+      "matched": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.3371268314057971,
+      "selfRank": 22,
+      "selfScore": 67,
+      "tiedRanks": [
+        21,
+        22
+      ],
+      "top": [
+        {
+          "name": "U.B. 菲利普斯",
+          "score": 84
+        },
+        {
+          "name": "爱德华·吉本",
+          "score": 82
+        },
+        {
+          "name": "格特鲁德·希梅尔法布",
+          "score": 81
+        }
+      ]
+    },
+    {
+      "name": "威廉·邓宁",
+      "preset": "EAmP-T",
+      "measured": "EAMO-T",
+      "presetValues": [
+        -0.6,
+        0.5,
+        0.3,
+        0.75,
+        -0.75
+      ],
+      "values": [
+        -0.8214285714285714,
+        1,
+        -0.3,
+        -0.45,
+        -1
+      ],
+      "matched": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.4702144783142688,
+      "selfRank": 9,
+      "selfScore": 63,
+      "tiedRanks": [
+        8,
+        9
+      ],
+      "top": [
+        {
+          "name": "杰弗里·埃尔顿",
+          "score": 86
+        },
+        {
+          "name": "利奥波德·冯·兰克",
+          "score": 82
+        },
+        {
+          "name": "陈寅恪",
+          "score": 72
+        }
+      ]
+    },
+    {
+      "name": "萨迪亚·哈特曼",
+      "preset": "ISmP-B",
+      "measured": "IAmP-B",
+      "presetValues": [
+        0.95,
+        -0.3,
+        0.9,
+        0.95,
+        0.95
+      ],
+      "values": [
+        1,
+        0.8,
+        0.95,
+        0.7,
+        1
+      ],
+      "matched": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "middle": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "distance": 1.1313708498984762,
+      "selfRank": 3,
+      "selfScore": 72,
+      "tiedRanks": [
+        3,
+        3
+      ],
+      "top": [
+        {
+          "name": "沙希德·阿明",
+          "score": 92
+        },
+        {
+          "name": "卡罗琳·斯蒂德曼",
+          "score": 91
+        },
+        {
+          "name": "萨迪亚·哈特曼",
+          "score": 72
+        }
+      ]
+    }
+  ]
+}
