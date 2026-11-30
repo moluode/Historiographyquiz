@@ -69,7 +69,7 @@ for (const c of codes) if (!cellCount[c]) add('error', 'coverage', `${c} 没有�
 // ---------- D. 题库 ----------
 for (const ax of AXES) {
   const qs = BANK.filter(q => q.axis === ax);
-  if (qs.length !== 10) add('error', 'bank', `${ax} 维有 ${qs.length} 题，应为 10`);
+  if (qs.length < 10) add('error', 'bank', `${ax} 维只有 ${qs.length} 题，至少应为 10`);
   for (const q of qs) {
     const w = at(q.q);
     if (q.opts.length !== 4) { add('error', 'bank', `选项不是 4 个：${q.q}`, w); continue; }

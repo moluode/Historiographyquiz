@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="五维史学坐标测试：从 50 题题库中作答，定位你的 32 型史学范式、100 位历史思想者的研究取向接近度与深度解读。" />
+  <meta name="description" content="五维史学坐标测试：从 58 题题库中作答，定位你的 32 型史学范式、100 位历史思想者的研究取向接近度与深度解读。" />
   <meta property="og:title" content="史学范式三十二型测试 · Historiography 32" />
   <meta property="og:description" content="认识论 E/I · 动力观 S/A · 尺度 M/m · 立场 O/P · 视角 T/B：五维定位你的史学范式、研究取向最接近的历史思想者与深度解析。" />
   <title>史学范式三十二型测试 · Historiography 32</title>
@@ -218,7 +218,7 @@
       stance: { name: '史家立场', pill: '史家立场 · O/P', neg: '超然 O', pos: '介入 P', nl: 'O', pl: 'P' },
       view:   { name: '视角', pill: '视角 · T/B', neg: '自上而下 T', pos: '自下而上 B', nl: 'T', pl: 'B' }
     };
-    const SUB_LABEL = { mat: '物质结构', cul: '文化结构', ind: '个人能动', col: '集体能动', ruler: '政治精英', elite: '知识与文化精英', ord: '普通人', marg: '边缘与沉默者' };
+    const SUB_LABEL = { mat: '物质结构', cul: '文化结构', ind: '个人能动', col: '集体能动', ruler: '政治精英', elite: '知识与文化精英', ord: '普通人', marg: '边缘与沉默者', phil: '考订', quant: '计量', herm: '理解', cons: '建构', comp: '比较', total: '总体', pers: '个人', local: '地方与事件' };
 
     const GROUPS = {
       EA: '一、实证 × 能动（E-A）',
@@ -697,8 +697,8 @@
     ];
 
     // ---------------------------------------------------------------
-    // 题库：每维 10 题，共 50 题
-    // 标准版每维随机抽 7 题（35 题），完整版作答全部 50 题
+    // 题库：每维至少 10 题，共 58 题（认识论、尺度观各 14 题）
+    // 标准版每维随机抽 7 题（35 题），完整版作答全部 58 题
     // 动力观采用 2×2：mat 物质结构 / cul 文化结构（计 -2），ind 个人能动 / col 集体能动（计 +2）
     // ---------------------------------------------------------------
     const BANK = [
@@ -1010,12 +1010,66 @@
         { v: -1, t: '正统教义与经典怎样形成、塑造信众' },
         { v: 1, t: '普通信众的日常信仰实践' },
         { v: 2, t: '被视为异端或“迷信”而遭压制的民间信仰' }
+      ]},
+
+      // ===== 认识论补充题（子标签式：考订 / 计量 / 理解 / 建构）=====
+      // 追加在题库末尾，避免改变已有题目的编号
+      { axis: 'epist', stage: 3, kind: 'practice', field: 'soc', q: '研究十八世纪一座港口城市的兴衰，时间只够先系统整理一类材料，你会选？', opts: [
+        { v: -2, sub: 'phil', t: '市政与海关的原始档案，逐件核对来源与可靠性' },
+        { v: -2, sub: 'quant', t: '历年船只进出港与关税记录，先建立一条长序列' },
+        { v: 2, sub: 'herm', t: '商人家族的书信，读懂他们怎样理解生意与风险' },
+        { v: 2, sub: 'cons', t: '历代游记与地方志，看“繁荣”与“衰落”怎样被讲述' }
+      ]},
+      { axis: 'epist', stage: 4, kind: 'practice', field: 'soc', q: '一册十七世纪的教区登记簿摆在你面前，你最先做什么？', opts: [
+        { v: -2, sub: 'phil', t: '核对抄本与原件，查清哪些条目是后来补写或誊错的' },
+        { v: -2, sub: 'quant', t: '把洗礼、婚姻与丧葬整理成序列，重建人口的变动' },
+        { v: 2, sub: 'herm', t: '读登记者在页边的批注，看当时人怎样理解生与死' },
+        { v: 2, sub: 'cons', t: '追问哪些人没有被登记，登记的分类反映了怎样的秩序' }
+      ]},
+      { axis: 'epist', stage: 7, kind: 'practice', field: 'geo', q: '写一部十九世纪全球棉花贸易的历史，你认为最有说服力的论证方式是？', opts: [
+        { v: -2, sub: 'phil', t: '以几处关键档案的细致考证，撑起每一个论断' },
+        { v: -2, sub: 'quant', t: '以产量、价格与贸易量的长序列和统计关系为骨架' },
+        { v: 2, sub: 'herm', t: '以种植者、商人与工人留下的文字，重建他们的经验' },
+        { v: 2, sub: 'cons', t: '揭示“世界市场”“原料产地”这些说法怎样塑造了这段历史的写法' }
+      ]},
+      { axis: 'epist', stage: 'taste', kind: 'taste', field: 'gen', q: '有四场史学工作坊同时开课，你最想报名哪一场？', opts: [
+        { v: -2, sub: 'phil', t: '古文书与版本鉴定的实操训练' },
+        { v: -2, sub: 'quant', t: '历史人口与价格数据库的建模入门' },
+        { v: 2, sub: 'herm', t: '细读一组家书，重建写信人的意义世界' },
+        { v: 2, sub: 'cons', t: '分析一批档案的编目怎样塑造了它保存的过去' }
+      ]},
+
+      // ===== 尺度观补充题（子标签式：比较 / 总体 / 个人 / 地方与事件）=====
+      // “总体”包括文化与观念的总体，“地方与事件”包括作为整体对象的一场事件
+      { axis: 'scale', stage: 1, kind: 'practice', field: 'cul', idea: true, q: '你想研究“荣誉”这个观念的历史，最想写成哪一种书？', opts: [
+        { v: -2, sub: 'comp', t: '比较地中海、日本与西非几种荣誉文化的异同' },
+        { v: -2, sub: 'total', t: '写出一个时代的整体心态，看荣誉观怎样贯穿政治、宗教与日常' },
+        { v: 2, sub: 'pers', t: '跟随一位死于决斗的贵族，细读他的书信与日记' },
+        { v: 2, sub: 'local', t: '细读一场轰动一时的决斗及其审判，看荣誉怎样运作' }
+      ]},
+      { axis: 'scale', stage: 2, kind: 'practice', field: 'pol', q: '你要写一部关于法国大革命的书，会把研究对象界定为？', opts: [
+        { v: -2, sub: 'comp', t: '把它与英国革命、美国革命并列，比较几场革命的共同机制' },
+        { v: -2, sub: 'total', t: '把它放进“双元革命”时代的整体转型，看它在一个时代里的位置' },
+        { v: 2, sub: 'pers', t: '一位普通巴黎市民从 1789 到 1794 年的经历' },
+        { v: 2, sub: 'local', t: '这场革命本身：一个有起止的事件，从头到尾细读' }
+      ]},
+      { axis: 'scale', stage: 7, kind: 'practice', field: 'cul', q: '写一本讲印刷术带来哪些变化的书，你会怎样组织全书？', opts: [
+        { v: -2, sub: 'comp', t: '比较东亚雕版与欧洲活字两条传统，看它们怎样不同地改变社会' },
+        { v: -2, sub: 'total', t: '写一部印刷时代的总体文化史，看书籍怎样重塑几百年的知识与信仰' },
+        { v: 2, sub: 'pers', t: '跟随一位刻工或出版商的一生，看一本书怎样被造出来' },
+        { v: 2, sub: 'local', t: '细读一座出版重镇（如建阳或威尼斯）几十年的书坊与读者' }
+      ]},
+      { axis: 'scale', stage: 'taste', kind: 'taste', field: 'gen', q: '如果只能带一本历史书去荒岛，你会选？', opts: [
+        { v: -2, sub: 'comp', t: '一部比较几大文明兴衰的世界史' },
+        { v: -2, sub: 'total', t: '一部描绘某个时代整体精神面貌的文化史' },
+        { v: 2, sub: 'pers', t: '一部以一位普通人为主角的传记' },
+        { v: 2, sub: 'local', t: '一部细读一场战役或一次起义始末的书' }
       ]}
     ];
 
     const MODES = {
       standard: { label: '标准版', perAxis: 7 },
-      full: { label: '完整版', perAxis: 10 }
+      full: { label: '完整版', perAxis: Infinity }
     };
 
     function shuffle(arr) {
@@ -1032,7 +1086,8 @@
       const picks = {};
       AXES.forEach(ax => { picks[ax] = shuffle(BANK.filter(q => q.axis === ax)).slice(0, per); });
       const out = [];
-      for (let i = 0; i < per; i++) {
+      const rounds = Math.max(...AXES.map(ax => picks[ax].length));
+      for (let i = 0; i < rounds; i++) {
         AXES.forEach(ax => {
           const q = picks[ax][i];
           if (q) out.push({ axis: q.axis, q: q.q, opts: shuffle(q.opts) });
@@ -1082,7 +1137,7 @@
     function computeResult() {
       const acc = {};
       AXES.forEach(ax => { acc[ax] = { sum: 0, n: 0, last2: 0, last: 0 }; });
-      const sub = { mat: 0, cul: 0, ind: 0, col: 0, ruler: 0, elite: 0, ord: 0, marg: 0 };
+      const sub = { mat: 0, cul: 0, ind: 0, col: 0, ruler: 0, elite: 0, ord: 0, marg: 0, phil: 0, quant: 0, herm: 0, cons: 0, comp: 0, total: 0, pers: 0, local: 0 };
       state.session.forEach((q, i) => {
         const o = q.opts[state.answers[i]];
         if (!o) return;
@@ -1145,8 +1200,8 @@
       return text;
     }
 
-    function viewSubLabel(res) {
-      const [a, b] = res.code[5] === 'T' ? ['ruler', 'elite'] : ['ord', 'marg'];
+    function subLabelFor(res, pos, negPair, posPair) {
+      const [a, b] = res.code[pos] === posPair[2] ? posPair : negPair;
       const s = res.sub;
       if (s[a] + s[b] === 0) return '';
       if (s[a] === s[b]) return `“${SUB_LABEL[a]}”与“${SUB_LABEL[b]}”并重`;
@@ -1222,7 +1277,7 @@
         app.innerHTML = `
           <div class="eyebrow">Historiography 32 · 五维 32 型</div>
           <h1>史学范式三十二型测试</h1>
-          <p class="lead">通过沉浸式史学情境题，定位你的五维史学坐标、32 型范式、100 位历史思想者的研究取向接近度与深度解读。标准版从 50 题题库中每维随机抽取 7 题（共 35 题），每次测试题目不同；完整版作答全部 50 题，结果更稳定。</p>
+          <p class="lead">通过沉浸式史学情境题，定位你的五维史学坐标、32 型范式、100 位历史思想者的研究取向接近度与深度解读。标准版从 58 题题库中每维随机抽取 7 题（共 35 题），每次测试题目不同；完整版作答全部 58 题，结果更稳定。</p>
           <div class="dim-grid">
             <div class="dim-box"><span class="dim-code">E / I</span><strong>认识论</strong>：实证还原 ↔ 阐释建构</div>
             <div class="dim-box"><span class="dim-code">S / A</span><strong>动力观</strong>：结构 ↔ 能动<span class="dim-note">结构含物质与文化，能动含个人与集体</span></div>
@@ -1232,7 +1287,7 @@
           </div>
           <div class="btn-row">
             <button id="btn-start" class="btn btn-primary">标准版 · 35 题</button>
-            <button id="btn-start-full" class="btn">完整版 · 50 题</button>
+            <button id="btn-start-full" class="btn">完整版 · 58 题</button>
             <button id="btn-gallery" class="btn">浏览 32 型范式总图谱</button>
           </div>
         `;
@@ -1324,7 +1379,9 @@
             ${AXES.map(ax => renderAxis(res.axes[ax])).join('')}
           </div>
           <div class="axes-foot">
-            ${viewSubLabel(res) ? `<div class="axis-sub">视角子标签：${viewSubLabel(res)}</div>` : ''}
+            ${subLabelFor(res, 0, ['phil', 'quant'], ['herm', 'cons', 'I']) ? `<div class="axis-sub">认识论子标签：${subLabelFor(res, 0, ['phil', 'quant'], ['herm', 'cons', 'I'])}</div>` : ''}
+            ${subLabelFor(res, 2, ['comp', 'total'], ['pers', 'local', 'm']) ? `<div class="axis-sub">尺度子标签：${subLabelFor(res, 2, ['comp', 'total'], ['pers', 'local', 'm'])}</div>` : ''}
+            ${subLabelFor(res, 5, ['ruler', 'elite'], ['ord', 'marg', 'B']) ? `<div class="axis-sub">视角子标签：${subLabelFor(res, 5, ['ruler', 'elite'], ['ord', 'marg', 'B'])}</div>` : ''}
             <div class="axis-sub">动力观子标签：${res.code[1] === 'S' ? (res.sub.mat >= res.sub.cul ? (res.sub.mat === res.sub.cul ? '物质与文化并重' : '物质结构') : '文化结构') : (res.sub.ind >= res.sub.col ? (res.sub.ind === res.sub.col ? '个人与集体并重' : '个人能动') : '集体能动')}</div>
             ${res.dialectic ? `<div class="flag-box"><strong>辩证型</strong>：同时看重物质条件与集体能动，详见下方解读。</div>` : ''}
             <p class="prox-caveat" style="margin:10px 0 0">关于视角维：我们让多位 AI 评分者在不知道各选项属于哪一极的情况下盲评过全部题目，“自下而上”一侧的选项平均更容易被认为合理，部分原因是关注边缘者本身带有道德上的吸引力。所以视角维的 B 可能被略微高估；如果你的 B 只比 T 多一点，不妨把自己看作介于两者之间。</p>
